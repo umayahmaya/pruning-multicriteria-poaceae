@@ -1,0 +1,195 @@
+
+====================================================================================================
+BAGIAN 1 -- CHECKPOINT YANG TERSEDIA PER KATEGORI
+====================================================================================================
+
+[baseline] 4 checkpoint ditemukan
+  Rasio  : [0]
+  Seed   : ['123', '2024', '42', '42(default, baseline_9class.pth)']
+
+[L1] 21 checkpoint ditemukan
+  Rasio  : [10, 20, 30, 40, 50, 60, 70]
+  Seed   : ['123', '2024', '42(default, tanpa akhiran seed)']
+
+[GM-Ekspansi] 21 checkpoint ditemukan
+  Rasio  : [10, 20, 30, 40, 50, 60, 70]
+  Seed   : ['123', '2024', '42(default, tanpa akhiran seed)']
+
+[Entropi] 21 checkpoint ditemukan
+  Rasio  : [10, 20, 30, 40, 50, 60, 70]
+  Seed   : ['123', '2024', '42(default, tanpa akhiran seed)']
+
+[Multi-kriteria (resmi/sekuensial)] 26 checkpoint ditemukan
+  Rasio  : [10, 20, 30, 40, 50, 60, 70]
+  Seed   : ['123', '2024', '42', '42(default, tanpa akhiran seed)']
+
+[Multi-kriteria SERAGAM (skrip 60)] 15 checkpoint ditemukan
+  Rasio  : [10, 20, 30, 40, 50]
+  Seed   : ['42', '43', '44']
+
+[Multi-kriteria ADAPTIF (skrip 60)] 15 checkpoint ditemukan
+  Rasio  : [10, 20, 30, 40, 50]
+  Seed   : ['42', '43', '44']
+
+====================================================================================================
+BAGIAN 2 -- AKURASI TEST SUDAH TERSIMPAN ATAU BELUM? (per checkpoint)
+====================================================================================================
+
+--- BASELINE ---
+| checkpoint                 | seed | akurasi_tersimpan | klasifikasi_split | sumber_file                                        |
+| -------------------------- | ---- | ----------------- | ----------------- | -------------------------------------------------- |
+| baseline_9class.pth        | 42   | 0.9600            | TEST (168/175)    | tabel_hasil_lengkap.json:results.baseline.accuracy |
+| baseline_30ep_seed42.pth   | 42   | 0.9600            | TEST (168/175)    | multiseed_results.json:configs.baseline.per_seed   |
+| baseline_30ep_seed123.pth  | 123  | 0.9429            | TEST (165/175)    | multiseed_results.json:configs.baseline.per_seed   |
+| baseline_30ep_seed2024.pth | 2024 | 0.9600            | TEST (168/175)    | multiseed_results.json:configs.baseline.per_seed   |
+
+--- KRITERIA TUNGGAL: L1 ---
+| rasio | seed | akurasi_test_3seed_json | split          | akurasi_val_1seed_json | split_val     | checkpoint_ada? |
+| ----- | ---- | ----------------------- | -------------- | ---------------------- | ------------- | --------------- |
+| 10%   | 42   | 0.9657                  | TEST (169/175) | 0.9483                 | VAL (165/174) | YA              |
+| 10%   | 123  | 0.9486                  | TEST (166/175) | -                      | -             | YA              |
+| 10%   | 2024 | 0.9486                  | TEST (166/175) | -                      | -             | YA              |
+| 20%   | 42   | 0.9314                  | TEST (163/175) | 0.9483                 | VAL (165/174) | YA              |
+| 20%   | 123  | 0.9371                  | TEST (164/175) | -                      | -             | YA              |
+| 20%   | 2024 | 0.9486                  | TEST (166/175) | -                      | -             | YA              |
+| 30%   | 42   | 0.9543                  | TEST (167/175) | 0.9368                 | VAL (163/174) | YA              |
+| 30%   | 123  | 0.9714                  | TEST (170/175) | -                      | -             | YA              |
+| 30%   | 2024 | 0.9486                  | TEST (166/175) | -                      | -             | YA              |
+| 40%   | 42   | 0.9543                  | TEST (167/175) | 0.9425                 | VAL (164/174) | YA              |
+| 40%   | 123  | 0.9429                  | TEST (165/175) | -                      | -             | YA              |
+| 40%   | 2024 | 0.9486                  | TEST (166/175) | -                      | -             | YA              |
+| 50%   | 42   | 0.9543                  | TEST (167/175) | 0.9195                 | VAL (160/174) | YA              |
+| 50%   | 123  | 0.9429                  | TEST (165/175) | -                      | -             | YA              |
+| 50%   | 2024 | 0.9314                  | TEST (163/175) | -                      | -             | YA              |
+| 60%   | 42   | 0.8800                  | TEST (154/175) | 0.8563                 | VAL (149/174) | YA              |
+| 60%   | 123  | 0.8743                  | TEST (153/175) | -                      | -             | YA              |
+| 60%   | 2024 | 0.8686                  | TEST (152/175) | -                      | -             | YA              |
+| 70%   | 42   | 0.8343                  | TEST (146/175) | 0.7816                 | VAL (136/174) | YA              |
+| 70%   | 123  | 0.8171                  | TEST (143/175) | -                      | -             | YA              |
+| 70%   | 2024 | 0.8229                  | TEST (144/175) | -                      | -             | YA              |
+
+--- KRITERIA TUNGGAL: GM-Ekspansi ---
+| rasio | seed | akurasi_test_3seed_json | split          | akurasi_val_1seed_json | split_val     | checkpoint_ada? |
+| ----- | ---- | ----------------------- | -------------- | ---------------------- | ------------- | --------------- |
+| 10%   | 42   | 0.9714                  | TEST (170/175) | 0.9483                 | VAL (165/174) | YA              |
+| 10%   | 123  | 0.9600                  | TEST (168/175) | -                      | -             | YA              |
+| 10%   | 2024 | 0.9429                  | TEST (165/175) | -                      | -             | YA              |
+| 20%   | 42   | 0.9657                  | TEST (169/175) | 0.9483                 | VAL (165/174) | YA              |
+| 20%   | 123  | 0.9314                  | TEST (163/175) | -                      | -             | YA              |
+| 20%   | 2024 | 0.9486                  | TEST (166/175) | -                      | -             | YA              |
+| 30%   | 42   | 0.9600                  | TEST (168/175) | 0.9310                 | VAL (162/174) | YA              |
+| 30%   | 123  | 0.9600                  | TEST (168/175) | -                      | -             | YA              |
+| 30%   | 2024 | 0.9543                  | TEST (167/175) | -                      | -             | YA              |
+| 40%   | 42   | 0.9543                  | TEST (167/175) | 0.9253                 | VAL (161/174) | YA              |
+| 40%   | 123  | 0.9429                  | TEST (165/175) | -                      | -             | YA              |
+| 40%   | 2024 | 0.9371                  | TEST (164/175) | -                      | -             | YA              |
+| 50%   | 42   | 0.9086                  | TEST (159/175) | 0.9195                 | VAL (160/174) | YA              |
+| 50%   | 123  | 0.9257                  | TEST (162/175) | -                      | -             | YA              |
+| 50%   | 2024 | 0.9086                  | TEST (159/175) | -                      | -             | YA              |
+| 60%   | 42   | 0.8743                  | TEST (153/175) | 0.8793                 | VAL (153/174) | YA              |
+| 60%   | 123  | 0.8629                  | TEST (151/175) | -                      | -             | YA              |
+| 60%   | 2024 | 0.8629                  | TEST (151/175) | -                      | -             | YA              |
+| 70%   | 42   | 0.8457                  | TEST (148/175) | 0.8161                 | VAL (142/174) | YA              |
+| 70%   | 123  | 0.8571                  | TEST (150/175) | -                      | -             | YA              |
+| 70%   | 2024 | 0.8343                  | TEST (146/175) | -                      | -             | YA              |
+
+--- KRITERIA TUNGGAL: Entropi ---
+| rasio | seed | akurasi_test_3seed_json | split          | akurasi_val_1seed_json | split_val     | checkpoint_ada? |
+| ----- | ---- | ----------------------- | -------------- | ---------------------- | ------------- | --------------- |
+| 10%   | 42   | 0.9657                  | TEST (169/175) | 0.9483                 | VAL (165/174) | YA              |
+| 10%   | 123  | 0.9429                  | TEST (165/175) | -                      | -             | YA              |
+| 10%   | 2024 | 0.9429                  | TEST (165/175) | -                      | -             | YA              |
+| 20%   | 42   | 0.9657                  | TEST (169/175) | 0.9540                 | VAL (166/174) | YA              |
+| 20%   | 123  | 0.9543                  | TEST (167/175) | -                      | -             | YA              |
+| 20%   | 2024 | 0.9657                  | TEST (169/175) | -                      | -             | YA              |
+| 30%   | 42   | 0.9314                  | TEST (163/175) | 0.9253                 | VAL (161/174) | YA              |
+| 30%   | 123  | 0.9429                  | TEST (165/175) | -                      | -             | YA              |
+| 30%   | 2024 | 0.9371                  | TEST (164/175) | -                      | -             | YA              |
+| 40%   | 42   | 0.9200                  | TEST (161/175) | 0.9080                 | VAL (158/174) | YA              |
+| 40%   | 123  | 0.9143                  | TEST (160/175) | -                      | -             | YA              |
+| 40%   | 2024 | 0.9086                  | TEST (159/175) | -                      | -             | YA              |
+| 50%   | 42   | 0.8971                  | TEST (157/175) | 0.8621                 | VAL (150/174) | YA              |
+| 50%   | 123  | 0.9029                  | TEST (158/175) | -                      | -             | YA              |
+| 50%   | 2024 | 0.8914                  | TEST (156/175) | -                      | -             | YA              |
+| 60%   | 42   | 0.9257                  | TEST (162/175) | 0.8621                 | VAL (150/174) | YA              |
+| 60%   | 123  | 0.9143                  | TEST (160/175) | -                      | -             | YA              |
+| 60%   | 2024 | 0.9371                  | TEST (164/175) | -                      | -             | YA              |
+| 70%   | 42   | 0.8457                  | TEST (148/175) | 0.8333                 | VAL (145/174) | YA              |
+| 70%   | 123  | 0.8400                  | TEST (147/175) | -                      | -             | YA              |
+| 70%   | 2024 | 0.8686                  | TEST (152/175) | -                      | -             | YA              |
+
+--- MULTI-KRITERIA PER-RASIO (formula aktif) ---
+Catatan: ada TIGA sumber checkpoint/pengukuran independen untuk multi-kriteria yang perlu dibedakan:
+  (a) 'resmi/sekuensial' -- outputs/multicriteria_per_rasio.json, seed 42 saja, tarikan sekuensial
+      (RNG bergantung rasio sebelumnya -- keterbatasan CLAUDE.md Bagian 9)
+  (b) outputs/multiseed_per_rasio_results.json -- seed 42/123/2024, seed 42 untuk rasio 20%/60% PAKAI
+      ULANG checkpoint (a), tapi utk rasio 10/30/40/50/70% di-retrain FRESH (seed 42 BEDA dari (a))
+  (c) scripts/60 'SERAGAM' -- seed 42/43/44, formula identik (a)/(b) tapi seed set BEDA LAGI, rasio 10-50% saja
+| rasio | seed             | sumber                    | akurasi_test        | split                                               |
+| ----- | ---------------- | ------------------------- | ------------------- | --------------------------------------------------- |
+| 10%   | 42               | (a) resmi/sekuensial      | 0.9486              | TEST (166/175)                                      |
+| 10%   | 42               | (b) multiseed 42/123/2024 | 0.9486              | TEST (166/175)                                      |
+| 10%   | 123              | (b) multiseed 42/123/2024 | 0.9543              | TEST (167/175)                                      |
+| 10%   | 2024             | (b) multiseed 42/123/2024 | 0.9600              | TEST (168/175)                                      |
+| 10%   | 42/43/44 (rata2) | (c) skrip 60 SERAGAM      | 0.9619 (std=1.17pp) | TIDAK JELAS (bukan pecahan bulat dari 175 atau 174) |
+| 20%   | 42               | (a) resmi/sekuensial      | 0.9714              | TEST (170/175)                                      |
+| 20%   | 42               | (b) multiseed 42/123/2024 | 0.9714              | TEST (170/175)                                      |
+| 20%   | 123              | (b) multiseed 42/123/2024 | 0.9486              | TEST (166/175)                                      |
+| 20%   | 2024             | (b) multiseed 42/123/2024 | 0.9657              | TEST (169/175)                                      |
+| 20%   | 42/43/44 (rata2) | (c) skrip 60 SERAGAM      | 0.9429 (std=1.68pp) | TEST (165/175)                                      |
+| 30%   | 42               | (a) resmi/sekuensial      | 0.9600              | TEST (168/175)                                      |
+| 30%   | 42               | (b) multiseed 42/123/2024 | 0.9657              | TEST (169/175)                                      |
+| 30%   | 123              | (b) multiseed 42/123/2024 | 0.9657              | TEST (169/175)                                      |
+| 30%   | 2024             | (b) multiseed 42/123/2024 | 0.9600              | TEST (168/175)                                      |
+| 30%   | 42/43/44 (rata2) | (c) skrip 60 SERAGAM      | 0.9581 (std=1.08pp) | TIDAK JELAS (bukan pecahan bulat dari 175 atau 174) |
+| 40%   | 42               | (a) resmi/sekuensial      | 0.9429              | TEST (165/175)                                      |
+| 40%   | 42               | (b) multiseed 42/123/2024 | 0.9600              | TEST (168/175)                                      |
+| 40%   | 123              | (b) multiseed 42/123/2024 | 0.9600              | TEST (168/175)                                      |
+| 40%   | 2024             | (b) multiseed 42/123/2024 | 0.9657              | TEST (169/175)                                      |
+| 40%   | 42/43/44 (rata2) | (c) skrip 60 SERAGAM      | 0.9600 (std=0.93pp) | TEST (168/175)                                      |
+| 50%   | 42               | (a) resmi/sekuensial      | 0.9429              | TEST (165/175)                                      |
+| 50%   | 42               | (b) multiseed 42/123/2024 | 0.9086              | TEST (159/175)                                      |
+| 50%   | 123              | (b) multiseed 42/123/2024 | 0.9314              | TEST (163/175)                                      |
+| 50%   | 2024             | (b) multiseed 42/123/2024 | 0.9429              | TEST (165/175)                                      |
+| 50%   | 42/43/44 (rata2) | (c) skrip 60 SERAGAM      | 0.9257 (std=1.40pp) | TEST (162/175)                                      |
+| 60%   | 42               | (a) resmi/sekuensial      | 0.8971              | TEST (157/175)                                      |
+| 60%   | 42               | (b) multiseed 42/123/2024 | 0.8971              | TEST (157/175)                                      |
+| 60%   | 123              | (b) multiseed 42/123/2024 | 0.8857              | TEST (155/175)                                      |
+| 60%   | 2024             | (b) multiseed 42/123/2024 | 0.8971              | TEST (157/175)                                      |
+| 70%   | 42               | (a) resmi/sekuensial      | 0.8800              | TEST (154/175)                                      |
+| 70%   | 42               | (b) multiseed 42/123/2024 | 0.8857              | TEST (155/175)                                      |
+| 70%   | 123              | (b) multiseed 42/123/2024 | 0.8857              | TEST (155/175)                                      |
+| 70%   | 2024             | (b) multiseed 42/123/2024 | 0.8914              | TEST (156/175)                                      |
+
+====================================================================================================
+RINGKASAN -- APA YANG SUDAH BISA DIJAWAB TANPA TRAINING/EVALUASI BARU
+====================================================================================================
+
+Pertanyaan 1 (multi-kriteria vs baseline & kriteria tunggal, akurasi TEST):
+  - Baseline: akurasi TEST 3-seed (42/123/2024) SUDAH ADA -- outputs/multiseed_results.json.
+  - L1, GM-Ekspansi, Entropi (kriteria tunggal): akurasi TEST 3-seed (42/123/2024), SELURUH 7 rasio,
+    SUDAH ADA -- outputs/multiseed_single_criteria_results.json (dihasilkan scripts/48, CLAUDE.md
+    Bagian 8 butir 10). Ini BERBEDA dari outputs/ablation_val_results.json dan
+    outputs/ablation_gm_expansion.json (yang memang akurasi VALIDASI, dipakai HANYA untuk menurunkan
+    bobot per Aturan 1) -- kedua hal ini SUMBER BERBEDA, jangan tertukar.
+  - Multi-kriteria: akurasi TEST 3-seed SUDAH ADA di DUA sumber independen (multiseed_per_rasio_results.json
+    seed 42/123/2024, DAN scripts/60 SERAGAM seed 42/43/44 untuk rasio 10-50%).
+  >> KESIMPULAN BAGIAN INI: seluruh angka untuk menjawab Pertanyaan 1 SUDAH TERSEDIA, tidak perlu
+     training atau evaluasi baru sama sekali -- tinggal disusun jadi satu tabel perbandingan.
+
+Pertanyaan 2 (apakah kesalahan klasifikasi berkurang):
+  - Seluruh file di atas HANYA menyimpan akurasi/F1 agregat (dan checkpoint/f1_score), TIDAK ada
+    confusion matrix atau daftar citra yang salah diprediksi per konfigurasi yang tersimpan secara
+    eksplisit untuk perbandingan 3-seed ini.
+  - Akurasi agregat SECARA TIDAK LANGSUNG memberi jumlah kesalahan (mis. akurasi 96% pada 175 citra =
+    7 kesalahan), tapi TIDAK memberi tahu APAKAH kesalahannya kelas yang sama, atau berkurang/berpindah
+    polanya antar konfigurasi.
+  >> KESIMPULAN BAGIAN INI: Pertanyaan 2 BELUM bisa dijawab detail dari data yang tersimpan saat ini.
+     Untuk menjawabnya perlu memuat checkpoint yang SUDAH ADA (tidak perlu training ulang) dan
+     menjalankan forward pass di test set untuk mengambil confusion matrix / daftar prediksi salah --
+     ini murni evaluasi, BUKAN training, tapi BELUM dijalankan di skrip ini sesuai instruksi
+     ("Laporkan hasil Tahap A dulu dan BERHENTI").
+
+[INFO] Tabel disimpan: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\outputs\inventarisasi_akurasi_test.csv (100 baris)
+
+[BERHENTI SESUAI INSTRUKSI] Tahap A selesai. Menunggu arahan sebelum lanjut ke tahap berikutnya.

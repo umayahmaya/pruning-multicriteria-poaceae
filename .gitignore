@@ -6,6 +6,13 @@ checkpoints/*.pth
 outputs/*
 !outputs/*.json
 !outputs/*.md
+# Cross validation (CLAUDE.md Bagian 8 butir 17): salinan data dan checkpoint
+# per fold tidak di-commit, JSON hasil CV (manifest, ringkasan) tetap di-commit.
+dataset_cv/
+checkpoints/cv/
+!outputs/cv/
+outputs/cv/*
+!outputs/cv/*.json
 android_assets/*.pte
 demo_sidang/*.jpg
 demo_sidang/*.jpeg

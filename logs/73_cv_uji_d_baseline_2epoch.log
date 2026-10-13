@@ -1,0 +1,37 @@
+==============================================================================
+CV 5-FOLD [MODE UJI -> C:/Users/HP/AppData/Local/Temp/claude/d--S2-UMAYAH-TESIS-Pra-Penelitian-2/86bf7a9f-5487-442a-8ee5-514c9c29a7cd/scratchpad/uji_cv] | batas 10.5 jam | epoch 2
+  torch 2.13.0+cpu, 4 thread, device cpu, AMD64 Family 23 Model 104 Stepping 1, AuthenticAMD
+==============================================================================
+[HOLD-OUT AWAL SESI] 1468 berkas | hilang 0 | baru 0 | berubah 0 -> UTUH
+[DAYA] Penahan standby aktif selama proses berjalan: ya
+
+>>> fold1/baseline/0 | perkiraan 5 menit | sesi berjalan 0.0 menit
+[TRAIN] 734 gambar, 9 kelas, batch_size=32
+[VAL] 174 gambar, 9 kelas, batch_size=32
+[TEST] 227 gambar, 9 kelas, batch_size=32
+[INFO] MobileNetV2 pretrained ImageNet dimuat.
+[INFO] Classifier head diganti: 1280 -> 9 kelas
+[INFO] Training CV fold1 baseline 0% pada cpu, 2 epoch, lr=0.001
+
+Epoch 1/2
+----------------------------------------
+D:\S2 UMAYAH\TESIS\Pra Penelitian 2\venv\Lib\site-packages\torch\utils\data\dataloader.py:1102: UserWarning: 'pin_memory' argument is set as true but no accelerator is found, then device pinned memory won't be used.
+  super().__init__(loader)
+  train Loss: 1.0923 Acc: 0.5695
+  val   Loss: 0.7144 Acc: 0.7529
+  >> Model terbaik diperbarui! Val Acc: 0.7529
+
+Epoch 2/2
+----------------------------------------
+  train Loss: 0.6844 Acc: 0.7193
+  val   Loss: 0.6735 Acc: 0.7874
+  >> Model terbaik diperbarui! Val Acc: 0.7874
+
+[SELESAI] CV fold1 baseline 0% - Best Val Acc: 0.7874
+[INFO] Checkpoint disimpan: C:\Users\HP\AppData\Local\Temp\claude\d--S2-UMAYAH-TESIS-Pra-Penelitian-2\86bf7a9f-5487-442a-8ee5-514c9c29a7cd\scratchpad\uji_cv\checkpoints\fold1\baseline_fold1.pth.tmp
+D:\S2 UMAYAH\TESIS\Pra Penelitian 2\venv\Lib\site-packages\torch\utils\data\dataloader.py:1102: UserWarning: 'pin_memory' argument is set as true but no accelerator is found, then device pinned memory won't be used.
+  super().__init__(loader)
+[HASIL] fold1/baseline/0: val 78.74% | test 77.09% | 5.5 menit | charger tersambung
+
+[SESI SELESAI] semua unit dalam rencana selesai | unit sesi ini: 1 | total selesai 1/150
+[HOLD-OUT AKHIR SESI] 1468 berkas | hilang 0 | baru 0 | berubah 0 -> UTUH

@@ -31,7 +31,10 @@ Skrip ini TIDAK menarik kesimpulan apa pun -- hanya mencetak angka
 (skor, statistik aktivasi, vmin/vmax) dan menyimpan gambar apa adanya.
 
 Jalankan:
-    venv/Scripts/python.exe scripts/46_visualisasi_peta_fitur.py
+    venv/Scripts/python.exe scripts/50_visualisasi_peta_fitur.py
+    venv/Scripts/python.exe scripts/50_visualisasi_peta_fitur.py --paper
+        (satu gambar gabungan bahasa Inggris untuk paper, lebar 7 inci, teks 8 pt,
+         ke outputs/figures_paper/fig4_feature_maps.png)
 """
 
 import sys
@@ -224,6 +227,15 @@ def main():
                   f"mean={nilai_channel.mean().item():.4f}  std={nilai_channel.std().item():.4f}")
 
     # ----- TUGAS 7-9: buat dan simpan dua grid -----
+    # Mode --paper: label bahasa Inggris, tanpa judul besar (sudah diwakili
+    # caption LaTeX), disimpan langsung ke outputs/figures_paper/
+    mode_paper = "--paper" in sys.argv
+    label_asli = "Input image" if mode_paper else "Gambar asli"
+    nama_kelas_en = {
+        "Brown_Spot_Rice": "Rice brown spot", "Common_Rust_Corn": "Corn common rust",
+        "Rust_Sugarcane": "Sugarcane rust", "Healthy_Rice": "Healthy rice",
+    }
+
     def buat_grid(daftar_channel, judul_grid, save_path):
         n_kolom = 1 + len(daftar_channel)
         n_baris = len(peta_fitur_per_gambar)
@@ -234,9 +246,10 @@ def main():
             ax_asli.imshow(img_tampil)
             ax_asli.set_xticks([])
             ax_asli.set_yticks([])
-            ax_asli.set_ylabel(kelas, fontsize=9, rotation=90)
+            ax_asli.set_ylabel(nama_kelas_en.get(kelas, kelas) if mode_paper else kelas,
+                               fontsize=9, rotation=90)
             if i == 0:
-                ax_asli.set_title("Gambar asli", fontsize=10)
+                ax_asli.set_title(label_asli, fontsize=10)
 
             for j, c in enumerate(daftar_channel):
                 ax = axes[i, j + 1]
@@ -246,7 +259,8 @@ def main():
                 if i == 0:
                     ax.set_title(f"#{c}\nI(c)={skor_blok[c].item():.3f}", fontsize=9)
 
-        fig.suptitle(judul_grid, fontsize=12, fontweight="bold")
+        if judul_grid:
+            fig.suptitle(judul_grid, fontsize=12, fontweight="bold")
         cbar_ax = fig.add_axes((0.92, 0.15, 0.015, 0.7))
         fig.colorbar(im, cax=cbar_ax)
         fig.tight_layout(rect=(0, 0, 0.90, 0.95))
@@ -254,16 +268,101 @@ def main():
         plt.close(fig)
         print(f"[INFO] Grid disimpan: {save_path}")
 
-    buat_grid(
-        channel_top,
-        f"Peta Fitur -- 5 Channel Skor I(c) TERTINGGI (block_idx={block_idx_pilihan})",
-        CFG.OUTPUT_DIR / "visualisasi_peta_fitur_skor_tinggi.png",
-    )
-    buat_grid(
-        channel_bottom,
-        f"Peta Fitur -- 5 Channel Skor I(c) TERENDAH (block_idx={block_idx_pilihan})",
-        CFG.OUTPUT_DIR / "visualisasi_peta_fitur_skor_rendah.png",
-    )
+    def buat_gambar_paper(save_path):
+        """Satu gambar gabungan untuk lebar \\textwidth (7 inci), semua teks 8 pt.
+        Baris 1-2: dua citra dengan 5 channel skor tertinggi. Baris 3: satu citra
+        dengan 5 channel skor terendah (channel ini bernilai nol di keempat citra,
+        jadi satu baris sudah mewakili)."""
+        FS = 8
+        per_kelas = {k: (img, fmap) for k, img, fmap in peta_fitur_per_gambar}
+        baris = [
+            ("Brown_Spot_Rice", channel_top, "Highest $I(c)$"),
+            ("Common_Rust_Corn", channel_top, "Highest $I(c)$"),
+            ("Brown_Spot_Rice", channel_bottom, "Lowest $I(c)$"),
+        ]
+        lebar_in = 7.0
+        sel_in = 0.98
+        fig = plt.figure(figsize=(lebar_in, 3 * sel_in + 0.75))
+        gs = fig.add_gridspec(3, 7, width_ratios=[1] * 6 + [0.07],
+                              left=0.075, right=0.91, bottom=0.015, top=0.945,
+                              wspace=0.08, hspace=0.30)
+        for i, (kelas, daftar_channel, grup) in enumerate(baris):
+            img_tampil, fmap = per_kelas[kelas]
+            ax_asli = fig.add_subplot(gs[i, 0])
+            ax_asli.imshow(img_tampil)
+            ax_asli.set_xticks([])
+            ax_asli.set_yticks([])
+            ax_asli.set_ylabel(f"{grup}\n{nama_kelas_en[kelas]}", fontsize=FS, labelpad=3)
+            for j, c in enumerate(daftar_channel):
+                ax = fig.add_subplot(gs[i, j + 1])
+                im = ax.imshow(fmap[c].numpy(), cmap="viridis", vmin=vmin_global, vmax=vmax_global)
+                ax.set_xticks([])
+                ax.set_yticks([])
+                # Judul channel hanya di baris pertama tiap grup (baris 2 memakai channel yang sama)
+                if i != 1:
+                    ax.set_title(f"#{c}, $I$={skor_blok[c].item():.3f}", fontsize=FS, pad=3)
+        cax = fig.add_subplot(gs[:, 6])
+        cb = fig.colorbar(im, cax=cax)
+        cb.ax.tick_params(labelsize=FS)
+        cb.set_label("Activation", fontsize=FS)
+        fig.savefig(save_path, dpi=300)
+        plt.close(fig)
+        print(f"[INFO] Gambar paper disimpan: {save_path} (lebar {lebar_in} in, teks {FS} pt)")
+
+    def buat_gambar_kolom(save_path):
+        """Versi SATU kolom (3,5 inci) untuk paper, semua teks 8 pt. Baris 1: rice
+        brown spot dengan 5 channel skor tertinggi. Baris 2: citra yang sama dengan
+        5 channel skor terendah. Posisi sumbu diatur dalam inci supaya ukuran sel
+        dan teks pasti, tanpa bbox_inches='tight' yang bisa mengubah skala."""
+        FS = 8
+        img_tampil, fmap = {k: (img, f) for k, img, f in peta_fitur_per_gambar}["Brown_Spot_Rice"]
+        W, sel, jarak = 3.5, 0.445, 0.035
+        kiri, judul_h, bawah, atas = 0.20, 0.30, 0.07, 0.02
+        H = bawah + 2 * sel + 2 * judul_h + atas
+        fig = plt.figure(figsize=(W, H))
+        baris = [("High", channel_top), ("Low", channel_bottom)]
+        for i, (label, daftar_channel) in enumerate(baris):
+            y = H - atas - judul_h - sel - i * (sel + judul_h)
+            for j in range(6):
+                x = kiri + j * (sel + jarak)
+                ax = fig.add_axes((x / W, y / H, sel / W, sel / H))
+                ax.set_xticks([])
+                ax.set_yticks([])
+                if j == 0:
+                    ax.imshow(img_tampil)
+                    ax.set_ylabel(label, fontsize=FS, labelpad=2)
+                    if i == 0:
+                        ax.set_title("Input", fontsize=FS, pad=2)
+                else:
+                    c = daftar_channel[j - 1]
+                    im = ax.imshow(fmap[c].numpy(), cmap="viridis",
+                                   vmin=vmin_global, vmax=vmax_global)
+                    ax.set_title(f"#{c}\n{skor_blok[c].item():.3f}", fontsize=FS, pad=2,
+                                 linespacing=0.95)
+        x_cb = kiri + 6 * (sel + jarak) + 0.02
+        y_cb = H - atas - judul_h - sel - (sel + judul_h)
+        cax = fig.add_axes((x_cb / W, y_cb / H, 0.07 / W, (2 * sel + judul_h) / H))
+        cb = fig.colorbar(im, cax=cax, ticks=[0.0, 0.5, 1.0])
+        cb.ax.tick_params(labelsize=FS, length=2, pad=1)
+        fig.savefig(save_path, dpi=300)
+        plt.close(fig)
+        print(f"[INFO] Gambar paper 1 kolom disimpan: {save_path} "
+              f"(ukuran {W} x {H:.2f} in, teks {FS} pt)")
+
+    if mode_paper:
+        buat_gambar_paper(CFG.OUTPUT_DIR / "figures_paper" / "fig4_feature_maps.png")
+        buat_gambar_kolom(CFG.OUTPUT_DIR / "figures_paper" / "fig4_feature_maps_col.png")
+    else:
+        buat_grid(
+            channel_top,
+            f"Peta Fitur -- 5 Channel Skor I(c) TERTINGGI (block_idx={block_idx_pilihan})",
+            CFG.OUTPUT_DIR / "visualisasi_peta_fitur_skor_tinggi.png",
+        )
+        buat_grid(
+            channel_bottom,
+            f"Peta Fitur -- 5 Channel Skor I(c) TERENDAH (block_idx={block_idx_pilihan})",
+            CFG.OUTPUT_DIR / "visualisasi_peta_fitur_skor_rendah.png",
+        )
 
     print(f"\n{'=' * 70}")
     print("[SELESAI] Data dan gambar disimpan apa adanya, tanpa kesimpulan.")

@@ -1,0 +1,55 @@
+==============================================================================
+CV 5-FOLD [MODE UJI -> C:/Users/HP/AppData/Local/Temp/claude/d--S2-UMAYAH-TESIS-Pra-Penelitian-2/86bf7a9f-5487-442a-8ee5-514c9c29a7cd/scratchpad/uji_cv] | batas 10.5 jam | epoch 2
+  torch 2.13.0+cpu, 4 thread, device cpu, AMD64 Family 23 Model 104 Stepping 1, AuthenticAMD
+==============================================================================
+[HOLD-OUT AWAL SESI] 1468 berkas | hilang 0 | baru 0 | berubah 0 -> UTUH
+[DAYA] Penahan standby aktif selama proses berjalan: ya
+[RESUME] Sisa run terputus dihapus: l1_10pct_fold1.pth.tmp
+[INFO] MobileNetV2 tanpa pretrained dimuat.
+[INFO] Classifier head diganti: 1280 -> 9 kelas
+[INFO] Checkpoint dimuat: C:\Users\HP\AppData\Local\Temp\claude\d--S2-UMAYAH-TESIS-Pra-Penelitian-2\86bf7a9f-5487-442a-8ee5-514c9c29a7cd\scratchpad\uji_cv\checkpoints\fold1\baseline_fold1.pth
+  Best Acc: 0.7873563218390804
+[TRAIN] 734 gambar, 9 kelas, batch_size=32
+[VAL] 174 gambar, 9 kelas, batch_size=32
+[TEST] 227 gambar, 9 kelas, batch_size=32
+[L1-Norm] Dihitung untuk 16 lapisan depthwise (skip t=1)
+[GM-Ekspansi] Dihitung untuk 16 lapisan (skip t=1)
+[Entropi] Dihitung untuk 16 lapisan menggunakan 180 gambar kalibrasi (20 per kelas x 9 kelas, seed=42)
+[SKOR] fold 1: skor L1/GM/Entropi dihitung dari baseline fold 1, kalibrasi dari D:\S2 UMAYAH\TESIS\Pra Penelitian 2\dataset_cv\fold1\train
+[INFO] MobileNetV2 tanpa pretrained dimuat.
+[INFO] Classifier head diganti: 1280 -> 9 kelas
+[INFO] Checkpoint dimuat: C:\Users\HP\AppData\Local\Temp\claude\d--S2-UMAYAH-TESIS-Pra-Penelitian-2\86bf7a9f-5487-442a-8ee5-514c9c29a7cd\scratchpad\uji_cv\checkpoints\fold1\baseline_fold1.pth
+  Best Acc: 0.7873563218390804
+[Pruning] Rasio: 10%
+  Channel total  : 7104
+  Channel dipangkas: 705
+  Channel tersisa  : 6399
+
+>>> fold1/l1/10 | perkiraan 5 menit | sesi berjalan 0.4 menit
+[TRAIN] 734 gambar, 9 kelas, batch_size=32
+[VAL] 174 gambar, 9 kelas, batch_size=32
+[TEST] 227 gambar, 9 kelas, batch_size=32
+[INFO] Training CV fold1 l1 10% pada cpu, 2 epoch, lr=0.0001
+
+Epoch 1/2
+----------------------------------------
+D:\S2 UMAYAH\TESIS\Pra Penelitian 2\venv\Lib\site-packages\torch\utils\data\dataloader.py:1102: UserWarning: 'pin_memory' argument is set as true but no accelerator is found, then device pinned memory won't be used.
+  super().__init__(loader)
+  train Loss: 0.4311 Acc: 0.7956
+  val   Loss: 0.2522 Acc: 0.9023
+  >> Model terbaik diperbarui! Val Acc: 0.9023
+
+Epoch 2/2
+----------------------------------------
+  train Loss: 0.2859 Acc: 0.8529
+  val   Loss: 0.1996 Acc: 0.9253
+  >> Model terbaik diperbarui! Val Acc: 0.9253
+
+[SELESAI] CV fold1 l1 10% - Best Val Acc: 0.9253
+[INFO] Checkpoint disimpan: C:\Users\HP\AppData\Local\Temp\claude\d--S2-UMAYAH-TESIS-Pra-Penelitian-2\86bf7a9f-5487-442a-8ee5-514c9c29a7cd\scratchpad\uji_cv\checkpoints\fold1\l1_10pct_fold1.pth.tmp
+D:\S2 UMAYAH\TESIS\Pra Penelitian 2\venv\Lib\site-packages\torch\utils\data\dataloader.py:1102: UserWarning: 'pin_memory' argument is set as true but no accelerator is found, then device pinned memory won't be used.
+  super().__init__(loader)
+[HASIL] fold1/l1/10: val 92.53% | test 90.31% | 4.1 menit | charger tersambung
+
+[SESI SELESAI] semua unit dalam rencana selesai | unit sesi ini: 1 | total selesai 3/150
+[HOLD-OUT AKHIR SESI] 1468 berkas | hilang 0 | baru 0 | berubah 0 -> UTUH

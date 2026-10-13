@@ -1,0 +1,41 @@
+Grup duplikat isi identik: 25 | ukuran grup: Counter({2: 24, 3: 1})
+Per kelas: {'Brown_Spot_Rice': 1, 'Gray_Leaf_Spot_Corn': 4, 'Healthy_Rice': 2, 'Healthy_Sugarcane': 4, 'Leaf_Blast_Rice': 5, 'Mosaic_Sugarcane': 6, 'Rust_Sugarcane': 3}
+Pola sebaran split: {'train+train': 15, 'test+train': 5, 'train+val': 3, 'train+train+train': 1, 'test+val': 1}
+Citra UJI yang punya kembaran identik di latih/val: 6 dari 175
+    ('test', 'Gray_Leaf_Spot_Corn', 'DSC_0576.JPG')
+    ('test', 'Gray_Leaf_Spot_Corn', 'DSC_1390.JPG')
+    ('test', 'Gray_Leaf_Spot_Corn', 'image_65.JPG')
+    ('test', 'Leaf_Blast_Rice', 'Leaf_blast  (16).jpg')
+    ('test', 'Leaf_Blast_Rice', 'Leaf_blast  (172).jpg')
+    ('test', 'Mosaic_Sugarcane', 'mosaic (408).jpeg')
+Citra VALIDASI yang punya kembaran identik di latih: 3 dari 174
+    ('val', 'Healthy_Rice', 'Healthy_rice_leaf  (3).jpg')
+    ('val', 'Healthy_Sugarcane', 'healthy (227).jpeg')
+    ('val', 'Rust_Sugarcane', 'rust (408).jpeg')
+
+Semua grup:
+    [('train', 'Brown_Spot_Rice', 'Brown_spot  (167).jpg'), ('train', 'Brown_Spot_Rice', 'Brown_spot  (238).jpg')]
+    [('train', 'Gray_Leaf_Spot_Corn', 'DSC_0442.JPG'), ('test', 'Gray_Leaf_Spot_Corn', 'image_65.JPG')]
+    [('train', 'Gray_Leaf_Spot_Corn', 'DSC_0571.JPG'), ('train', 'Gray_Leaf_Spot_Corn', 'image_186.JPG')]
+    [('train', 'Gray_Leaf_Spot_Corn', 'image_191.JPG'), ('test', 'Gray_Leaf_Spot_Corn', 'DSC_0576.JPG')]
+    [('train', 'Healthy_Rice', 'Healthy_rice_leaf  (4).jpg'), ('val', 'Healthy_Rice', 'Healthy_rice_leaf  (3).jpg')]
+    [('train', 'Healthy_Rice', 'Healthy_rice_leaf  (41).jpg'), ('train', 'Healthy_Rice', 'Healthy_rice_leaf  (42).jpg')]
+    [('train', 'Healthy_Sugarcane', 'healthy (199).jpeg'), ('train', 'Healthy_Sugarcane', 'healthy (211).jpeg')]
+    [('train', 'Healthy_Sugarcane', 'healthy (254).jpeg'), ('train', 'Healthy_Sugarcane', 'healthy (256).jpeg')]
+    [('train', 'Healthy_Sugarcane', 'healthy (398).jpeg'), ('val', 'Healthy_Sugarcane', 'healthy (227).jpeg')]
+    [('train', 'Healthy_Sugarcane', 'healthy (489).jpeg'), ('train', 'Healthy_Sugarcane', 'healthy (494).jpeg')]
+    [('train', 'Leaf_Blast_Rice', 'Leaf_blast  (147).jpg'), ('train', 'Leaf_Blast_Rice', 'Leaf_blast  (148).jpg')]
+    [('train', 'Leaf_Blast_Rice', 'Leaf_blast  (15).jpg'), ('test', 'Leaf_Blast_Rice', 'Leaf_blast  (16).jpg')]
+    [('train', 'Leaf_Blast_Rice', 'Leaf_blast  (171).jpg'), ('test', 'Leaf_Blast_Rice', 'Leaf_blast  (172).jpg')]
+    [('train', 'Leaf_Blast_Rice', 'Leaf_blast  (182).jpg'), ('train', 'Leaf_Blast_Rice', 'Leaf_blast  (183).jpg')]
+    [('train', 'Leaf_Blast_Rice', 'Leaf_blast  (285).jpg'), ('train', 'Leaf_Blast_Rice', 'Leaf_blast  (286).jpg')]
+    [('train', 'Mosaic_Sugarcane', 'mosaic (284).jpeg'), ('train', 'Mosaic_Sugarcane', 'mosaic (370).jpeg')]
+    [('train', 'Mosaic_Sugarcane', 'mosaic (345).jpeg'), ('train', 'Mosaic_Sugarcane', 'mosaic (56).jpeg')]
+    [('train', 'Mosaic_Sugarcane', 'mosaic (378).jpeg'), ('test', 'Mosaic_Sugarcane', 'mosaic (408).jpeg')]
+    [('train', 'Mosaic_Sugarcane', 'mosaic (392).jpeg'), ('train', 'Mosaic_Sugarcane', 'mosaic (420).jpeg'), ('train', 'Mosaic_Sugarcane', 'mosaic (423).jpeg')]
+    [('train', 'Mosaic_Sugarcane', 'mosaic (398).jpeg'), ('train', 'Mosaic_Sugarcane', 'mosaic (429).jpeg')]
+    [('train', 'Mosaic_Sugarcane', 'mosaic (416).jpeg'), ('train', 'Mosaic_Sugarcane', 'mosaic (422).jpeg')]
+    [('train', 'Rust_Sugarcane', 'rust (206).jpeg'), ('train', 'Rust_Sugarcane', 'rust (394).jpeg')]
+    [('train', 'Rust_Sugarcane', 'rust (223).jpeg'), ('train', 'Rust_Sugarcane', 'rust (365).jpeg')]
+    [('train', 'Rust_Sugarcane', 'rust (258).jpeg'), ('val', 'Rust_Sugarcane', 'rust (408).jpeg')]
+    [('val', 'Gray_Leaf_Spot_Corn', 'image_318.JPG'), ('test', 'Gray_Leaf_Spot_Corn', 'DSC_1390.JPG')]

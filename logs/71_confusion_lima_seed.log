@@ -1,0 +1,403 @@
+[TRAIN] 812 gambar, 9 kelas, batch_size=32
+[VAL] 174 gambar, 9 kelas, batch_size=32
+[TEST] 175 gambar, 9 kelas, batch_size=32
+[INFO] MobileNetV2 tanpa pretrained dimuat.
+[INFO] Classifier head diganti: 1280 -> 9 kelas
+[INFO] Checkpoint dimuat: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\baseline_kontrol_rasio0_30ep_seed42.pth
+  Best Acc: 0.9482758620689655
+D:\S2 UMAYAH\TESIS\Pra Penelitian 2\venv\Lib\site-packages\torch\utils\data\dataloader.py:1102: UserWarning: 'pin_memory' argument is set as true but no accelerator is found, then device pinned memory won't be used.
+  super().__init__(loader)
+[OK] kontrol 0% seed=42 acc=95.43% error=8 dalam=7 lintas=1
+[INFO] MobileNetV2 tanpa pretrained dimuat.
+[INFO] Classifier head diganti: 1280 -> 9 kelas
+[INFO] Checkpoint dimuat: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\baseline_kontrol_rasio0_30ep_seed123.pth
+  Best Acc: 0.9482758620689655
+D:\S2 UMAYAH\TESIS\Pra Penelitian 2\venv\Lib\site-packages\torch\utils\data\dataloader.py:1102: UserWarning: 'pin_memory' argument is set as true but no accelerator is found, then device pinned memory won't be used.
+  super().__init__(loader)
+[OK] kontrol 0% seed=123 acc=96.00% error=7 dalam=6 lintas=1
+[INFO] MobileNetV2 tanpa pretrained dimuat.
+[INFO] Classifier head diganti: 1280 -> 9 kelas
+[INFO] Checkpoint dimuat: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\baseline_kontrol_rasio0_30ep_seed2024.pth
+  Best Acc: 0.9425287356321839
+D:\S2 UMAYAH\TESIS\Pra Penelitian 2\venv\Lib\site-packages\torch\utils\data\dataloader.py:1102: UserWarning: 'pin_memory' argument is set as true but no accelerator is found, then device pinned memory won't be used.
+  super().__init__(loader)
+[OK] kontrol 0% seed=2024 acc=96.57% error=6 dalam=5 lintas=1
+[INFO] MobileNetV2 tanpa pretrained dimuat.
+[INFO] Classifier head diganti: 1280 -> 9 kelas
+[INFO] Checkpoint dimuat: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\baseline_kontrol_rasio0_30ep_seed7.pth
+  Best Acc: 0.9425287356321839
+D:\S2 UMAYAH\TESIS\Pra Penelitian 2\venv\Lib\site-packages\torch\utils\data\dataloader.py:1102: UserWarning: 'pin_memory' argument is set as true but no accelerator is found, then device pinned memory won't be used.
+  super().__init__(loader)
+[OK] kontrol 0% seed=7 acc=96.00% error=7 dalam=6 lintas=1
+[INFO] MobileNetV2 tanpa pretrained dimuat.
+[INFO] Classifier head diganti: 1280 -> 9 kelas
+[INFO] Checkpoint dimuat: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\baseline_kontrol_rasio0_30ep_seed99.pth
+  Best Acc: 0.9482758620689655
+D:\S2 UMAYAH\TESIS\Pra Penelitian 2\venv\Lib\site-packages\torch\utils\data\dataloader.py:1102: UserWarning: 'pin_memory' argument is set as true but no accelerator is found, then device pinned memory won't be used.
+  super().__init__(loader)
+[OK] kontrol 0% seed=99 acc=94.86% error=9 dalam=9 lintas=0
+[INFO] MobileNetV2 tanpa pretrained dimuat.
+[INFO] Classifier head diganti: 1280 -> 9 kelas
+[INFO] Checkpoint dimuat: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\ablation_l1_20pct_30ep_seed42.pth
+  Best Acc: 0.9482758620689655
+D:\S2 UMAYAH\TESIS\Pra Penelitian 2\venv\Lib\site-packages\torch\utils\data\dataloader.py:1102: UserWarning: 'pin_memory' argument is set as true but no accelerator is found, then device pinned memory won't be used.
+  super().__init__(loader)
+[OK] l1 20% seed=42 acc=93.71% error=11 dalam=11 lintas=0
+[INFO] MobileNetV2 tanpa pretrained dimuat.
+[INFO] Classifier head diganti: 1280 -> 9 kelas
+[INFO] Checkpoint dimuat: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\ablation_l1_20pct_30ep_seed123.pth
+  Best Acc: 0.9425287356321839
+D:\S2 UMAYAH\TESIS\Pra Penelitian 2\venv\Lib\site-packages\torch\utils\data\dataloader.py:1102: UserWarning: 'pin_memory' argument is set as true but no accelerator is found, then device pinned memory won't be used.
+  super().__init__(loader)
+[OK] l1 20% seed=123 acc=93.71% error=11 dalam=8 lintas=3
+[INFO] MobileNetV2 tanpa pretrained dimuat.
+[INFO] Classifier head diganti: 1280 -> 9 kelas
+[INFO] Checkpoint dimuat: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\ablation_l1_20pct_30ep_seed2024.pth
+  Best Acc: 0.9482758620689655
+D:\S2 UMAYAH\TESIS\Pra Penelitian 2\venv\Lib\site-packages\torch\utils\data\dataloader.py:1102: UserWarning: 'pin_memory' argument is set as true but no accelerator is found, then device pinned memory won't be used.
+  super().__init__(loader)
+[OK] l1 20% seed=2024 acc=94.86% error=9 dalam=8 lintas=1
+[INFO] MobileNetV2 tanpa pretrained dimuat.
+[INFO] Classifier head diganti: 1280 -> 9 kelas
+[INFO] Checkpoint dimuat: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\ablation_l1_20pct_30ep_seed7.pth
+  Best Acc: 0.9482758620689655
+D:\S2 UMAYAH\TESIS\Pra Penelitian 2\venv\Lib\site-packages\torch\utils\data\dataloader.py:1102: UserWarning: 'pin_memory' argument is set as true but no accelerator is found, then device pinned memory won't be used.
+  super().__init__(loader)
+[OK] l1 20% seed=7 acc=94.86% error=9 dalam=7 lintas=2
+[INFO] MobileNetV2 tanpa pretrained dimuat.
+[INFO] Classifier head diganti: 1280 -> 9 kelas
+[INFO] Checkpoint dimuat: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\ablation_l1_20pct_30ep_seed99.pth
+  Best Acc: 0.9425287356321839
+D:\S2 UMAYAH\TESIS\Pra Penelitian 2\venv\Lib\site-packages\torch\utils\data\dataloader.py:1102: UserWarning: 'pin_memory' argument is set as true but no accelerator is found, then device pinned memory won't be used.
+  super().__init__(loader)
+[OK] l1 20% seed=99 acc=94.29% error=10 dalam=9 lintas=1
+[INFO] MobileNetV2 tanpa pretrained dimuat.
+[INFO] Classifier head diganti: 1280 -> 9 kelas
+[INFO] Checkpoint dimuat: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\ablation_gmexp_20pct_30ep_seed42.pth
+  Best Acc: 0.9597701149425287
+D:\S2 UMAYAH\TESIS\Pra Penelitian 2\venv\Lib\site-packages\torch\utils\data\dataloader.py:1102: UserWarning: 'pin_memory' argument is set as true but no accelerator is found, then device pinned memory won't be used.
+  super().__init__(loader)
+[OK] gm 20% seed=42 acc=93.71% error=11 dalam=10 lintas=1
+[INFO] MobileNetV2 tanpa pretrained dimuat.
+[INFO] Classifier head diganti: 1280 -> 9 kelas
+[INFO] Checkpoint dimuat: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\ablation_gmexp_20pct_30ep_seed123.pth
+  Best Acc: 0.9482758620689655
+D:\S2 UMAYAH\TESIS\Pra Penelitian 2\venv\Lib\site-packages\torch\utils\data\dataloader.py:1102: UserWarning: 'pin_memory' argument is set as true but no accelerator is found, then device pinned memory won't be used.
+  super().__init__(loader)
+[OK] gm 20% seed=123 acc=93.14% error=12 dalam=9 lintas=3
+[INFO] MobileNetV2 tanpa pretrained dimuat.
+[INFO] Classifier head diganti: 1280 -> 9 kelas
+[INFO] Checkpoint dimuat: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\ablation_gmexp_20pct_30ep_seed2024.pth
+  Best Acc: 0.9482758620689655
+D:\S2 UMAYAH\TESIS\Pra Penelitian 2\venv\Lib\site-packages\torch\utils\data\dataloader.py:1102: UserWarning: 'pin_memory' argument is set as true but no accelerator is found, then device pinned memory won't be used.
+  super().__init__(loader)
+[OK] gm 20% seed=2024 acc=94.86% error=9 dalam=7 lintas=2
+[INFO] MobileNetV2 tanpa pretrained dimuat.
+[INFO] Classifier head diganti: 1280 -> 9 kelas
+[INFO] Checkpoint dimuat: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\ablation_gmexp_20pct_30ep_seed7.pth
+  Best Acc: 0.9482758620689655
+D:\S2 UMAYAH\TESIS\Pra Penelitian 2\venv\Lib\site-packages\torch\utils\data\dataloader.py:1102: UserWarning: 'pin_memory' argument is set as true but no accelerator is found, then device pinned memory won't be used.
+  super().__init__(loader)
+[OK] gm 20% seed=7 acc=95.43% error=8 dalam=8 lintas=0
+[INFO] MobileNetV2 tanpa pretrained dimuat.
+[INFO] Classifier head diganti: 1280 -> 9 kelas
+[INFO] Checkpoint dimuat: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\ablation_gmexp_20pct_30ep_seed99.pth
+  Best Acc: 0.9367816091954023
+D:\S2 UMAYAH\TESIS\Pra Penelitian 2\venv\Lib\site-packages\torch\utils\data\dataloader.py:1102: UserWarning: 'pin_memory' argument is set as true but no accelerator is found, then device pinned memory won't be used.
+  super().__init__(loader)
+[OK] gm 20% seed=99 acc=94.86% error=9 dalam=8 lintas=1
+[INFO] MobileNetV2 tanpa pretrained dimuat.
+[INFO] Classifier head diganti: 1280 -> 9 kelas
+[INFO] Checkpoint dimuat: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\ablation_entropy_20pct_30ep_traincal_seed42.pth
+  Best Acc: 0.9482758620689655
+D:\S2 UMAYAH\TESIS\Pra Penelitian 2\venv\Lib\site-packages\torch\utils\data\dataloader.py:1102: UserWarning: 'pin_memory' argument is set as true but no accelerator is found, then device pinned memory won't be used.
+  super().__init__(loader)
+[OK] entropy 20% seed=42 acc=95.43% error=8 dalam=6 lintas=2
+[INFO] MobileNetV2 tanpa pretrained dimuat.
+[INFO] Classifier head diganti: 1280 -> 9 kelas
+[INFO] Checkpoint dimuat: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\ablation_entropy_20pct_30ep_traincal_seed123.pth
+  Best Acc: 0.9367816091954023
+D:\S2 UMAYAH\TESIS\Pra Penelitian 2\venv\Lib\site-packages\torch\utils\data\dataloader.py:1102: UserWarning: 'pin_memory' argument is set as true but no accelerator is found, then device pinned memory won't be used.
+  super().__init__(loader)
+[OK] entropy 20% seed=123 acc=95.43% error=8 dalam=6 lintas=2
+[INFO] MobileNetV2 tanpa pretrained dimuat.
+[INFO] Classifier head diganti: 1280 -> 9 kelas
+[INFO] Checkpoint dimuat: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\ablation_entropy_20pct_30ep_traincal_seed2024.pth
+  Best Acc: 0.9252873563218391
+D:\S2 UMAYAH\TESIS\Pra Penelitian 2\venv\Lib\site-packages\torch\utils\data\dataloader.py:1102: UserWarning: 'pin_memory' argument is set as true but no accelerator is found, then device pinned memory won't be used.
+  super().__init__(loader)
+[OK] entropy 20% seed=2024 acc=96.57% error=6 dalam=5 lintas=1
+[INFO] MobileNetV2 tanpa pretrained dimuat.
+[INFO] Classifier head diganti: 1280 -> 9 kelas
+[INFO] Checkpoint dimuat: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\ablation_entropy_20pct_30ep_traincal_seed7.pth
+  Best Acc: 0.9367816091954023
+D:\S2 UMAYAH\TESIS\Pra Penelitian 2\venv\Lib\site-packages\torch\utils\data\dataloader.py:1102: UserWarning: 'pin_memory' argument is set as true but no accelerator is found, then device pinned memory won't be used.
+  super().__init__(loader)
+[OK] entropy 20% seed=7 acc=97.14% error=5 dalam=5 lintas=0
+[INFO] MobileNetV2 tanpa pretrained dimuat.
+[INFO] Classifier head diganti: 1280 -> 9 kelas
+[INFO] Checkpoint dimuat: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\ablation_entropy_20pct_30ep_traincal_seed99.pth
+  Best Acc: 0.9540229885057471
+D:\S2 UMAYAH\TESIS\Pra Penelitian 2\venv\Lib\site-packages\torch\utils\data\dataloader.py:1102: UserWarning: 'pin_memory' argument is set as true but no accelerator is found, then device pinned memory won't be used.
+  super().__init__(loader)
+[OK] entropy 20% seed=99 acc=93.71% error=11 dalam=11 lintas=0
+[INFO] MobileNetV2 tanpa pretrained dimuat.
+[INFO] Classifier head diganti: 1280 -> 9 kelas
+[INFO] Checkpoint dimuat: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\ablasi_seragam_20pct_seed42.pth
+  Best Acc: 0.9482758620689655
+D:\S2 UMAYAH\TESIS\Pra Penelitian 2\venv\Lib\site-packages\torch\utils\data\dataloader.py:1102: UserWarning: 'pin_memory' argument is set as true but no accelerator is found, then device pinned memory won't be used.
+  super().__init__(loader)
+[OK] seragam 20% seed=42 acc=93.71% error=11 dalam=10 lintas=1
+[INFO] MobileNetV2 tanpa pretrained dimuat.
+[INFO] Classifier head diganti: 1280 -> 9 kelas
+[INFO] Checkpoint dimuat: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\ablasi_seragam_20pct_seed123.pth
+  Best Acc: 0.9425287356321839
+D:\S2 UMAYAH\TESIS\Pra Penelitian 2\venv\Lib\site-packages\torch\utils\data\dataloader.py:1102: UserWarning: 'pin_memory' argument is set as true but no accelerator is found, then device pinned memory won't be used.
+  super().__init__(loader)
+[OK] seragam 20% seed=123 acc=93.71% error=11 dalam=10 lintas=1
+[INFO] MobileNetV2 tanpa pretrained dimuat.
+[INFO] Classifier head diganti: 1280 -> 9 kelas
+[INFO] Checkpoint dimuat: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\ablasi_seragam_20pct_seed2024.pth
+  Best Acc: 0.9367816091954023
+D:\S2 UMAYAH\TESIS\Pra Penelitian 2\venv\Lib\site-packages\torch\utils\data\dataloader.py:1102: UserWarning: 'pin_memory' argument is set as true but no accelerator is found, then device pinned memory won't be used.
+  super().__init__(loader)
+[OK] seragam 20% seed=2024 acc=95.43% error=8 dalam=8 lintas=0
+[INFO] MobileNetV2 tanpa pretrained dimuat.
+[INFO] Classifier head diganti: 1280 -> 9 kelas
+[INFO] Checkpoint dimuat: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\ablasi_seragam_20pct_seed7.pth
+  Best Acc: 0.9482758620689655
+D:\S2 UMAYAH\TESIS\Pra Penelitian 2\venv\Lib\site-packages\torch\utils\data\dataloader.py:1102: UserWarning: 'pin_memory' argument is set as true but no accelerator is found, then device pinned memory won't be used.
+  super().__init__(loader)
+[OK] seragam 20% seed=7 acc=96.57% error=6 dalam=6 lintas=0
+[INFO] MobileNetV2 tanpa pretrained dimuat.
+[INFO] Classifier head diganti: 1280 -> 9 kelas
+[INFO] Checkpoint dimuat: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\ablasi_seragam_20pct_seed99.pth
+  Best Acc: 0.9425287356321839
+D:\S2 UMAYAH\TESIS\Pra Penelitian 2\venv\Lib\site-packages\torch\utils\data\dataloader.py:1102: UserWarning: 'pin_memory' argument is set as true but no accelerator is found, then device pinned memory won't be used.
+  super().__init__(loader)
+[OK] seragam 20% seed=99 acc=94.29% error=10 dalam=8 lintas=2
+[INFO] MobileNetV2 tanpa pretrained dimuat.
+[INFO] Classifier head diganti: 1280 -> 9 kelas
+[INFO] Checkpoint dimuat: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\multicriteria_per_rasio_20pct_30ep_seed42.pth
+  Best Acc: 0.9540229885057471
+D:\S2 UMAYAH\TESIS\Pra Penelitian 2\venv\Lib\site-packages\torch\utils\data\dataloader.py:1102: UserWarning: 'pin_memory' argument is set as true but no accelerator is found, then device pinned memory won't be used.
+  super().__init__(loader)
+[OK] per_rasio 20% seed=42 acc=96.00% error=7 dalam=5 lintas=2
+[INFO] MobileNetV2 tanpa pretrained dimuat.
+[INFO] Classifier head diganti: 1280 -> 9 kelas
+[INFO] Checkpoint dimuat: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\multicriteria_per_rasio_20pct_30ep_seed123.pth
+  Best Acc: 0.9367816091954023
+D:\S2 UMAYAH\TESIS\Pra Penelitian 2\venv\Lib\site-packages\torch\utils\data\dataloader.py:1102: UserWarning: 'pin_memory' argument is set as true but no accelerator is found, then device pinned memory won't be used.
+  super().__init__(loader)
+[OK] per_rasio 20% seed=123 acc=94.86% error=9 dalam=8 lintas=1
+[INFO] MobileNetV2 tanpa pretrained dimuat.
+[INFO] Classifier head diganti: 1280 -> 9 kelas
+[INFO] Checkpoint dimuat: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\multicriteria_per_rasio_20pct_30ep_seed2024.pth
+  Best Acc: 0.9367816091954023
+D:\S2 UMAYAH\TESIS\Pra Penelitian 2\venv\Lib\site-packages\torch\utils\data\dataloader.py:1102: UserWarning: 'pin_memory' argument is set as true but no accelerator is found, then device pinned memory won't be used.
+  super().__init__(loader)
+[OK] per_rasio 20% seed=2024 acc=96.57% error=6 dalam=6 lintas=0
+[INFO] MobileNetV2 tanpa pretrained dimuat.
+[INFO] Classifier head diganti: 1280 -> 9 kelas
+[INFO] Checkpoint dimuat: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\multicriteria_per_rasio_20pct_30ep_seed7.pth
+  Best Acc: 0.9482758620689655
+D:\S2 UMAYAH\TESIS\Pra Penelitian 2\venv\Lib\site-packages\torch\utils\data\dataloader.py:1102: UserWarning: 'pin_memory' argument is set as true but no accelerator is found, then device pinned memory won't be used.
+  super().__init__(loader)
+[OK] per_rasio 20% seed=7 acc=97.14% error=5 dalam=5 lintas=0
+[INFO] MobileNetV2 tanpa pretrained dimuat.
+[INFO] Classifier head diganti: 1280 -> 9 kelas
+[INFO] Checkpoint dimuat: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\multicriteria_per_rasio_20pct_30ep_seed99.pth
+  Best Acc: 0.9425287356321839
+D:\S2 UMAYAH\TESIS\Pra Penelitian 2\venv\Lib\site-packages\torch\utils\data\dataloader.py:1102: UserWarning: 'pin_memory' argument is set as true but no accelerator is found, then device pinned memory won't be used.
+  super().__init__(loader)
+[OK] per_rasio 20% seed=99 acc=97.14% error=5 dalam=5 lintas=0
+[INFO] MobileNetV2 tanpa pretrained dimuat.
+[INFO] Classifier head diganti: 1280 -> 9 kelas
+[INFO] Checkpoint dimuat: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\ablation_l1_30pct_30ep_seed42.pth
+  Best Acc: 0.9367816091954023
+D:\S2 UMAYAH\TESIS\Pra Penelitian 2\venv\Lib\site-packages\torch\utils\data\dataloader.py:1102: UserWarning: 'pin_memory' argument is set as true but no accelerator is found, then device pinned memory won't be used.
+  super().__init__(loader)
+[OK] l1 30% seed=42 acc=93.71% error=11 dalam=9 lintas=2
+[INFO] MobileNetV2 tanpa pretrained dimuat.
+[INFO] Classifier head diganti: 1280 -> 9 kelas
+[INFO] Checkpoint dimuat: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\ablation_l1_30pct_30ep_seed123.pth
+  Best Acc: 0.9425287356321839
+D:\S2 UMAYAH\TESIS\Pra Penelitian 2\venv\Lib\site-packages\torch\utils\data\dataloader.py:1102: UserWarning: 'pin_memory' argument is set as true but no accelerator is found, then device pinned memory won't be used.
+  super().__init__(loader)
+[OK] l1 30% seed=123 acc=97.14% error=5 dalam=4 lintas=1
+[INFO] MobileNetV2 tanpa pretrained dimuat.
+[INFO] Classifier head diganti: 1280 -> 9 kelas
+[INFO] Checkpoint dimuat: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\ablation_l1_30pct_30ep_seed2024.pth
+  Best Acc: 0.9367816091954023
+D:\S2 UMAYAH\TESIS\Pra Penelitian 2\venv\Lib\site-packages\torch\utils\data\dataloader.py:1102: UserWarning: 'pin_memory' argument is set as true but no accelerator is found, then device pinned memory won't be used.
+  super().__init__(loader)
+[OK] l1 30% seed=2024 acc=94.86% error=9 dalam=8 lintas=1
+[INFO] MobileNetV2 tanpa pretrained dimuat.
+[INFO] Classifier head diganti: 1280 -> 9 kelas
+[INFO] Checkpoint dimuat: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\ablation_l1_30pct_30ep_seed7.pth
+  Best Acc: 0.9310344827586207
+D:\S2 UMAYAH\TESIS\Pra Penelitian 2\venv\Lib\site-packages\torch\utils\data\dataloader.py:1102: UserWarning: 'pin_memory' argument is set as true but no accelerator is found, then device pinned memory won't be used.
+  super().__init__(loader)
+[OK] l1 30% seed=7 acc=95.43% error=8 dalam=6 lintas=2
+[INFO] MobileNetV2 tanpa pretrained dimuat.
+[INFO] Classifier head diganti: 1280 -> 9 kelas
+[INFO] Checkpoint dimuat: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\ablation_l1_30pct_30ep_seed99.pth
+  Best Acc: 0.9310344827586207
+D:\S2 UMAYAH\TESIS\Pra Penelitian 2\venv\Lib\site-packages\torch\utils\data\dataloader.py:1102: UserWarning: 'pin_memory' argument is set as true but no accelerator is found, then device pinned memory won't be used.
+  super().__init__(loader)
+[OK] l1 30% seed=99 acc=95.43% error=8 dalam=6 lintas=2
+[INFO] MobileNetV2 tanpa pretrained dimuat.
+[INFO] Classifier head diganti: 1280 -> 9 kelas
+[INFO] Checkpoint dimuat: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\ablation_gmexp_30pct_30ep_seed42.pth
+  Best Acc: 0.9425287356321839
+D:\S2 UMAYAH\TESIS\Pra Penelitian 2\venv\Lib\site-packages\torch\utils\data\dataloader.py:1102: UserWarning: 'pin_memory' argument is set as true but no accelerator is found, then device pinned memory won't be used.
+  super().__init__(loader)
+[OK] gm 30% seed=42 acc=96.00% error=7 dalam=6 lintas=1
+[INFO] MobileNetV2 tanpa pretrained dimuat.
+[INFO] Classifier head diganti: 1280 -> 9 kelas
+[INFO] Checkpoint dimuat: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\ablation_gmexp_30pct_30ep_seed123.pth
+  Best Acc: 0.9310344827586207
+D:\S2 UMAYAH\TESIS\Pra Penelitian 2\venv\Lib\site-packages\torch\utils\data\dataloader.py:1102: UserWarning: 'pin_memory' argument is set as true but no accelerator is found, then device pinned memory won't be used.
+  super().__init__(loader)
+[OK] gm 30% seed=123 acc=96.00% error=7 dalam=5 lintas=2
+[INFO] MobileNetV2 tanpa pretrained dimuat.
+[INFO] Classifier head diganti: 1280 -> 9 kelas
+[INFO] Checkpoint dimuat: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\ablation_gmexp_30pct_30ep_seed2024.pth
+  Best Acc: 0.9310344827586207
+D:\S2 UMAYAH\TESIS\Pra Penelitian 2\venv\Lib\site-packages\torch\utils\data\dataloader.py:1102: UserWarning: 'pin_memory' argument is set as true but no accelerator is found, then device pinned memory won't be used.
+  super().__init__(loader)
+[OK] gm 30% seed=2024 acc=95.43% error=8 dalam=8 lintas=0
+[INFO] MobileNetV2 tanpa pretrained dimuat.
+[INFO] Classifier head diganti: 1280 -> 9 kelas
+[INFO] Checkpoint dimuat: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\ablation_gmexp_30pct_30ep_seed7.pth
+  Best Acc: 0.9367816091954023
+D:\S2 UMAYAH\TESIS\Pra Penelitian 2\venv\Lib\site-packages\torch\utils\data\dataloader.py:1102: UserWarning: 'pin_memory' argument is set as true but no accelerator is found, then device pinned memory won't be used.
+  super().__init__(loader)
+[OK] gm 30% seed=7 acc=94.29% error=10 dalam=8 lintas=2
+[INFO] MobileNetV2 tanpa pretrained dimuat.
+[INFO] Classifier head diganti: 1280 -> 9 kelas
+[INFO] Checkpoint dimuat: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\ablation_gmexp_30pct_30ep_seed99.pth
+  Best Acc: 0.9367816091954023
+D:\S2 UMAYAH\TESIS\Pra Penelitian 2\venv\Lib\site-packages\torch\utils\data\dataloader.py:1102: UserWarning: 'pin_memory' argument is set as true but no accelerator is found, then device pinned memory won't be used.
+  super().__init__(loader)
+[OK] gm 30% seed=99 acc=92.57% error=13 dalam=12 lintas=1
+[INFO] MobileNetV2 tanpa pretrained dimuat.
+[INFO] Classifier head diganti: 1280 -> 9 kelas
+[INFO] Checkpoint dimuat: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\ablation_entropy_30pct_30ep_traincal_seed42.pth
+  Best Acc: 0.9252873563218391
+D:\S2 UMAYAH\TESIS\Pra Penelitian 2\venv\Lib\site-packages\torch\utils\data\dataloader.py:1102: UserWarning: 'pin_memory' argument is set as true but no accelerator is found, then device pinned memory won't be used.
+  super().__init__(loader)
+[OK] entropy 30% seed=42 acc=92.57% error=13 dalam=11 lintas=2
+[INFO] MobileNetV2 tanpa pretrained dimuat.
+[INFO] Classifier head diganti: 1280 -> 9 kelas
+[INFO] Checkpoint dimuat: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\ablation_entropy_30pct_30ep_traincal_seed123.pth
+  Best Acc: 0.9367816091954023
+D:\S2 UMAYAH\TESIS\Pra Penelitian 2\venv\Lib\site-packages\torch\utils\data\dataloader.py:1102: UserWarning: 'pin_memory' argument is set as true but no accelerator is found, then device pinned memory won't be used.
+  super().__init__(loader)
+[OK] entropy 30% seed=123 acc=94.29% error=10 dalam=8 lintas=2
+[INFO] MobileNetV2 tanpa pretrained dimuat.
+[INFO] Classifier head diganti: 1280 -> 9 kelas
+[INFO] Checkpoint dimuat: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\ablation_entropy_30pct_30ep_traincal_seed2024.pth
+  Best Acc: 0.9310344827586207
+D:\S2 UMAYAH\TESIS\Pra Penelitian 2\venv\Lib\site-packages\torch\utils\data\dataloader.py:1102: UserWarning: 'pin_memory' argument is set as true but no accelerator is found, then device pinned memory won't be used.
+  super().__init__(loader)
+[OK] entropy 30% seed=2024 acc=93.71% error=11 dalam=9 lintas=2
+[INFO] MobileNetV2 tanpa pretrained dimuat.
+[INFO] Classifier head diganti: 1280 -> 9 kelas
+[INFO] Checkpoint dimuat: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\ablation_entropy_30pct_30ep_traincal_seed7.pth
+  Best Acc: 0.9310344827586207
+D:\S2 UMAYAH\TESIS\Pra Penelitian 2\venv\Lib\site-packages\torch\utils\data\dataloader.py:1102: UserWarning: 'pin_memory' argument is set as true but no accelerator is found, then device pinned memory won't be used.
+  super().__init__(loader)
+[OK] entropy 30% seed=7 acc=94.29% error=10 dalam=8 lintas=2
+[INFO] MobileNetV2 tanpa pretrained dimuat.
+[INFO] Classifier head diganti: 1280 -> 9 kelas
+[INFO] Checkpoint dimuat: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\ablation_entropy_30pct_30ep_traincal_seed99.pth
+  Best Acc: 0.9310344827586207
+D:\S2 UMAYAH\TESIS\Pra Penelitian 2\venv\Lib\site-packages\torch\utils\data\dataloader.py:1102: UserWarning: 'pin_memory' argument is set as true but no accelerator is found, then device pinned memory won't be used.
+  super().__init__(loader)
+[OK] entropy 30% seed=99 acc=93.14% error=12 dalam=10 lintas=2
+[INFO] MobileNetV2 tanpa pretrained dimuat.
+[INFO] Classifier head diganti: 1280 -> 9 kelas
+[INFO] Checkpoint dimuat: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\ablasi_seragam_30pct_seed42.pth
+  Best Acc: 0.9367816091954023
+D:\S2 UMAYAH\TESIS\Pra Penelitian 2\venv\Lib\site-packages\torch\utils\data\dataloader.py:1102: UserWarning: 'pin_memory' argument is set as true but no accelerator is found, then device pinned memory won't be used.
+  super().__init__(loader)
+[OK] seragam 30% seed=42 acc=93.14% error=12 dalam=11 lintas=1
+[INFO] MobileNetV2 tanpa pretrained dimuat.
+[INFO] Classifier head diganti: 1280 -> 9 kelas
+[INFO] Checkpoint dimuat: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\ablasi_seragam_30pct_seed123.pth
+  Best Acc: 0.9482758620689655
+D:\S2 UMAYAH\TESIS\Pra Penelitian 2\venv\Lib\site-packages\torch\utils\data\dataloader.py:1102: UserWarning: 'pin_memory' argument is set as true but no accelerator is found, then device pinned memory won't be used.
+  super().__init__(loader)
+[OK] seragam 30% seed=123 acc=96.57% error=6 dalam=6 lintas=0
+[INFO] MobileNetV2 tanpa pretrained dimuat.
+[INFO] Classifier head diganti: 1280 -> 9 kelas
+[INFO] Checkpoint dimuat: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\ablasi_seragam_30pct_seed2024.pth
+  Best Acc: 0.9482758620689655
+D:\S2 UMAYAH\TESIS\Pra Penelitian 2\venv\Lib\site-packages\torch\utils\data\dataloader.py:1102: UserWarning: 'pin_memory' argument is set as true but no accelerator is found, then device pinned memory won't be used.
+  super().__init__(loader)
+[OK] seragam 30% seed=2024 acc=96.57% error=6 dalam=6 lintas=0
+[INFO] MobileNetV2 tanpa pretrained dimuat.
+[INFO] Classifier head diganti: 1280 -> 9 kelas
+[INFO] Checkpoint dimuat: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\ablasi_seragam_30pct_seed7.pth
+  Best Acc: 0.9252873563218391
+D:\S2 UMAYAH\TESIS\Pra Penelitian 2\venv\Lib\site-packages\torch\utils\data\dataloader.py:1102: UserWarning: 'pin_memory' argument is set as true but no accelerator is found, then device pinned memory won't be used.
+  super().__init__(loader)
+[OK] seragam 30% seed=7 acc=94.29% error=10 dalam=10 lintas=0
+[INFO] MobileNetV2 tanpa pretrained dimuat.
+[INFO] Classifier head diganti: 1280 -> 9 kelas
+[INFO] Checkpoint dimuat: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\ablasi_seragam_30pct_seed99.pth
+  Best Acc: 0.9425287356321839
+D:\S2 UMAYAH\TESIS\Pra Penelitian 2\venv\Lib\site-packages\torch\utils\data\dataloader.py:1102: UserWarning: 'pin_memory' argument is set as true but no accelerator is found, then device pinned memory won't be used.
+  super().__init__(loader)
+[OK] seragam 30% seed=99 acc=94.29% error=10 dalam=9 lintas=1
+[INFO] MobileNetV2 tanpa pretrained dimuat.
+[INFO] Classifier head diganti: 1280 -> 9 kelas
+[INFO] Checkpoint dimuat: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\multicriteria_per_rasio_30pct_30ep_seed42.pth
+  Best Acc: 0.9482758620689655
+D:\S2 UMAYAH\TESIS\Pra Penelitian 2\venv\Lib\site-packages\torch\utils\data\dataloader.py:1102: UserWarning: 'pin_memory' argument is set as true but no accelerator is found, then device pinned memory won't be used.
+  super().__init__(loader)
+[OK] per_rasio 30% seed=42 acc=96.57% error=6 dalam=6 lintas=0
+[INFO] MobileNetV2 tanpa pretrained dimuat.
+[INFO] Classifier head diganti: 1280 -> 9 kelas
+[INFO] Checkpoint dimuat: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\multicriteria_per_rasio_30pct_30ep_seed123.pth
+  Best Acc: 0.9425287356321839
+D:\S2 UMAYAH\TESIS\Pra Penelitian 2\venv\Lib\site-packages\torch\utils\data\dataloader.py:1102: UserWarning: 'pin_memory' argument is set as true but no accelerator is found, then device pinned memory won't be used.
+  super().__init__(loader)
+[OK] per_rasio 30% seed=123 acc=96.57% error=6 dalam=6 lintas=0
+[INFO] MobileNetV2 tanpa pretrained dimuat.
+[INFO] Classifier head diganti: 1280 -> 9 kelas
+[INFO] Checkpoint dimuat: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\multicriteria_per_rasio_30pct_30ep_seed2024.pth
+  Best Acc: 0.9482758620689655
+D:\S2 UMAYAH\TESIS\Pra Penelitian 2\venv\Lib\site-packages\torch\utils\data\dataloader.py:1102: UserWarning: 'pin_memory' argument is set as true but no accelerator is found, then device pinned memory won't be used.
+  super().__init__(loader)
+[OK] per_rasio 30% seed=2024 acc=96.00% error=7 dalam=7 lintas=0
+[INFO] MobileNetV2 tanpa pretrained dimuat.
+[INFO] Classifier head diganti: 1280 -> 9 kelas
+[INFO] Checkpoint dimuat: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\multicriteria_per_rasio_30pct_30ep_seed7.pth
+  Best Acc: 0.9367816091954023
+D:\S2 UMAYAH\TESIS\Pra Penelitian 2\venv\Lib\site-packages\torch\utils\data\dataloader.py:1102: UserWarning: 'pin_memory' argument is set as true but no accelerator is found, then device pinned memory won't be used.
+  super().__init__(loader)
+[OK] per_rasio 30% seed=7 acc=96.57% error=6 dalam=6 lintas=0
+[INFO] MobileNetV2 tanpa pretrained dimuat.
+[INFO] Classifier head diganti: 1280 -> 9 kelas
+[INFO] Checkpoint dimuat: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\multicriteria_per_rasio_30pct_30ep_seed99.pth
+  Best Acc: 0.9367816091954023
+D:\S2 UMAYAH\TESIS\Pra Penelitian 2\venv\Lib\site-packages\torch\utils\data\dataloader.py:1102: UserWarning: 'pin_memory' argument is set as true but no accelerator is found, then device pinned memory won't be used.
+  super().__init__(loader)
+[OK] per_rasio 30% seed=99 acc=93.14% error=12 dalam=11 lintas=1
+
+Grup              Akurasi   Error   Dalam  Lintas  Pasangan terbanyak
+kontrol 0%          95.77    7.40    6.60    0.80  Leaf_Blast_Rice -> Brown_Spot_Rice (2.40)
+l1 20%              94.29   10.00    8.60    1.40  Leaf_Blast_Rice -> Brown_Spot_Rice (3.20)
+gm 20%              94.40    9.80    8.40    1.40  Leaf_Blast_Rice -> Brown_Spot_Rice (3.00)
+entropy 20%         95.66    7.60    6.60    1.00  Leaf_Blast_Rice -> Brown_Spot_Rice (2.60)
+seragam 20%         94.74    9.20    8.40    0.80  Leaf_Blast_Rice -> Brown_Spot_Rice (3.20)
+per_rasio 20%       96.34    6.40    5.80    0.60  Leaf_Blast_Rice -> Brown_Spot_Rice (2.20)
+l1 30%              95.31    8.20    6.60    1.60  Leaf_Blast_Rice -> Brown_Spot_Rice (2.00)
+gm 30%              94.86    9.00    7.80    1.20  Leaf_Blast_Rice -> Brown_Spot_Rice (2.80)
+entropy 30%         93.60   11.20    9.20    2.00  Leaf_Blast_Rice -> Brown_Spot_Rice (4.20)
+seragam 30%         94.97    8.80    8.40    0.40  Leaf_Blast_Rice -> Brown_Spot_Rice (3.20)
+per_rasio 30%       95.77    7.40    7.20    0.20  Leaf_Blast_Rice -> Brown_Spot_Rice (3.00)
+Kriteria tunggal terbaik (mean test 5 seed): {'20%': 'entropy', '30%': 'l1'}
+[SELESAI] D:\S2 UMAYAH\TESIS\Pra Penelitian 2\outputs\confusion_lima_seed.json

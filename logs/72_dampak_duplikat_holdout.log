@@ -1,0 +1,962 @@
+[DATA] citra uji: 175 | dibuang (punya kembaran identik di latih/val): 6 | sisa: 169
+       - Gray_Leaf_Spot_Corn: DSC_0576.JPG
+       - Gray_Leaf_Spot_Corn: DSC_1390.JPG
+       - Gray_Leaf_Spot_Corn: image_65.JPG
+       - Leaf_Blast_Rice: Leaf_blast  (16).jpg
+       - Leaf_Blast_Rice: Leaf_blast  (172).jpg
+       - Mosaic_Sugarcane: mosaic (408).jpeg
+[INFO] MobileNetV2 tanpa pretrained dimuat.
+[INFO] Classifier head diganti: 1280 -> 9 kelas
+[INFO] Checkpoint dimuat: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\baseline_kontrol_rasio0_30ep_seed42.pth
+  Best Acc: 0.9482758620689655
+[OK] kontrol 0% seed=42: 175 -> 95.43% | 169 -> 95.27% | baseline_kontrol_rasio0_30ep_seed42.pth
+[INFO] MobileNetV2 tanpa pretrained dimuat.
+[INFO] Classifier head diganti: 1280 -> 9 kelas
+[INFO] Checkpoint dimuat: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\baseline_kontrol_rasio0_30ep_seed123.pth
+  Best Acc: 0.9482758620689655
+[OK] kontrol 0% seed=123: 175 -> 96.00% | 169 -> 95.86% | baseline_kontrol_rasio0_30ep_seed123.pth
+[INFO] MobileNetV2 tanpa pretrained dimuat.
+[INFO] Classifier head diganti: 1280 -> 9 kelas
+[INFO] Checkpoint dimuat: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\baseline_kontrol_rasio0_30ep_seed2024.pth
+  Best Acc: 0.9425287356321839
+[OK] kontrol 0% seed=2024: 175 -> 96.57% | 169 -> 96.45% | baseline_kontrol_rasio0_30ep_seed2024.pth
+[INFO] MobileNetV2 tanpa pretrained dimuat.
+[INFO] Classifier head diganti: 1280 -> 9 kelas
+[INFO] Checkpoint dimuat: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\baseline_kontrol_rasio0_30ep_seed7.pth
+  Best Acc: 0.9425287356321839
+[OK] kontrol 0% seed=7: 175 -> 96.00% | 169 -> 95.86% | baseline_kontrol_rasio0_30ep_seed7.pth
+[INFO] MobileNetV2 tanpa pretrained dimuat.
+[INFO] Classifier head diganti: 1280 -> 9 kelas
+[INFO] Checkpoint dimuat: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\baseline_kontrol_rasio0_30ep_seed99.pth
+  Best Acc: 0.9482758620689655
+[OK] kontrol 0% seed=99: 175 -> 94.86% | 169 -> 94.67% | baseline_kontrol_rasio0_30ep_seed99.pth
+[INFO] MobileNetV2 tanpa pretrained dimuat.
+[INFO] Classifier head diganti: 1280 -> 9 kelas
+[INFO] Checkpoint dimuat: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\ablation_l1_10pct_30ep_seed42.pth
+  Best Acc: 0.9540229885057471
+[OK] l1 10% seed=42: 175 -> 96.00% | 169 -> 95.86% | ablation_l1_10pct_30ep_seed42.pth
+[INFO] MobileNetV2 tanpa pretrained dimuat.
+[INFO] Classifier head diganti: 1280 -> 9 kelas
+[INFO] Checkpoint dimuat: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\ablation_l1_10pct_30ep_seed123.pth
+  Best Acc: 0.9540229885057471
+[OK] l1 10% seed=123: 175 -> 94.86% | 169 -> 94.67% | ablation_l1_10pct_30ep_seed123.pth
+[INFO] MobileNetV2 tanpa pretrained dimuat.
+[INFO] Classifier head diganti: 1280 -> 9 kelas
+[INFO] Checkpoint dimuat: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\ablation_l1_10pct_30ep_seed2024.pth
+  Best Acc: 0.9482758620689655
+[OK] l1 10% seed=2024: 175 -> 94.86% | 169 -> 94.67% | ablation_l1_10pct_30ep_seed2024.pth
+[INFO] MobileNetV2 tanpa pretrained dimuat.
+[INFO] Classifier head diganti: 1280 -> 9 kelas
+[INFO] Checkpoint dimuat: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\ablation_l1_10pct_30ep_seed7.pth
+  Best Acc: 0.9540229885057471
+[OK] l1 10% seed=7: 175 -> 96.00% | 169 -> 95.86% | ablation_l1_10pct_30ep_seed7.pth
+[INFO] MobileNetV2 tanpa pretrained dimuat.
+[INFO] Classifier head diganti: 1280 -> 9 kelas
+[INFO] Checkpoint dimuat: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\ablation_l1_10pct_30ep_seed99.pth
+  Best Acc: 0.9482758620689655
+[OK] l1 10% seed=99: 175 -> 93.71% | 169 -> 93.49% | ablation_l1_10pct_30ep_seed99.pth
+[INFO] MobileNetV2 tanpa pretrained dimuat.
+[INFO] Classifier head diganti: 1280 -> 9 kelas
+[INFO] Checkpoint dimuat: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\ablation_l1_20pct_30ep_seed42.pth
+  Best Acc: 0.9482758620689655
+[OK] l1 20% seed=42: 175 -> 93.71% | 169 -> 93.49% | ablation_l1_20pct_30ep_seed42.pth
+[INFO] MobileNetV2 tanpa pretrained dimuat.
+[INFO] Classifier head diganti: 1280 -> 9 kelas
+[INFO] Checkpoint dimuat: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\ablation_l1_20pct_30ep_seed123.pth
+  Best Acc: 0.9425287356321839
+[OK] l1 20% seed=123: 175 -> 93.71% | 169 -> 93.49% | ablation_l1_20pct_30ep_seed123.pth
+[INFO] MobileNetV2 tanpa pretrained dimuat.
+[INFO] Classifier head diganti: 1280 -> 9 kelas
+[INFO] Checkpoint dimuat: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\ablation_l1_20pct_30ep_seed2024.pth
+  Best Acc: 0.9482758620689655
+[OK] l1 20% seed=2024: 175 -> 94.86% | 169 -> 94.67% | ablation_l1_20pct_30ep_seed2024.pth
+[INFO] MobileNetV2 tanpa pretrained dimuat.
+[INFO] Classifier head diganti: 1280 -> 9 kelas
+[INFO] Checkpoint dimuat: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\ablation_l1_20pct_30ep_seed7.pth
+  Best Acc: 0.9482758620689655
+[OK] l1 20% seed=7: 175 -> 94.86% | 169 -> 94.67% | ablation_l1_20pct_30ep_seed7.pth
+[INFO] MobileNetV2 tanpa pretrained dimuat.
+[INFO] Classifier head diganti: 1280 -> 9 kelas
+[INFO] Checkpoint dimuat: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\ablation_l1_20pct_30ep_seed99.pth
+  Best Acc: 0.9425287356321839
+[OK] l1 20% seed=99: 175 -> 94.29% | 169 -> 94.08% | ablation_l1_20pct_30ep_seed99.pth
+[INFO] MobileNetV2 tanpa pretrained dimuat.
+[INFO] Classifier head diganti: 1280 -> 9 kelas
+[INFO] Checkpoint dimuat: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\ablation_l1_30pct_30ep_seed42.pth
+  Best Acc: 0.9367816091954023
+[OK] l1 30% seed=42: 175 -> 93.71% | 169 -> 93.49% | ablation_l1_30pct_30ep_seed42.pth
+[INFO] MobileNetV2 tanpa pretrained dimuat.
+[INFO] Classifier head diganti: 1280 -> 9 kelas
+[INFO] Checkpoint dimuat: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\ablation_l1_30pct_30ep_seed123.pth
+  Best Acc: 0.9425287356321839
+[OK] l1 30% seed=123: 175 -> 97.14% | 169 -> 97.04% | ablation_l1_30pct_30ep_seed123.pth
+[INFO] MobileNetV2 tanpa pretrained dimuat.
+[INFO] Classifier head diganti: 1280 -> 9 kelas
+[INFO] Checkpoint dimuat: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\ablation_l1_30pct_30ep_seed2024.pth
+  Best Acc: 0.9367816091954023
+[OK] l1 30% seed=2024: 175 -> 94.86% | 169 -> 94.67% | ablation_l1_30pct_30ep_seed2024.pth
+[INFO] MobileNetV2 tanpa pretrained dimuat.
+[INFO] Classifier head diganti: 1280 -> 9 kelas
+[INFO] Checkpoint dimuat: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\ablation_l1_30pct_30ep_seed7.pth
+  Best Acc: 0.9310344827586207
+[OK] l1 30% seed=7: 175 -> 95.43% | 169 -> 95.27% | ablation_l1_30pct_30ep_seed7.pth
+[INFO] MobileNetV2 tanpa pretrained dimuat.
+[INFO] Classifier head diganti: 1280 -> 9 kelas
+[INFO] Checkpoint dimuat: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\ablation_l1_30pct_30ep_seed99.pth
+  Best Acc: 0.9310344827586207
+[OK] l1 30% seed=99: 175 -> 95.43% | 169 -> 95.27% | ablation_l1_30pct_30ep_seed99.pth
+[INFO] MobileNetV2 tanpa pretrained dimuat.
+[INFO] Classifier head diganti: 1280 -> 9 kelas
+[INFO] Checkpoint dimuat: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\ablation_l1_40pct_30ep_seed42.pth
+  Best Acc: 0.9482758620689655
+[OK] l1 40% seed=42: 175 -> 96.00% | 169 -> 95.86% | ablation_l1_40pct_30ep_seed42.pth
+[INFO] MobileNetV2 tanpa pretrained dimuat.
+[INFO] Classifier head diganti: 1280 -> 9 kelas
+[INFO] Checkpoint dimuat: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\ablation_l1_40pct_30ep_seed123.pth
+  Best Acc: 0.9367816091954023
+[OK] l1 40% seed=123: 175 -> 94.29% | 169 -> 94.08% | ablation_l1_40pct_30ep_seed123.pth
+[INFO] MobileNetV2 tanpa pretrained dimuat.
+[INFO] Classifier head diganti: 1280 -> 9 kelas
+[INFO] Checkpoint dimuat: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\ablation_l1_40pct_30ep_seed2024.pth
+  Best Acc: 0.9367816091954023
+[OK] l1 40% seed=2024: 175 -> 94.86% | 169 -> 94.67% | ablation_l1_40pct_30ep_seed2024.pth
+[INFO] MobileNetV2 tanpa pretrained dimuat.
+[INFO] Classifier head diganti: 1280 -> 9 kelas
+[INFO] Checkpoint dimuat: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\ablation_l1_40pct_30ep_seed7.pth
+  Best Acc: 0.9425287356321839
+[OK] l1 40% seed=7: 175 -> 94.29% | 169 -> 94.08% | ablation_l1_40pct_30ep_seed7.pth
+[INFO] MobileNetV2 tanpa pretrained dimuat.
+[INFO] Classifier head diganti: 1280 -> 9 kelas
+[INFO] Checkpoint dimuat: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\ablation_l1_40pct_30ep_seed99.pth
+  Best Acc: 0.9310344827586207
+[OK] l1 40% seed=99: 175 -> 93.71% | 169 -> 93.49% | ablation_l1_40pct_30ep_seed99.pth
+[INFO] MobileNetV2 tanpa pretrained dimuat.
+[INFO] Classifier head diganti: 1280 -> 9 kelas
+[INFO] Checkpoint dimuat: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\ablation_l1_50pct_30ep_seed42.pth
+  Best Acc: 0.9080459770114943
+[OK] l1 50% seed=42: 175 -> 93.71% | 169 -> 93.49% | ablation_l1_50pct_30ep_seed42.pth
+[INFO] MobileNetV2 tanpa pretrained dimuat.
+[INFO] Classifier head diganti: 1280 -> 9 kelas
+[INFO] Checkpoint dimuat: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\ablation_l1_50pct_30ep_seed123.pth
+  Best Acc: 0.9137931034482759
+[OK] l1 50% seed=123: 175 -> 94.29% | 169 -> 94.08% | ablation_l1_50pct_30ep_seed123.pth
+[INFO] MobileNetV2 tanpa pretrained dimuat.
+[INFO] Classifier head diganti: 1280 -> 9 kelas
+[INFO] Checkpoint dimuat: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\ablation_l1_50pct_30ep_seed2024.pth
+  Best Acc: 0.9252873563218391
+[OK] l1 50% seed=2024: 175 -> 93.14% | 169 -> 92.90% | ablation_l1_50pct_30ep_seed2024.pth
+[INFO] MobileNetV2 tanpa pretrained dimuat.
+[INFO] Classifier head diganti: 1280 -> 9 kelas
+[INFO] Checkpoint dimuat: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\ablation_l1_50pct_30ep_seed7.pth
+  Best Acc: 0.9137931034482759
+[OK] l1 50% seed=7: 175 -> 92.57% | 169 -> 92.31% | ablation_l1_50pct_30ep_seed7.pth
+[INFO] MobileNetV2 tanpa pretrained dimuat.
+[INFO] Classifier head diganti: 1280 -> 9 kelas
+[INFO] Checkpoint dimuat: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\ablation_l1_50pct_30ep_seed99.pth
+  Best Acc: 0.9080459770114943
+[OK] l1 50% seed=99: 175 -> 94.29% | 169 -> 94.08% | ablation_l1_50pct_30ep_seed99.pth
+[INFO] MobileNetV2 tanpa pretrained dimuat.
+[INFO] Classifier head diganti: 1280 -> 9 kelas
+[INFO] Checkpoint dimuat: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\ablation_l1_60pct_30ep_seed42.pth
+  Best Acc: 0.8563218390804598
+[OK] l1 60% seed=42: 175 -> 86.86% | 169 -> 86.98% | ablation_l1_60pct_30ep_seed42.pth
+[INFO] MobileNetV2 tanpa pretrained dimuat.
+[INFO] Classifier head diganti: 1280 -> 9 kelas
+[INFO] Checkpoint dimuat: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\ablation_l1_60pct_30ep_seed123.pth
+  Best Acc: 0.8563218390804598
+[OK] l1 60% seed=123: 175 -> 87.43% | 169 -> 87.57% | ablation_l1_60pct_30ep_seed123.pth
+[INFO] MobileNetV2 tanpa pretrained dimuat.
+[INFO] Classifier head diganti: 1280 -> 9 kelas
+[INFO] Checkpoint dimuat: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\ablation_l1_60pct_30ep_seed2024.pth
+  Best Acc: 0.8505747126436781
+[OK] l1 60% seed=2024: 175 -> 86.86% | 169 -> 86.98% | ablation_l1_60pct_30ep_seed2024.pth
+[INFO] MobileNetV2 tanpa pretrained dimuat.
+[INFO] Classifier head diganti: 1280 -> 9 kelas
+[INFO] Checkpoint dimuat: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\ablation_l1_60pct_30ep_seed7.pth
+  Best Acc: 0.8505747126436781
+[OK] l1 60% seed=7: 175 -> 88.00% | 169 -> 88.17% | ablation_l1_60pct_30ep_seed7.pth
+[INFO] MobileNetV2 tanpa pretrained dimuat.
+[INFO] Classifier head diganti: 1280 -> 9 kelas
+[INFO] Checkpoint dimuat: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\ablation_l1_60pct_30ep_seed99.pth
+  Best Acc: 0.8448275862068966
+[OK] l1 60% seed=99: 175 -> 86.86% | 169 -> 86.98% | ablation_l1_60pct_30ep_seed99.pth
+[INFO] MobileNetV2 tanpa pretrained dimuat.
+[INFO] Classifier head diganti: 1280 -> 9 kelas
+[INFO] Checkpoint dimuat: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\ablation_l1_70pct_30ep_seed42.pth
+  Best Acc: 0.7528735632183908
+[OK] l1 70% seed=42: 175 -> 74.86% | 169 -> 75.15% | ablation_l1_70pct_30ep_seed42.pth
+[INFO] MobileNetV2 tanpa pretrained dimuat.
+[INFO] Classifier head diganti: 1280 -> 9 kelas
+[INFO] Checkpoint dimuat: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\ablation_l1_70pct_30ep_seed123.pth
+  Best Acc: 0.7701149425287356
+[OK] l1 70% seed=123: 175 -> 81.71% | 169 -> 82.25% | ablation_l1_70pct_30ep_seed123.pth
+[INFO] MobileNetV2 tanpa pretrained dimuat.
+[INFO] Classifier head diganti: 1280 -> 9 kelas
+[INFO] Checkpoint dimuat: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\ablation_l1_70pct_30ep_seed2024.pth
+  Best Acc: 0.7873563218390804
+[OK] l1 70% seed=2024: 175 -> 82.29% | 169 -> 82.84% | ablation_l1_70pct_30ep_seed2024.pth
+[INFO] MobileNetV2 tanpa pretrained dimuat.
+[INFO] Classifier head diganti: 1280 -> 9 kelas
+[INFO] Checkpoint dimuat: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\ablation_l1_70pct_30ep_seed7.pth
+  Best Acc: 0.7701149425287356
+[OK] l1 70% seed=7: 175 -> 82.29% | 169 -> 82.84% | ablation_l1_70pct_30ep_seed7.pth
+[INFO] MobileNetV2 tanpa pretrained dimuat.
+[INFO] Classifier head diganti: 1280 -> 9 kelas
+[INFO] Checkpoint dimuat: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\ablation_l1_70pct_30ep_seed99.pth
+  Best Acc: 0.7816091954022989
+[OK] l1 70% seed=99: 175 -> 81.14% | 169 -> 81.66% | ablation_l1_70pct_30ep_seed99.pth
+[INFO] MobileNetV2 tanpa pretrained dimuat.
+[INFO] Classifier head diganti: 1280 -> 9 kelas
+[INFO] Checkpoint dimuat: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\ablation_gmexp_10pct_30ep_seed42.pth
+  Best Acc: 0.9540229885057471
+[OK] gm 10% seed=42: 175 -> 95.43% | 169 -> 95.27% | ablation_gmexp_10pct_30ep_seed42.pth
+[INFO] MobileNetV2 tanpa pretrained dimuat.
+[INFO] Classifier head diganti: 1280 -> 9 kelas
+[INFO] Checkpoint dimuat: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\ablation_gmexp_10pct_30ep_seed123.pth
+  Best Acc: 0.9425287356321839
+[OK] gm 10% seed=123: 175 -> 96.00% | 169 -> 95.86% | ablation_gmexp_10pct_30ep_seed123.pth
+[INFO] MobileNetV2 tanpa pretrained dimuat.
+[INFO] Classifier head diganti: 1280 -> 9 kelas
+[INFO] Checkpoint dimuat: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\ablation_gmexp_10pct_30ep_seed2024.pth
+  Best Acc: 0.9482758620689655
+[OK] gm 10% seed=2024: 175 -> 94.29% | 169 -> 94.08% | ablation_gmexp_10pct_30ep_seed2024.pth
+[INFO] MobileNetV2 tanpa pretrained dimuat.
+[INFO] Classifier head diganti: 1280 -> 9 kelas
+[INFO] Checkpoint dimuat: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\ablation_gmexp_10pct_30ep_seed7.pth
+  Best Acc: 0.9540229885057471
+[OK] gm 10% seed=7: 175 -> 94.86% | 169 -> 94.67% | ablation_gmexp_10pct_30ep_seed7.pth
+[INFO] MobileNetV2 tanpa pretrained dimuat.
+[INFO] Classifier head diganti: 1280 -> 9 kelas
+[INFO] Checkpoint dimuat: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\ablation_gmexp_10pct_30ep_seed99.pth
+  Best Acc: 0.9482758620689655
+[OK] gm 10% seed=99: 175 -> 94.86% | 169 -> 94.67% | ablation_gmexp_10pct_30ep_seed99.pth
+[INFO] MobileNetV2 tanpa pretrained dimuat.
+[INFO] Classifier head diganti: 1280 -> 9 kelas
+[INFO] Checkpoint dimuat: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\ablation_gmexp_20pct_30ep_seed42.pth
+  Best Acc: 0.9597701149425287
+[OK] gm 20% seed=42: 175 -> 93.71% | 169 -> 93.49% | ablation_gmexp_20pct_30ep_seed42.pth
+[INFO] MobileNetV2 tanpa pretrained dimuat.
+[INFO] Classifier head diganti: 1280 -> 9 kelas
+[INFO] Checkpoint dimuat: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\ablation_gmexp_20pct_30ep_seed123.pth
+  Best Acc: 0.9482758620689655
+[OK] gm 20% seed=123: 175 -> 93.14% | 169 -> 92.90% | ablation_gmexp_20pct_30ep_seed123.pth
+[INFO] MobileNetV2 tanpa pretrained dimuat.
+[INFO] Classifier head diganti: 1280 -> 9 kelas
+[INFO] Checkpoint dimuat: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\ablation_gmexp_20pct_30ep_seed2024.pth
+  Best Acc: 0.9482758620689655
+[OK] gm 20% seed=2024: 175 -> 94.86% | 169 -> 94.67% | ablation_gmexp_20pct_30ep_seed2024.pth
+[INFO] MobileNetV2 tanpa pretrained dimuat.
+[INFO] Classifier head diganti: 1280 -> 9 kelas
+[INFO] Checkpoint dimuat: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\ablation_gmexp_20pct_30ep_seed7.pth
+  Best Acc: 0.9482758620689655
+[OK] gm 20% seed=7: 175 -> 95.43% | 169 -> 95.27% | ablation_gmexp_20pct_30ep_seed7.pth
+[INFO] MobileNetV2 tanpa pretrained dimuat.
+[INFO] Classifier head diganti: 1280 -> 9 kelas
+[INFO] Checkpoint dimuat: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\ablation_gmexp_20pct_30ep_seed99.pth
+  Best Acc: 0.9367816091954023
+[OK] gm 20% seed=99: 175 -> 94.86% | 169 -> 94.67% | ablation_gmexp_20pct_30ep_seed99.pth
+[INFO] MobileNetV2 tanpa pretrained dimuat.
+[INFO] Classifier head diganti: 1280 -> 9 kelas
+[INFO] Checkpoint dimuat: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\ablation_gmexp_30pct_30ep_seed42.pth
+  Best Acc: 0.9425287356321839
+[OK] gm 30% seed=42: 175 -> 96.00% | 169 -> 95.86% | ablation_gmexp_30pct_30ep_seed42.pth
+[INFO] MobileNetV2 tanpa pretrained dimuat.
+[INFO] Classifier head diganti: 1280 -> 9 kelas
+[INFO] Checkpoint dimuat: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\ablation_gmexp_30pct_30ep_seed123.pth
+  Best Acc: 0.9310344827586207
+[OK] gm 30% seed=123: 175 -> 96.00% | 169 -> 95.86% | ablation_gmexp_30pct_30ep_seed123.pth
+[INFO] MobileNetV2 tanpa pretrained dimuat.
+[INFO] Classifier head diganti: 1280 -> 9 kelas
+[INFO] Checkpoint dimuat: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\ablation_gmexp_30pct_30ep_seed2024.pth
+  Best Acc: 0.9310344827586207
+[OK] gm 30% seed=2024: 175 -> 95.43% | 169 -> 95.27% | ablation_gmexp_30pct_30ep_seed2024.pth
+[INFO] MobileNetV2 tanpa pretrained dimuat.
+[INFO] Classifier head diganti: 1280 -> 9 kelas
+[INFO] Checkpoint dimuat: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\ablation_gmexp_30pct_30ep_seed7.pth
+  Best Acc: 0.9367816091954023
+[OK] gm 30% seed=7: 175 -> 94.29% | 169 -> 94.08% | ablation_gmexp_30pct_30ep_seed7.pth
+[INFO] MobileNetV2 tanpa pretrained dimuat.
+[INFO] Classifier head diganti: 1280 -> 9 kelas
+[INFO] Checkpoint dimuat: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\ablation_gmexp_30pct_30ep_seed99.pth
+  Best Acc: 0.9367816091954023
+[OK] gm 30% seed=99: 175 -> 92.57% | 169 -> 92.31% | ablation_gmexp_30pct_30ep_seed99.pth
+[INFO] MobileNetV2 tanpa pretrained dimuat.
+[INFO] Classifier head diganti: 1280 -> 9 kelas
+[INFO] Checkpoint dimuat: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\ablation_gmexp_40pct_30ep_seed42.pth
+  Best Acc: 0.9310344827586207
+[OK] gm 40% seed=42: 175 -> 93.71% | 169 -> 93.49% | ablation_gmexp_40pct_30ep_seed42.pth
+[INFO] MobileNetV2 tanpa pretrained dimuat.
+[INFO] Classifier head diganti: 1280 -> 9 kelas
+[INFO] Checkpoint dimuat: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\ablation_gmexp_40pct_30ep_seed123.pth
+  Best Acc: 0.9195402298850575
+[OK] gm 40% seed=123: 175 -> 94.29% | 169 -> 94.08% | ablation_gmexp_40pct_30ep_seed123.pth
+[INFO] MobileNetV2 tanpa pretrained dimuat.
+[INFO] Classifier head diganti: 1280 -> 9 kelas
+[INFO] Checkpoint dimuat: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\ablation_gmexp_40pct_30ep_seed2024.pth
+  Best Acc: 0.9367816091954023
+[OK] gm 40% seed=2024: 175 -> 93.71% | 169 -> 93.49% | ablation_gmexp_40pct_30ep_seed2024.pth
+[INFO] MobileNetV2 tanpa pretrained dimuat.
+[INFO] Classifier head diganti: 1280 -> 9 kelas
+[INFO] Checkpoint dimuat: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\ablation_gmexp_40pct_30ep_seed7.pth
+  Best Acc: 0.9252873563218391
+[OK] gm 40% seed=7: 175 -> 92.00% | 169 -> 91.72% | ablation_gmexp_40pct_30ep_seed7.pth
+[INFO] MobileNetV2 tanpa pretrained dimuat.
+[INFO] Classifier head diganti: 1280 -> 9 kelas
+[INFO] Checkpoint dimuat: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\ablation_gmexp_40pct_30ep_seed99.pth
+  Best Acc: 0.9195402298850575
+[OK] gm 40% seed=99: 175 -> 93.14% | 169 -> 92.90% | ablation_gmexp_40pct_30ep_seed99.pth
+[INFO] MobileNetV2 tanpa pretrained dimuat.
+[INFO] Classifier head diganti: 1280 -> 9 kelas
+[INFO] Checkpoint dimuat: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\ablation_gmexp_50pct_30ep_seed42.pth
+  Best Acc: 0.9252873563218391
+[OK] gm 50% seed=42: 175 -> 90.29% | 169 -> 89.94% | ablation_gmexp_50pct_30ep_seed42.pth
+[INFO] MobileNetV2 tanpa pretrained dimuat.
+[INFO] Classifier head diganti: 1280 -> 9 kelas
+[INFO] Checkpoint dimuat: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\ablation_gmexp_50pct_30ep_seed123.pth
+  Best Acc: 0.9137931034482759
+[OK] gm 50% seed=123: 175 -> 92.57% | 169 -> 92.31% | ablation_gmexp_50pct_30ep_seed123.pth
+[INFO] MobileNetV2 tanpa pretrained dimuat.
+[INFO] Classifier head diganti: 1280 -> 9 kelas
+[INFO] Checkpoint dimuat: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\ablation_gmexp_50pct_30ep_seed2024.pth
+  Best Acc: 0.9252873563218391
+[OK] gm 50% seed=2024: 175 -> 90.86% | 169 -> 90.53% | ablation_gmexp_50pct_30ep_seed2024.pth
+[INFO] MobileNetV2 tanpa pretrained dimuat.
+[INFO] Classifier head diganti: 1280 -> 9 kelas
+[INFO] Checkpoint dimuat: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\ablation_gmexp_50pct_30ep_seed7.pth
+  Best Acc: 0.9080459770114943
+[OK] gm 50% seed=7: 175 -> 91.43% | 169 -> 91.12% | ablation_gmexp_50pct_30ep_seed7.pth
+[INFO] MobileNetV2 tanpa pretrained dimuat.
+[INFO] Classifier head diganti: 1280 -> 9 kelas
+[INFO] Checkpoint dimuat: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\ablation_gmexp_50pct_30ep_seed99.pth
+  Best Acc: 0.9137931034482759
+[OK] gm 50% seed=99: 175 -> 92.00% | 169 -> 91.72% | ablation_gmexp_50pct_30ep_seed99.pth
+[INFO] MobileNetV2 tanpa pretrained dimuat.
+[INFO] Classifier head diganti: 1280 -> 9 kelas
+[INFO] Checkpoint dimuat: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\ablation_gmexp_60pct_30ep_seed42.pth
+  Best Acc: 0.9022988505747126
+[OK] gm 60% seed=42: 175 -> 86.86% | 169 -> 86.39% | ablation_gmexp_60pct_30ep_seed42.pth
+[INFO] MobileNetV2 tanpa pretrained dimuat.
+[INFO] Classifier head diganti: 1280 -> 9 kelas
+[INFO] Checkpoint dimuat: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\ablation_gmexp_60pct_30ep_seed123.pth
+  Best Acc: 0.8620689655172413
+[OK] gm 60% seed=123: 175 -> 86.29% | 169 -> 85.80% | ablation_gmexp_60pct_30ep_seed123.pth
+[INFO] MobileNetV2 tanpa pretrained dimuat.
+[INFO] Classifier head diganti: 1280 -> 9 kelas
+[INFO] Checkpoint dimuat: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\ablation_gmexp_60pct_30ep_seed2024.pth
+  Best Acc: 0.8793103448275862
+[OK] gm 60% seed=2024: 175 -> 86.29% | 169 -> 85.80% | ablation_gmexp_60pct_30ep_seed2024.pth
+[INFO] MobileNetV2 tanpa pretrained dimuat.
+[INFO] Classifier head diganti: 1280 -> 9 kelas
+[INFO] Checkpoint dimuat: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\ablation_gmexp_60pct_30ep_seed7.pth
+  Best Acc: 0.9022988505747126
+[OK] gm 60% seed=7: 175 -> 86.86% | 169 -> 86.39% | ablation_gmexp_60pct_30ep_seed7.pth
+[INFO] MobileNetV2 tanpa pretrained dimuat.
+[INFO] Classifier head diganti: 1280 -> 9 kelas
+[INFO] Checkpoint dimuat: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\ablation_gmexp_60pct_30ep_seed99.pth
+  Best Acc: 0.8735632183908046
+[OK] gm 60% seed=99: 175 -> 86.29% | 169 -> 85.80% | ablation_gmexp_60pct_30ep_seed99.pth
+[INFO] MobileNetV2 tanpa pretrained dimuat.
+[INFO] Classifier head diganti: 1280 -> 9 kelas
+[INFO] Checkpoint dimuat: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\ablation_gmexp_70pct_30ep_seed42.pth
+  Best Acc: 0.8045977011494253
+[OK] gm 70% seed=42: 175 -> 81.14% | 169 -> 80.47% | ablation_gmexp_70pct_30ep_seed42.pth
+[INFO] MobileNetV2 tanpa pretrained dimuat.
+[INFO] Classifier head diganti: 1280 -> 9 kelas
+[INFO] Checkpoint dimuat: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\ablation_gmexp_70pct_30ep_seed123.pth
+  Best Acc: 0.8218390804597702
+[OK] gm 70% seed=123: 175 -> 85.71% | 169 -> 85.21% | ablation_gmexp_70pct_30ep_seed123.pth
+[INFO] MobileNetV2 tanpa pretrained dimuat.
+[INFO] Classifier head diganti: 1280 -> 9 kelas
+[INFO] Checkpoint dimuat: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\ablation_gmexp_70pct_30ep_seed2024.pth
+  Best Acc: 0.8103448275862069
+[OK] gm 70% seed=2024: 175 -> 83.43% | 169 -> 82.84% | ablation_gmexp_70pct_30ep_seed2024.pth
+[INFO] MobileNetV2 tanpa pretrained dimuat.
+[INFO] Classifier head diganti: 1280 -> 9 kelas
+[INFO] Checkpoint dimuat: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\ablation_gmexp_70pct_30ep_seed7.pth
+  Best Acc: 0.8275862068965517
+[OK] gm 70% seed=7: 175 -> 85.71% | 169 -> 85.21% | ablation_gmexp_70pct_30ep_seed7.pth
+[INFO] MobileNetV2 tanpa pretrained dimuat.
+[INFO] Classifier head diganti: 1280 -> 9 kelas
+[INFO] Checkpoint dimuat: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\ablation_gmexp_70pct_30ep_seed99.pth
+  Best Acc: 0.8333333333333334
+[OK] gm 70% seed=99: 175 -> 82.29% | 169 -> 81.66% | ablation_gmexp_70pct_30ep_seed99.pth
+[INFO] MobileNetV2 tanpa pretrained dimuat.
+[INFO] Classifier head diganti: 1280 -> 9 kelas
+[INFO] Checkpoint dimuat: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\ablation_entropy_10pct_30ep_traincal_seed42.pth
+  Best Acc: 0.9482758620689655
+[OK] entropy 10% seed=42: 175 -> 94.29% | 169 -> 94.08% | ablation_entropy_10pct_30ep_traincal_seed42.pth
+[INFO] MobileNetV2 tanpa pretrained dimuat.
+[INFO] Classifier head diganti: 1280 -> 9 kelas
+[INFO] Checkpoint dimuat: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\ablation_entropy_10pct_30ep_traincal_seed123.pth
+  Best Acc: 0.9425287356321839
+[OK] entropy 10% seed=123: 175 -> 94.29% | 169 -> 94.08% | ablation_entropy_10pct_30ep_traincal_seed123.pth
+[INFO] MobileNetV2 tanpa pretrained dimuat.
+[INFO] Classifier head diganti: 1280 -> 9 kelas
+[INFO] Checkpoint dimuat: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\ablation_entropy_10pct_30ep_traincal_seed2024.pth
+  Best Acc: 0.9482758620689655
+[OK] entropy 10% seed=2024: 175 -> 94.29% | 169 -> 94.08% | ablation_entropy_10pct_30ep_traincal_seed2024.pth
+[INFO] MobileNetV2 tanpa pretrained dimuat.
+[INFO] Classifier head diganti: 1280 -> 9 kelas
+[INFO] Checkpoint dimuat: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\ablation_entropy_10pct_30ep_traincal_seed7.pth
+  Best Acc: 0.9482758620689655
+[OK] entropy 10% seed=7: 175 -> 96.00% | 169 -> 95.86% | ablation_entropy_10pct_30ep_traincal_seed7.pth
+[INFO] MobileNetV2 tanpa pretrained dimuat.
+[INFO] Classifier head diganti: 1280 -> 9 kelas
+[INFO] Checkpoint dimuat: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\ablation_entropy_10pct_30ep_traincal_seed99.pth
+  Best Acc: 0.9425287356321839
+[OK] entropy 10% seed=99: 175 -> 94.86% | 169 -> 94.67% | ablation_entropy_10pct_30ep_traincal_seed99.pth
+[INFO] MobileNetV2 tanpa pretrained dimuat.
+[INFO] Classifier head diganti: 1280 -> 9 kelas
+[INFO] Checkpoint dimuat: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\ablation_entropy_20pct_30ep_traincal_seed42.pth
+  Best Acc: 0.9482758620689655
+[OK] entropy 20% seed=42: 175 -> 95.43% | 169 -> 95.27% | ablation_entropy_20pct_30ep_traincal_seed42.pth
+[INFO] MobileNetV2 tanpa pretrained dimuat.
+[INFO] Classifier head diganti: 1280 -> 9 kelas
+[INFO] Checkpoint dimuat: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\ablation_entropy_20pct_30ep_traincal_seed123.pth
+  Best Acc: 0.9367816091954023
+[OK] entropy 20% seed=123: 175 -> 95.43% | 169 -> 95.27% | ablation_entropy_20pct_30ep_traincal_seed123.pth
+[INFO] MobileNetV2 tanpa pretrained dimuat.
+[INFO] Classifier head diganti: 1280 -> 9 kelas
+[INFO] Checkpoint dimuat: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\ablation_entropy_20pct_30ep_traincal_seed2024.pth
+  Best Acc: 0.9252873563218391
+[OK] entropy 20% seed=2024: 175 -> 96.57% | 169 -> 96.45% | ablation_entropy_20pct_30ep_traincal_seed2024.pth
+[INFO] MobileNetV2 tanpa pretrained dimuat.
+[INFO] Classifier head diganti: 1280 -> 9 kelas
+[INFO] Checkpoint dimuat: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\ablation_entropy_20pct_30ep_traincal_seed7.pth
+  Best Acc: 0.9367816091954023
+[OK] entropy 20% seed=7: 175 -> 97.14% | 169 -> 97.04% | ablation_entropy_20pct_30ep_traincal_seed7.pth
+[INFO] MobileNetV2 tanpa pretrained dimuat.
+[INFO] Classifier head diganti: 1280 -> 9 kelas
+[INFO] Checkpoint dimuat: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\ablation_entropy_20pct_30ep_traincal_seed99.pth
+  Best Acc: 0.9540229885057471
+[OK] entropy 20% seed=99: 175 -> 93.71% | 169 -> 93.49% | ablation_entropy_20pct_30ep_traincal_seed99.pth
+[INFO] MobileNetV2 tanpa pretrained dimuat.
+[INFO] Classifier head diganti: 1280 -> 9 kelas
+[INFO] Checkpoint dimuat: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\ablation_entropy_30pct_30ep_traincal_seed42.pth
+  Best Acc: 0.9252873563218391
+[OK] entropy 30% seed=42: 175 -> 92.57% | 169 -> 92.31% | ablation_entropy_30pct_30ep_traincal_seed42.pth
+[INFO] MobileNetV2 tanpa pretrained dimuat.
+[INFO] Classifier head diganti: 1280 -> 9 kelas
+[INFO] Checkpoint dimuat: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\ablation_entropy_30pct_30ep_traincal_seed123.pth
+  Best Acc: 0.9367816091954023
+[OK] entropy 30% seed=123: 175 -> 94.29% | 169 -> 94.08% | ablation_entropy_30pct_30ep_traincal_seed123.pth
+[INFO] MobileNetV2 tanpa pretrained dimuat.
+[INFO] Classifier head diganti: 1280 -> 9 kelas
+[INFO] Checkpoint dimuat: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\ablation_entropy_30pct_30ep_traincal_seed2024.pth
+  Best Acc: 0.9310344827586207
+[OK] entropy 30% seed=2024: 175 -> 93.71% | 169 -> 93.49% | ablation_entropy_30pct_30ep_traincal_seed2024.pth
+[INFO] MobileNetV2 tanpa pretrained dimuat.
+[INFO] Classifier head diganti: 1280 -> 9 kelas
+[INFO] Checkpoint dimuat: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\ablation_entropy_30pct_30ep_traincal_seed7.pth
+  Best Acc: 0.9310344827586207
+[OK] entropy 30% seed=7: 175 -> 94.29% | 169 -> 94.08% | ablation_entropy_30pct_30ep_traincal_seed7.pth
+[INFO] MobileNetV2 tanpa pretrained dimuat.
+[INFO] Classifier head diganti: 1280 -> 9 kelas
+[INFO] Checkpoint dimuat: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\ablation_entropy_30pct_30ep_traincal_seed99.pth
+  Best Acc: 0.9310344827586207
+[OK] entropy 30% seed=99: 175 -> 93.14% | 169 -> 92.90% | ablation_entropy_30pct_30ep_traincal_seed99.pth
+[INFO] MobileNetV2 tanpa pretrained dimuat.
+[INFO] Classifier head diganti: 1280 -> 9 kelas
+[INFO] Checkpoint dimuat: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\ablation_entropy_40pct_30ep_traincal_seed42.pth
+  Best Acc: 0.9080459770114943
+[OK] entropy 40% seed=42: 175 -> 86.86% | 169 -> 86.39% | ablation_entropy_40pct_30ep_traincal_seed42.pth
+[INFO] MobileNetV2 tanpa pretrained dimuat.
+[INFO] Classifier head diganti: 1280 -> 9 kelas
+[INFO] Checkpoint dimuat: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\ablation_entropy_40pct_30ep_traincal_seed123.pth
+  Best Acc: 0.9137931034482759
+[OK] entropy 40% seed=123: 175 -> 91.43% | 169 -> 91.12% | ablation_entropy_40pct_30ep_traincal_seed123.pth
+[INFO] MobileNetV2 tanpa pretrained dimuat.
+[INFO] Classifier head diganti: 1280 -> 9 kelas
+[INFO] Checkpoint dimuat: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\ablation_entropy_40pct_30ep_traincal_seed2024.pth
+  Best Acc: 0.9137931034482759
+[OK] entropy 40% seed=2024: 175 -> 90.86% | 169 -> 90.53% | ablation_entropy_40pct_30ep_traincal_seed2024.pth
+[INFO] MobileNetV2 tanpa pretrained dimuat.
+[INFO] Classifier head diganti: 1280 -> 9 kelas
+[INFO] Checkpoint dimuat: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\ablation_entropy_40pct_30ep_traincal_seed7.pth
+  Best Acc: 0.9080459770114943
+[OK] entropy 40% seed=7: 175 -> 90.86% | 169 -> 90.53% | ablation_entropy_40pct_30ep_traincal_seed7.pth
+[INFO] MobileNetV2 tanpa pretrained dimuat.
+[INFO] Classifier head diganti: 1280 -> 9 kelas
+[INFO] Checkpoint dimuat: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\ablation_entropy_40pct_30ep_traincal_seed99.pth
+  Best Acc: 0.9137931034482759
+[OK] entropy 40% seed=99: 175 -> 91.43% | 169 -> 91.12% | ablation_entropy_40pct_30ep_traincal_seed99.pth
+[INFO] MobileNetV2 tanpa pretrained dimuat.
+[INFO] Classifier head diganti: 1280 -> 9 kelas
+[INFO] Checkpoint dimuat: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\ablation_entropy_50pct_30ep_traincal_seed42.pth
+  Best Acc: 0.867816091954023
+[OK] entropy 50% seed=42: 175 -> 92.57% | 169 -> 92.31% | ablation_entropy_50pct_30ep_traincal_seed42.pth
+[INFO] MobileNetV2 tanpa pretrained dimuat.
+[INFO] Classifier head diganti: 1280 -> 9 kelas
+[INFO] Checkpoint dimuat: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\ablation_entropy_50pct_30ep_traincal_seed123.pth
+  Best Acc: 0.867816091954023
+[OK] entropy 50% seed=123: 175 -> 90.29% | 169 -> 89.94% | ablation_entropy_50pct_30ep_traincal_seed123.pth
+[INFO] MobileNetV2 tanpa pretrained dimuat.
+[INFO] Classifier head diganti: 1280 -> 9 kelas
+[INFO] Checkpoint dimuat: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\ablation_entropy_50pct_30ep_traincal_seed2024.pth
+  Best Acc: 0.8620689655172413
+[OK] entropy 50% seed=2024: 175 -> 89.14% | 169 -> 88.76% | ablation_entropy_50pct_30ep_traincal_seed2024.pth
+[INFO] MobileNetV2 tanpa pretrained dimuat.
+[INFO] Classifier head diganti: 1280 -> 9 kelas
+[INFO] Checkpoint dimuat: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\ablation_entropy_50pct_30ep_traincal_seed7.pth
+  Best Acc: 0.8735632183908046
+[OK] entropy 50% seed=7: 175 -> 89.71% | 169 -> 89.35% | ablation_entropy_50pct_30ep_traincal_seed7.pth
+[INFO] MobileNetV2 tanpa pretrained dimuat.
+[INFO] Classifier head diganti: 1280 -> 9 kelas
+[INFO] Checkpoint dimuat: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\ablation_entropy_50pct_30ep_traincal_seed99.pth
+  Best Acc: 0.8735632183908046
+[OK] entropy 50% seed=99: 175 -> 92.57% | 169 -> 92.31% | ablation_entropy_50pct_30ep_traincal_seed99.pth
+[INFO] MobileNetV2 tanpa pretrained dimuat.
+[INFO] Classifier head diganti: 1280 -> 9 kelas
+[INFO] Checkpoint dimuat: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\ablation_entropy_60pct_30ep_traincal_seed42.pth
+  Best Acc: 0.8448275862068966
+[OK] entropy 60% seed=42: 175 -> 92.00% | 169 -> 91.72% | ablation_entropy_60pct_30ep_traincal_seed42.pth
+[INFO] MobileNetV2 tanpa pretrained dimuat.
+[INFO] Classifier head diganti: 1280 -> 9 kelas
+[INFO] Checkpoint dimuat: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\ablation_entropy_60pct_30ep_traincal_seed123.pth
+  Best Acc: 0.8563218390804598
+[OK] entropy 60% seed=123: 175 -> 91.43% | 169 -> 91.12% | ablation_entropy_60pct_30ep_traincal_seed123.pth
+[INFO] MobileNetV2 tanpa pretrained dimuat.
+[INFO] Classifier head diganti: 1280 -> 9 kelas
+[INFO] Checkpoint dimuat: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\ablation_entropy_60pct_30ep_traincal_seed2024.pth
+  Best Acc: 0.8620689655172413
+[OK] entropy 60% seed=2024: 175 -> 93.71% | 169 -> 93.49% | ablation_entropy_60pct_30ep_traincal_seed2024.pth
+[INFO] MobileNetV2 tanpa pretrained dimuat.
+[INFO] Classifier head diganti: 1280 -> 9 kelas
+[INFO] Checkpoint dimuat: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\ablation_entropy_60pct_30ep_traincal_seed7.pth
+  Best Acc: 0.867816091954023
+[OK] entropy 60% seed=7: 175 -> 90.86% | 169 -> 90.53% | ablation_entropy_60pct_30ep_traincal_seed7.pth
+[INFO] MobileNetV2 tanpa pretrained dimuat.
+[INFO] Classifier head diganti: 1280 -> 9 kelas
+[INFO] Checkpoint dimuat: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\ablation_entropy_60pct_30ep_traincal_seed99.pth
+  Best Acc: 0.8563218390804598
+[OK] entropy 60% seed=99: 175 -> 91.43% | 169 -> 91.12% | ablation_entropy_60pct_30ep_traincal_seed99.pth
+[INFO] MobileNetV2 tanpa pretrained dimuat.
+[INFO] Classifier head diganti: 1280 -> 9 kelas
+[INFO] Checkpoint dimuat: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\ablation_entropy_70pct_30ep_traincal_seed42.pth
+  Best Acc: 0.8218390804597702
+[OK] entropy 70% seed=42: 175 -> 86.29% | 169 -> 85.80% | ablation_entropy_70pct_30ep_traincal_seed42.pth
+[INFO] MobileNetV2 tanpa pretrained dimuat.
+[INFO] Classifier head diganti: 1280 -> 9 kelas
+[INFO] Checkpoint dimuat: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\ablation_entropy_70pct_30ep_traincal_seed123.pth
+  Best Acc: 0.8275862068965517
+[OK] entropy 70% seed=123: 175 -> 84.00% | 169 -> 83.43% | ablation_entropy_70pct_30ep_traincal_seed123.pth
+[INFO] MobileNetV2 tanpa pretrained dimuat.
+[INFO] Classifier head diganti: 1280 -> 9 kelas
+[INFO] Checkpoint dimuat: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\ablation_entropy_70pct_30ep_traincal_seed2024.pth
+  Best Acc: 0.8390804597701149
+[OK] entropy 70% seed=2024: 175 -> 86.86% | 169 -> 86.39% | ablation_entropy_70pct_30ep_traincal_seed2024.pth
+[INFO] MobileNetV2 tanpa pretrained dimuat.
+[INFO] Classifier head diganti: 1280 -> 9 kelas
+[INFO] Checkpoint dimuat: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\ablation_entropy_70pct_30ep_traincal_seed7.pth
+  Best Acc: 0.8333333333333334
+[OK] entropy 70% seed=7: 175 -> 84.57% | 169 -> 84.02% | ablation_entropy_70pct_30ep_traincal_seed7.pth
+[INFO] MobileNetV2 tanpa pretrained dimuat.
+[INFO] Classifier head diganti: 1280 -> 9 kelas
+[INFO] Checkpoint dimuat: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\ablation_entropy_70pct_30ep_traincal_seed99.pth
+  Best Acc: 0.8333333333333334
+[OK] entropy 70% seed=99: 175 -> 84.57% | 169 -> 84.02% | ablation_entropy_70pct_30ep_traincal_seed99.pth
+[INFO] MobileNetV2 tanpa pretrained dimuat.
+[INFO] Classifier head diganti: 1280 -> 9 kelas
+[INFO] Checkpoint dimuat: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\multicriteria_per_rasio_10pct_30ep_seed42.pth
+  Best Acc: 0.9482758620689655
+[OK] per_rasio 10% seed=42: 175 -> 94.86% | 169 -> 94.67% | multicriteria_per_rasio_10pct_30ep_seed42.pth
+[INFO] MobileNetV2 tanpa pretrained dimuat.
+[INFO] Classifier head diganti: 1280 -> 9 kelas
+[INFO] Checkpoint dimuat: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\multicriteria_per_rasio_10pct_30ep_seed123.pth
+  Best Acc: 0.9367816091954023
+[OK] per_rasio 10% seed=123: 175 -> 95.43% | 169 -> 95.27% | multicriteria_per_rasio_10pct_30ep_seed123.pth
+[INFO] MobileNetV2 tanpa pretrained dimuat.
+[INFO] Classifier head diganti: 1280 -> 9 kelas
+[INFO] Checkpoint dimuat: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\multicriteria_per_rasio_10pct_30ep_seed2024.pth
+  Best Acc: 0.9597701149425287
+[OK] per_rasio 10% seed=2024: 175 -> 96.00% | 169 -> 95.86% | multicriteria_per_rasio_10pct_30ep_seed2024.pth
+[INFO] MobileNetV2 tanpa pretrained dimuat.
+[INFO] Classifier head diganti: 1280 -> 9 kelas
+[INFO] Checkpoint dimuat: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\multicriteria_per_rasio_10pct_30ep_seed7.pth
+  Best Acc: 0.9597701149425287
+[OK] per_rasio 10% seed=7: 175 -> 94.29% | 169 -> 94.08% | multicriteria_per_rasio_10pct_30ep_seed7.pth
+[INFO] MobileNetV2 tanpa pretrained dimuat.
+[INFO] Classifier head diganti: 1280 -> 9 kelas
+[INFO] Checkpoint dimuat: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\multicriteria_per_rasio_10pct_30ep_seed99.pth
+  Best Acc: 0.9540229885057471
+[OK] per_rasio 10% seed=99: 175 -> 94.86% | 169 -> 94.67% | multicriteria_per_rasio_10pct_30ep_seed99.pth
+[INFO] MobileNetV2 tanpa pretrained dimuat.
+[INFO] Classifier head diganti: 1280 -> 9 kelas
+[INFO] Checkpoint dimuat: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\multicriteria_per_rasio_20pct_30ep_seed42.pth
+  Best Acc: 0.9540229885057471
+[OK] per_rasio 20% seed=42: 175 -> 96.00% | 169 -> 95.86% | multicriteria_per_rasio_20pct_30ep_seed42.pth
+[INFO] MobileNetV2 tanpa pretrained dimuat.
+[INFO] Classifier head diganti: 1280 -> 9 kelas
+[INFO] Checkpoint dimuat: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\multicriteria_per_rasio_20pct_30ep_seed123.pth
+  Best Acc: 0.9367816091954023
+[OK] per_rasio 20% seed=123: 175 -> 94.86% | 169 -> 94.67% | multicriteria_per_rasio_20pct_30ep_seed123.pth
+[INFO] MobileNetV2 tanpa pretrained dimuat.
+[INFO] Classifier head diganti: 1280 -> 9 kelas
+[INFO] Checkpoint dimuat: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\multicriteria_per_rasio_20pct_30ep_seed2024.pth
+  Best Acc: 0.9367816091954023
+[OK] per_rasio 20% seed=2024: 175 -> 96.57% | 169 -> 96.45% | multicriteria_per_rasio_20pct_30ep_seed2024.pth
+[INFO] MobileNetV2 tanpa pretrained dimuat.
+[INFO] Classifier head diganti: 1280 -> 9 kelas
+[INFO] Checkpoint dimuat: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\multicriteria_per_rasio_20pct_30ep_seed7.pth
+  Best Acc: 0.9482758620689655
+[OK] per_rasio 20% seed=7: 175 -> 97.14% | 169 -> 97.04% | multicriteria_per_rasio_20pct_30ep_seed7.pth
+[INFO] MobileNetV2 tanpa pretrained dimuat.
+[INFO] Classifier head diganti: 1280 -> 9 kelas
+[INFO] Checkpoint dimuat: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\multicriteria_per_rasio_20pct_30ep_seed99.pth
+  Best Acc: 0.9425287356321839
+[OK] per_rasio 20% seed=99: 175 -> 97.14% | 169 -> 97.04% | multicriteria_per_rasio_20pct_30ep_seed99.pth
+[INFO] MobileNetV2 tanpa pretrained dimuat.
+[INFO] Classifier head diganti: 1280 -> 9 kelas
+[INFO] Checkpoint dimuat: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\multicriteria_per_rasio_30pct_30ep_seed42.pth
+  Best Acc: 0.9482758620689655
+[OK] per_rasio 30% seed=42: 175 -> 96.57% | 169 -> 96.45% | multicriteria_per_rasio_30pct_30ep_seed42.pth
+[INFO] MobileNetV2 tanpa pretrained dimuat.
+[INFO] Classifier head diganti: 1280 -> 9 kelas
+[INFO] Checkpoint dimuat: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\multicriteria_per_rasio_30pct_30ep_seed123.pth
+  Best Acc: 0.9425287356321839
+[OK] per_rasio 30% seed=123: 175 -> 96.57% | 169 -> 96.45% | multicriteria_per_rasio_30pct_30ep_seed123.pth
+[INFO] MobileNetV2 tanpa pretrained dimuat.
+[INFO] Classifier head diganti: 1280 -> 9 kelas
+[INFO] Checkpoint dimuat: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\multicriteria_per_rasio_30pct_30ep_seed2024.pth
+  Best Acc: 0.9482758620689655
+[OK] per_rasio 30% seed=2024: 175 -> 96.00% | 169 -> 95.86% | multicriteria_per_rasio_30pct_30ep_seed2024.pth
+[INFO] MobileNetV2 tanpa pretrained dimuat.
+[INFO] Classifier head diganti: 1280 -> 9 kelas
+[INFO] Checkpoint dimuat: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\multicriteria_per_rasio_30pct_30ep_seed7.pth
+  Best Acc: 0.9367816091954023
+[OK] per_rasio 30% seed=7: 175 -> 96.57% | 169 -> 96.45% | multicriteria_per_rasio_30pct_30ep_seed7.pth
+[INFO] MobileNetV2 tanpa pretrained dimuat.
+[INFO] Classifier head diganti: 1280 -> 9 kelas
+[INFO] Checkpoint dimuat: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\multicriteria_per_rasio_30pct_30ep_seed99.pth
+  Best Acc: 0.9367816091954023
+[OK] per_rasio 30% seed=99: 175 -> 93.14% | 169 -> 92.90% | multicriteria_per_rasio_30pct_30ep_seed99.pth
+[INFO] MobileNetV2 tanpa pretrained dimuat.
+[INFO] Classifier head diganti: 1280 -> 9 kelas
+[INFO] Checkpoint dimuat: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\multicriteria_per_rasio_40pct_30ep_seed42.pth
+  Best Acc: 0.9425287356321839
+[OK] per_rasio 40% seed=42: 175 -> 96.00% | 169 -> 95.86% | multicriteria_per_rasio_40pct_30ep_seed42.pth
+[INFO] MobileNetV2 tanpa pretrained dimuat.
+[INFO] Classifier head diganti: 1280 -> 9 kelas
+[INFO] Checkpoint dimuat: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\multicriteria_per_rasio_40pct_30ep_seed123.pth
+  Best Acc: 0.9425287356321839
+[OK] per_rasio 40% seed=123: 175 -> 96.00% | 169 -> 95.86% | multicriteria_per_rasio_40pct_30ep_seed123.pth
+[INFO] MobileNetV2 tanpa pretrained dimuat.
+[INFO] Classifier head diganti: 1280 -> 9 kelas
+[INFO] Checkpoint dimuat: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\multicriteria_per_rasio_40pct_30ep_seed2024.pth
+  Best Acc: 0.9425287356321839
+[OK] per_rasio 40% seed=2024: 175 -> 96.57% | 169 -> 96.45% | multicriteria_per_rasio_40pct_30ep_seed2024.pth
+[INFO] MobileNetV2 tanpa pretrained dimuat.
+[INFO] Classifier head diganti: 1280 -> 9 kelas
+[INFO] Checkpoint dimuat: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\multicriteria_per_rasio_40pct_30ep_seed7.pth
+  Best Acc: 0.9310344827586207
+[OK] per_rasio 40% seed=7: 175 -> 93.71% | 169 -> 93.49% | multicriteria_per_rasio_40pct_30ep_seed7.pth
+[INFO] MobileNetV2 tanpa pretrained dimuat.
+[INFO] Classifier head diganti: 1280 -> 9 kelas
+[INFO] Checkpoint dimuat: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\multicriteria_per_rasio_40pct_30ep_seed99.pth
+  Best Acc: 0.9425287356321839
+[OK] per_rasio 40% seed=99: 175 -> 95.43% | 169 -> 95.27% | multicriteria_per_rasio_40pct_30ep_seed99.pth
+[INFO] MobileNetV2 tanpa pretrained dimuat.
+[INFO] Classifier head diganti: 1280 -> 9 kelas
+[INFO] Checkpoint dimuat: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\multicriteria_per_rasio_50pct_30ep_seed42.pth
+  Best Acc: 0.9252873563218391
+[OK] per_rasio 50% seed=42: 175 -> 90.86% | 169 -> 90.53% | multicriteria_per_rasio_50pct_30ep_seed42.pth
+[INFO] MobileNetV2 tanpa pretrained dimuat.
+[INFO] Classifier head diganti: 1280 -> 9 kelas
+[INFO] Checkpoint dimuat: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\multicriteria_per_rasio_50pct_30ep_seed123.pth
+  Best Acc: 0.9310344827586207
+[OK] per_rasio 50% seed=123: 175 -> 93.14% | 169 -> 92.90% | multicriteria_per_rasio_50pct_30ep_seed123.pth
+[INFO] MobileNetV2 tanpa pretrained dimuat.
+[INFO] Classifier head diganti: 1280 -> 9 kelas
+[INFO] Checkpoint dimuat: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\multicriteria_per_rasio_50pct_30ep_seed2024.pth
+  Best Acc: 0.9310344827586207
+[OK] per_rasio 50% seed=2024: 175 -> 94.29% | 169 -> 94.08% | multicriteria_per_rasio_50pct_30ep_seed2024.pth
+[INFO] MobileNetV2 tanpa pretrained dimuat.
+[INFO] Classifier head diganti: 1280 -> 9 kelas
+[INFO] Checkpoint dimuat: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\multicriteria_per_rasio_50pct_30ep_seed7.pth
+  Best Acc: 0.9310344827586207
+[OK] per_rasio 50% seed=7: 175 -> 93.71% | 169 -> 93.49% | multicriteria_per_rasio_50pct_30ep_seed7.pth
+[INFO] MobileNetV2 tanpa pretrained dimuat.
+[INFO] Classifier head diganti: 1280 -> 9 kelas
+[INFO] Checkpoint dimuat: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\multicriteria_per_rasio_50pct_30ep_seed99.pth
+  Best Acc: 0.9310344827586207
+[OK] per_rasio 50% seed=99: 175 -> 92.57% | 169 -> 92.31% | multicriteria_per_rasio_50pct_30ep_seed99.pth
+[INFO] MobileNetV2 tanpa pretrained dimuat.
+[INFO] Classifier head diganti: 1280 -> 9 kelas
+[INFO] Checkpoint dimuat: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\multicriteria_per_rasio_60pct_30ep_seed42.pth
+  Best Acc: 0.8793103448275862
+[OK] per_rasio 60% seed=42: 175 -> 88.57% | 169 -> 88.17% | multicriteria_per_rasio_60pct_30ep_seed42.pth
+[INFO] MobileNetV2 tanpa pretrained dimuat.
+[INFO] Classifier head diganti: 1280 -> 9 kelas
+[INFO] Checkpoint dimuat: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\multicriteria_per_rasio_60pct_30ep_seed123.pth
+  Best Acc: 0.8793103448275862
+[OK] per_rasio 60% seed=123: 175 -> 88.57% | 169 -> 88.17% | multicriteria_per_rasio_60pct_30ep_seed123.pth
+[INFO] MobileNetV2 tanpa pretrained dimuat.
+[INFO] Classifier head diganti: 1280 -> 9 kelas
+[INFO] Checkpoint dimuat: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\multicriteria_per_rasio_60pct_30ep_seed2024.pth
+  Best Acc: 0.8735632183908046
+[OK] per_rasio 60% seed=2024: 175 -> 89.71% | 169 -> 89.35% | multicriteria_per_rasio_60pct_30ep_seed2024.pth
+[INFO] MobileNetV2 tanpa pretrained dimuat.
+[INFO] Classifier head diganti: 1280 -> 9 kelas
+[INFO] Checkpoint dimuat: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\multicriteria_per_rasio_60pct_30ep_seed7.pth
+  Best Acc: 0.8908045977011494
+[OK] per_rasio 60% seed=7: 175 -> 89.71% | 169 -> 89.35% | multicriteria_per_rasio_60pct_30ep_seed7.pth
+[INFO] MobileNetV2 tanpa pretrained dimuat.
+[INFO] Classifier head diganti: 1280 -> 9 kelas
+[INFO] Checkpoint dimuat: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\multicriteria_per_rasio_60pct_30ep_seed99.pth
+  Best Acc: 0.8735632183908046
+[OK] per_rasio 60% seed=99: 175 -> 89.14% | 169 -> 88.76% | multicriteria_per_rasio_60pct_30ep_seed99.pth
+[INFO] MobileNetV2 tanpa pretrained dimuat.
+[INFO] Classifier head diganti: 1280 -> 9 kelas
+[INFO] Checkpoint dimuat: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\multicriteria_per_rasio_70pct_30ep_seed42.pth
+  Best Acc: 0.8218390804597702
+[OK] per_rasio 70% seed=42: 175 -> 88.57% | 169 -> 88.17% | multicriteria_per_rasio_70pct_30ep_seed42.pth
+[INFO] MobileNetV2 tanpa pretrained dimuat.
+[INFO] Classifier head diganti: 1280 -> 9 kelas
+[INFO] Checkpoint dimuat: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\multicriteria_per_rasio_70pct_30ep_seed123.pth
+  Best Acc: 0.8218390804597702
+[OK] per_rasio 70% seed=123: 175 -> 88.57% | 169 -> 88.17% | multicriteria_per_rasio_70pct_30ep_seed123.pth
+[INFO] MobileNetV2 tanpa pretrained dimuat.
+[INFO] Classifier head diganti: 1280 -> 9 kelas
+[INFO] Checkpoint dimuat: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\multicriteria_per_rasio_70pct_30ep_seed2024.pth
+  Best Acc: 0.8160919540229885
+[OK] per_rasio 70% seed=2024: 175 -> 89.14% | 169 -> 88.76% | multicriteria_per_rasio_70pct_30ep_seed2024.pth
+[INFO] MobileNetV2 tanpa pretrained dimuat.
+[INFO] Classifier head diganti: 1280 -> 9 kelas
+[INFO] Checkpoint dimuat: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\multicriteria_per_rasio_70pct_30ep_seed7.pth
+  Best Acc: 0.8160919540229885
+[OK] per_rasio 70% seed=7: 175 -> 87.43% | 169 -> 86.98% | multicriteria_per_rasio_70pct_30ep_seed7.pth
+[INFO] MobileNetV2 tanpa pretrained dimuat.
+[INFO] Classifier head diganti: 1280 -> 9 kelas
+[INFO] Checkpoint dimuat: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\multicriteria_per_rasio_70pct_30ep_seed99.pth
+  Best Acc: 0.8218390804597702
+[OK] per_rasio 70% seed=99: 175 -> 87.43% | 169 -> 86.98% | multicriteria_per_rasio_70pct_30ep_seed99.pth
+[INFO] MobileNetV2 tanpa pretrained dimuat.
+[INFO] Classifier head diganti: 1280 -> 9 kelas
+[INFO] Checkpoint dimuat: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\ablasi_seragam_20pct_seed42.pth
+  Best Acc: 0.9482758620689655
+[OK] seragam 20% seed=42: 175 -> 93.71% | 169 -> 93.49% | ablasi_seragam_20pct_seed42.pth
+[INFO] MobileNetV2 tanpa pretrained dimuat.
+[INFO] Classifier head diganti: 1280 -> 9 kelas
+[INFO] Checkpoint dimuat: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\ablasi_seragam_20pct_seed123.pth
+  Best Acc: 0.9425287356321839
+[OK] seragam 20% seed=123: 175 -> 93.71% | 169 -> 93.49% | ablasi_seragam_20pct_seed123.pth
+[INFO] MobileNetV2 tanpa pretrained dimuat.
+[INFO] Classifier head diganti: 1280 -> 9 kelas
+[INFO] Checkpoint dimuat: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\ablasi_seragam_20pct_seed2024.pth
+  Best Acc: 0.9367816091954023
+[OK] seragam 20% seed=2024: 175 -> 95.43% | 169 -> 95.27% | ablasi_seragam_20pct_seed2024.pth
+[INFO] MobileNetV2 tanpa pretrained dimuat.
+[INFO] Classifier head diganti: 1280 -> 9 kelas
+[INFO] Checkpoint dimuat: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\ablasi_seragam_20pct_seed7.pth
+  Best Acc: 0.9482758620689655
+[OK] seragam 20% seed=7: 175 -> 96.57% | 169 -> 96.45% | ablasi_seragam_20pct_seed7.pth
+[INFO] MobileNetV2 tanpa pretrained dimuat.
+[INFO] Classifier head diganti: 1280 -> 9 kelas
+[INFO] Checkpoint dimuat: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\ablasi_seragam_20pct_seed99.pth
+  Best Acc: 0.9425287356321839
+[OK] seragam 20% seed=99: 175 -> 94.29% | 169 -> 94.08% | ablasi_seragam_20pct_seed99.pth
+[INFO] MobileNetV2 tanpa pretrained dimuat.
+[INFO] Classifier head diganti: 1280 -> 9 kelas
+[INFO] Checkpoint dimuat: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\ablasi_seragam_30pct_seed42.pth
+  Best Acc: 0.9367816091954023
+[OK] seragam 30% seed=42: 175 -> 93.14% | 169 -> 92.90% | ablasi_seragam_30pct_seed42.pth
+[INFO] MobileNetV2 tanpa pretrained dimuat.
+[INFO] Classifier head diganti: 1280 -> 9 kelas
+[INFO] Checkpoint dimuat: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\ablasi_seragam_30pct_seed123.pth
+  Best Acc: 0.9482758620689655
+[OK] seragam 30% seed=123: 175 -> 96.57% | 169 -> 96.45% | ablasi_seragam_30pct_seed123.pth
+[INFO] MobileNetV2 tanpa pretrained dimuat.
+[INFO] Classifier head diganti: 1280 -> 9 kelas
+[INFO] Checkpoint dimuat: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\ablasi_seragam_30pct_seed2024.pth
+  Best Acc: 0.9482758620689655
+[OK] seragam 30% seed=2024: 175 -> 96.57% | 169 -> 96.45% | ablasi_seragam_30pct_seed2024.pth
+[INFO] MobileNetV2 tanpa pretrained dimuat.
+[INFO] Classifier head diganti: 1280 -> 9 kelas
+[INFO] Checkpoint dimuat: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\ablasi_seragam_30pct_seed7.pth
+  Best Acc: 0.9252873563218391
+[OK] seragam 30% seed=7: 175 -> 94.29% | 169 -> 94.08% | ablasi_seragam_30pct_seed7.pth
+[INFO] MobileNetV2 tanpa pretrained dimuat.
+[INFO] Classifier head diganti: 1280 -> 9 kelas
+[INFO] Checkpoint dimuat: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\ablasi_seragam_30pct_seed99.pth
+  Best Acc: 0.9425287356321839
+[OK] seragam 30% seed=99: 175 -> 94.29% | 169 -> 94.08% | ablasi_seragam_30pct_seed99.pth
+[INFO] MobileNetV2 tanpa pretrained dimuat.
+[INFO] Classifier head diganti: 1280 -> 9 kelas
+[INFO] Checkpoint dimuat: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\ablasi_seragam_40pct_seed42.pth
+  Best Acc: 0.9310344827586207
+[OK] seragam 40% seed=42: 175 -> 96.57% | 169 -> 96.45% | ablasi_seragam_40pct_seed42.pth
+[INFO] MobileNetV2 tanpa pretrained dimuat.
+[INFO] Classifier head diganti: 1280 -> 9 kelas
+[INFO] Checkpoint dimuat: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\ablasi_seragam_40pct_seed123.pth
+  Best Acc: 0.9367816091954023
+[OK] seragam 40% seed=123: 175 -> 94.86% | 169 -> 94.67% | ablasi_seragam_40pct_seed123.pth
+[INFO] MobileNetV2 tanpa pretrained dimuat.
+[INFO] Classifier head diganti: 1280 -> 9 kelas
+[INFO] Checkpoint dimuat: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\ablasi_seragam_40pct_seed2024.pth
+  Best Acc: 0.9310344827586207
+[OK] seragam 40% seed=2024: 175 -> 96.00% | 169 -> 95.86% | ablasi_seragam_40pct_seed2024.pth
+[INFO] MobileNetV2 tanpa pretrained dimuat.
+[INFO] Classifier head diganti: 1280 -> 9 kelas
+[INFO] Checkpoint dimuat: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\ablasi_seragam_40pct_seed7.pth
+  Best Acc: 0.9195402298850575
+[OK] seragam 40% seed=7: 175 -> 94.86% | 169 -> 94.67% | ablasi_seragam_40pct_seed7.pth
+[INFO] MobileNetV2 tanpa pretrained dimuat.
+[INFO] Classifier head diganti: 1280 -> 9 kelas
+[INFO] Checkpoint dimuat: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\ablasi_seragam_40pct_seed99.pth
+  Best Acc: 0.9310344827586207
+[OK] seragam 40% seed=99: 175 -> 95.43% | 169 -> 95.27% | ablasi_seragam_40pct_seed99.pth
+[INFO] MobileNetV2 tanpa pretrained dimuat.
+[INFO] Classifier head diganti: 1280 -> 9 kelas
+[INFO] Checkpoint dimuat: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\ablasi_seragam_50pct_seed42.pth
+  Best Acc: 0.9195402298850575
+[OK] seragam 50% seed=42: 175 -> 93.71% | 169 -> 93.49% | ablasi_seragam_50pct_seed42.pth
+[INFO] MobileNetV2 tanpa pretrained dimuat.
+[INFO] Classifier head diganti: 1280 -> 9 kelas
+[INFO] Checkpoint dimuat: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\ablasi_seragam_50pct_seed123.pth
+  Best Acc: 0.9137931034482759
+[OK] seragam 50% seed=123: 175 -> 93.71% | 169 -> 93.49% | ablasi_seragam_50pct_seed123.pth
+[INFO] MobileNetV2 tanpa pretrained dimuat.
+[INFO] Classifier head diganti: 1280 -> 9 kelas
+[INFO] Checkpoint dimuat: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\ablasi_seragam_50pct_seed2024.pth
+  Best Acc: 0.9252873563218391
+[OK] seragam 50% seed=2024: 175 -> 95.43% | 169 -> 95.27% | ablasi_seragam_50pct_seed2024.pth
+[INFO] MobileNetV2 tanpa pretrained dimuat.
+[INFO] Classifier head diganti: 1280 -> 9 kelas
+[INFO] Checkpoint dimuat: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\ablasi_seragam_50pct_seed7.pth
+  Best Acc: 0.9195402298850575
+[OK] seragam 50% seed=7: 175 -> 92.00% | 169 -> 91.72% | ablasi_seragam_50pct_seed7.pth
+[INFO] MobileNetV2 tanpa pretrained dimuat.
+[INFO] Classifier head diganti: 1280 -> 9 kelas
+[INFO] Checkpoint dimuat: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\ablasi_seragam_50pct_seed99.pth
+  Best Acc: 0.9310344827586207
+[OK] seragam 50% seed=99: 175 -> 93.14% | 169 -> 92.90% | ablasi_seragam_50pct_seed99.pth
+[INFO] MobileNetV2 tanpa pretrained dimuat.
+[INFO] Classifier head diganti: 1280 -> 9 kelas
+[INFO] Checkpoint dimuat: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\ablasi_seragam_60pct_seed42.pth
+  Best Acc: 0.8793103448275862
+[OK] seragam 60% seed=42: 175 -> 90.86% | 169 -> 90.53% | ablasi_seragam_60pct_seed42.pth
+[INFO] MobileNetV2 tanpa pretrained dimuat.
+[INFO] Classifier head diganti: 1280 -> 9 kelas
+[INFO] Checkpoint dimuat: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\ablasi_seragam_60pct_seed123.pth
+  Best Acc: 0.8735632183908046
+[OK] seragam 60% seed=123: 175 -> 87.43% | 169 -> 86.98% | ablasi_seragam_60pct_seed123.pth
+[INFO] MobileNetV2 tanpa pretrained dimuat.
+[INFO] Classifier head diganti: 1280 -> 9 kelas
+[INFO] Checkpoint dimuat: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\ablasi_seragam_60pct_seed2024.pth
+  Best Acc: 0.8793103448275862
+[OK] seragam 60% seed=2024: 175 -> 88.57% | 169 -> 88.17% | ablasi_seragam_60pct_seed2024.pth
+[INFO] MobileNetV2 tanpa pretrained dimuat.
+[INFO] Classifier head diganti: 1280 -> 9 kelas
+[INFO] Checkpoint dimuat: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\ablasi_seragam_60pct_seed7.pth
+  Best Acc: 0.8793103448275862
+[OK] seragam 60% seed=7: 175 -> 88.00% | 169 -> 87.57% | ablasi_seragam_60pct_seed7.pth
+[INFO] MobileNetV2 tanpa pretrained dimuat.
+[INFO] Classifier head diganti: 1280 -> 9 kelas
+[INFO] Checkpoint dimuat: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\ablasi_seragam_60pct_seed99.pth
+  Best Acc: 0.867816091954023
+[OK] seragam 60% seed=99: 175 -> 88.57% | 169 -> 88.17% | ablasi_seragam_60pct_seed99.pth
+[INFO] MobileNetV2 tanpa pretrained dimuat.
+[INFO] Classifier head diganti: 1280 -> 9 kelas
+[INFO] Checkpoint dimuat: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\ablasi_seragam_70pct_seed42.pth
+  Best Acc: 0.8333333333333334
+[OK] seragam 70% seed=42: 175 -> 87.43% | 169 -> 86.98% | ablasi_seragam_70pct_seed42.pth
+[INFO] MobileNetV2 tanpa pretrained dimuat.
+[INFO] Classifier head diganti: 1280 -> 9 kelas
+[INFO] Checkpoint dimuat: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\ablasi_seragam_70pct_seed123.pth
+  Best Acc: 0.8563218390804598
+[OK] seragam 70% seed=123: 175 -> 84.57% | 169 -> 84.02% | ablasi_seragam_70pct_seed123.pth
+[INFO] MobileNetV2 tanpa pretrained dimuat.
+[INFO] Classifier head diganti: 1280 -> 9 kelas
+[INFO] Checkpoint dimuat: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\ablasi_seragam_70pct_seed2024.pth
+  Best Acc: 0.8620689655172413
+[OK] seragam 70% seed=2024: 175 -> 86.29% | 169 -> 85.80% | ablasi_seragam_70pct_seed2024.pth
+[INFO] MobileNetV2 tanpa pretrained dimuat.
+[INFO] Classifier head diganti: 1280 -> 9 kelas
+[INFO] Checkpoint dimuat: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\ablasi_seragam_70pct_seed7.pth
+  Best Acc: 0.8218390804597702
+[OK] seragam 70% seed=7: 175 -> 84.00% | 169 -> 83.43% | ablasi_seragam_70pct_seed7.pth
+[INFO] MobileNetV2 tanpa pretrained dimuat.
+[INFO] Classifier head diganti: 1280 -> 9 kelas
+[INFO] Checkpoint dimuat: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\ablasi_seragam_70pct_seed99.pth
+  Best Acc: 0.8333333333333334
+[OK] seragam 70% seed=99: 175 -> 86.86% | 169 -> 86.39% | ablasi_seragam_70pct_seed99.pth
+
+====================================================================================================
+AKURASI TEST: 175 citra vs 169 citra (mean ± std ddof=1, 5 seed), selisih = 169 - 175
+====================================================================================================
+Kontrol 0%: 175 95.77 ± 0.65 | 169 95.62 ± 0.67 | selisih -0.15 pp
+
+-- Rasio 10% --
+  L1         175:  95.09 ± 0.96 | 169:  94.91 ± 0.99 | -0.17 pp
+  GM         175:  95.09 ± 0.65 | 169:  94.91 ± 0.67 | -0.17 pp
+  Entropi    175:  94.74 ± 0.75 | 169:  94.56 ± 0.77 | -0.19 pp
+  Seragam    175:  95.09 ± 0.65 | 169:  94.91 ± 0.67 | -0.17 pp
+  Per-rasio  175:  95.09 ± 0.65 | 169:  94.91 ± 0.67 | -0.17 pp
+  Val-sel    175:  94.97 ± 0.50 | 169:  94.79 ± 0.51 | -0.18 pp
+
+-- Rasio 20% --
+  L1         175:  94.29 ± 0.57 | 169:  94.08 ± 0.59 | -0.20 pp
+  GM         175:  94.40 ± 0.94 | 169:  94.20 ± 0.97 | -0.20 pp
+  Entropi    175:  95.66 ± 1.32 | 169:  95.50 ± 1.36 | -0.15 pp
+  Seragam    175:  94.74 ± 1.24 | 169:  94.56 ± 1.28 | -0.19 pp
+  Per-rasio  175:  96.34 ± 0.96 | 169:  96.21 ± 0.99 | -0.13 pp
+  Val-sel    175:  95.66 ± 1.32 | 169:  95.50 ± 1.36 | -0.15 pp
+
+-- Rasio 30% --
+  L1         175:  95.31 ± 1.24 | 169:  95.15 ± 1.28 | -0.17 pp
+  GM         175:  94.86 ± 1.46 | 169:  94.67 ± 1.51 | -0.18 pp
+  Entropi    175:  93.60 ± 0.75 | 169:  93.37 ± 0.77 | -0.23 pp
+  Seragam    175:  94.97 ± 1.53 | 169:  94.79 ± 1.59 | -0.18 pp
+  Per-rasio  175:  95.77 ± 1.49 | 169:  95.62 ± 1.54 | -0.15 pp
+  Val-sel    175:  95.31 ± 1.24 | 169:  95.15 ± 1.28 | -0.17 pp
+
+-- Rasio 40% --
+  L1         175:  94.63 ± 0.87 | 169:  94.44 ± 0.90 | -0.19 pp
+  GM         175:  93.37 ± 0.87 | 169:  93.14 ± 0.90 | -0.24 pp
+  Entropi    175:  90.29 ± 1.94 | 169:  89.94 ± 2.01 | -0.34 pp
+  Seragam    175:  95.54 ± 0.75 | 169:  95.38 ± 0.77 | -0.16 pp
+  Per-rasio  175:  95.54 ± 1.10 | 169:  95.38 ± 1.14 | -0.16 pp
+  Val-sel    175:  94.63 ± 0.87 | 169:  94.44 ± 0.90 | -0.19 pp
+
+-- Rasio 50% --
+  L1         175:  93.60 ± 0.75 | 169:  93.37 ± 0.77 | -0.23 pp
+  GM         175:  91.43 ± 0.90 | 169:  91.12 ± 0.94 | -0.30 pp
+  Entropi    175:  90.86 ± 1.62 | 169:  90.53 ± 1.67 | -0.32 pp
+  Seragam    175:  93.60 ± 1.24 | 169:  93.37 ± 1.28 | -0.23 pp
+  Per-rasio  175:  92.91 ± 1.32 | 169:  92.66 ± 1.36 | -0.25 pp
+  Val-sel    175:  92.51 ± 0.71 | 169:  92.25 ± 0.74 | -0.27 pp
+
+-- Rasio 60% --
+  L1         175:  87.20 ± 0.51 | 169:  87.34 ± 0.53 | +0.14 pp
+  GM         175:  86.51 ± 0.31 | 169:  86.04 ± 0.32 | -0.48 pp
+  Entropi    175:  91.89 ± 1.10 | 169:  91.60 ± 1.14 | -0.29 pp
+  Seragam    175:  88.69 ± 1.30 | 169:  88.28 ± 1.35 | -0.40 pp
+  Per-rasio  175:  89.14 ± 0.57 | 169:  88.76 ± 0.59 | -0.39 pp
+  Val-sel    175:  86.51 ± 0.31 | 169:  86.04 ± 0.32 | -0.48 pp
+
+-- Rasio 70% --
+  L1         175:  80.46 ± 3.17 | 169:  80.95 ± 3.28 | +0.49 pp
+  GM         175:  83.66 ± 2.04 | 169:  83.08 ± 2.12 | -0.58 pp
+  Entropi    175:  85.26 ± 1.24 | 169:  84.73 ± 1.28 | -0.52 pp
+  Seragam    175:  85.83 ± 1.48 | 169:  85.33 ± 1.53 | -0.50 pp
+  Per-rasio  175:  88.23 ± 0.77 | 169:  87.81 ± 0.79 | -0.42 pp
+  Val-sel    175:  85.26 ± 1.24 | 169:  84.73 ± 1.28 | -0.52 pp
+
+====================================================================================================
+RINGKASAN
+====================================================================================================
+Selisih mean terbesar: -0.58 pp (GM 70%)
+Selisih per seed terbesar: -0.67 pp (GM 70% seed 42)
+Peringkat 5 metode Tabel II berubah di: TIDAK ADA
+H1 per-rasio terburuk di antara 4 kriteria (175 / 169): {'10%': (False, False), '20%': (False, False), '30%': (False, False), '40%': (False, False), '50%': (False, False), '60%': (False, False), '70%': (False, False)}
+H1 per-rasio terburuk di antara 5 metode (175 / 169): {'10%': (False, False), '20%': (False, False), '30%': (False, False), '40%': (False, False), '50%': (False, False), '60%': (False, False), '70%': (False, False)}
+H2 slope paling landai: 175 -> Per-rasio | 169 -> Per-rasio
+Metode      slope175  slope169  mean175  mean169 worst175 worst169  R2_175  R2_169
+L1           -0.2135   -0.2041    91.51    91.46    15.31    14.67    0.67    0.68
+GM           -0.1910   -0.1978    91.33    91.02    12.11    12.54    0.84    0.84
+Entropi      -0.1384   -0.1433    91.76    91.46    10.51    10.89    0.74    0.74
+Seragam      -0.1473   -0.1526    92.64    92.38     9.94    10.30    0.70    0.70
+Per-rasio    -0.1351   -0.1399    93.29    93.05     7.54     7.81    0.77    0.77
+Val-sel      -0.1794   -0.1858    92.12    91.84    10.51    10.89    0.78    0.78
+
+[SELESAI] D:\S2 UMAYAH\TESIS\Pra Penelitian 2\outputs\dampak_duplikat_holdout.json

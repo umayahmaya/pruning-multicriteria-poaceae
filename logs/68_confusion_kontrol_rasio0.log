@@ -1,0 +1,28 @@
+[TRAIN] 812 gambar, 9 kelas, batch_size=32
+[VAL] 174 gambar, 9 kelas, batch_size=32
+[TEST] 175 gambar, 9 kelas, batch_size=32
+[INFO] MobileNetV2 tanpa pretrained dimuat.
+[INFO] Classifier head diganti: 1280 -> 9 kelas
+[INFO] Checkpoint dimuat: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\baseline_kontrol_rasio0_30ep_seed42.pth
+  Best Acc: 0.9482758620689655
+D:\S2 UMAYAH\TESIS\Pra Penelitian 2\venv\Lib\site-packages\torch\utils\data\dataloader.py:1102: UserWarning: 'pin_memory' argument is set as true but no accelerator is found, then device pinned memory won't be used.
+  super().__init__(loader)
+[OK] seed=42 acc=95.43% total_error=8 within=7 cross=1
+[INFO] MobileNetV2 tanpa pretrained dimuat.
+[INFO] Classifier head diganti: 1280 -> 9 kelas
+[INFO] Checkpoint dimuat: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\baseline_kontrol_rasio0_30ep_seed123.pth
+  Best Acc: 0.9482758620689655
+D:\S2 UMAYAH\TESIS\Pra Penelitian 2\venv\Lib\site-packages\torch\utils\data\dataloader.py:1102: UserWarning: 'pin_memory' argument is set as true but no accelerator is found, then device pinned memory won't be used.
+  super().__init__(loader)
+[OK] seed=123 acc=96.00% total_error=7 within=6 cross=1
+[INFO] MobileNetV2 tanpa pretrained dimuat.
+[INFO] Classifier head diganti: 1280 -> 9 kelas
+[INFO] Checkpoint dimuat: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\baseline_kontrol_rasio0_30ep_seed2024.pth
+  Best Acc: 0.9425287356321839
+D:\S2 UMAYAH\TESIS\Pra Penelitian 2\venv\Lib\site-packages\torch\utils\data\dataloader.py:1102: UserWarning: 'pin_memory' argument is set as true but no accelerator is found, then device pinned memory won't be used.
+  super().__init__(loader)
+[OK] seed=2024 acc=96.57% total_error=6 within=5 cross=1
+
+Rata-rata 3 seed: total_error=7.00  within=6.00  cross=1.00
+Pasangan paling sering tertukar: Leaf_Blast_Rice -> Brown_Spot_Rice (2.33)
+[SELESAI] D:\S2 UMAYAH\TESIS\Pra Penelitian 2\outputs\confusion_kontrol_rasio0.json

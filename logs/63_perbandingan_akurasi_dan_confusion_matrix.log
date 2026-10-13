@@ -1,0 +1,217 @@
+
+====================================================================================================
+BAGIAN 1 -- TABEL PERBANDINGAN AKURASI TEST (mean +/- std, 3 seed KONSISTEN 42/123/2024)
+====================================================================================================
+Sumber: outputs/multiseed_results.json (baseline), outputs/multiseed_single_criteria_results.json (L1/GM-Ekspansi/Entropi), outputs/multiseed_per_rasio_results.json (Multi-kriteria) -- SEED 42/123/2024 SAJA, scripts/60 SERAGAM (seed 42/43/44) TIDAK dipakai di tabel ini.
+
+--- Tabel Utama ---
+| rasio_% | metode         | acc_mean_% | acc_std_pp | n_seed | selisih_vs_baseline_pp | selisih_vs_baseline_citra | selisih_vs_terbaik_lain_pp | selisih_vs_terbaik_lain_citra | kriteria_terbaik_lain | peringkat_di_rasio_ini | adalah_terburuk |
+| ------- | -------------- | ---------- | ---------- | ------ | ---------------------- | ------------------------- | -------------------------- | ----------------------------- | --------------------- | ---------------------- | --------------- |
+| 0       | Baseline       | 95.43      | 0.81       | 3      | 0.00                   | 0.00                      | -                          | -                             | -                     | -                      | -               |
+| 10      | L1             | 95.43      | 0.81       | 3      | 0.00                   | 0.00                      | -                          | -                             | -                     | 2                      | -               |
+| 10      | GM-Ekspansi    | 95.81      | 1.17       | 3      | 0.38                   | 0.67                      | -                          | -                             | -                     | 1                      | -               |
+| 10      | Entropi        | 95.05      | 1.08       | 3      | -0.38                  | -0.67                     | -                          | -                             | -                     | 4                      | -               |
+| 10      | Multi-kriteria | 95.43      | 0.47       | 3      | 0.00                   | 0.00                      | -0.3810                    | -0.67                         | GM-Ekspansi           | 3                      | tidak           |
+| 20      | L1             | 93.90      | 0.71       | 3      | -1.52                  | -2.67                     | -                          | -                             | -                     | 4                      | -               |
+| 20      | GM-Ekspansi    | 94.86      | 1.40       | 3      | -0.57                  | -1.00                     | -                          | -                             | -                     | 3                      | -               |
+| 20      | Entropi        | 96.19      | 0.54       | 3      | 0.76                   | 1.33                      | -                          | -                             | -                     | 1                      | -               |
+| 20      | Multi-kriteria | 96.19      | 0.97       | 3      | 0.76                   | 1.33                      | +0.0000                    | +0.00                         | Entropi               | 2                      | tidak           |
+| 30      | L1             | 95.81      | 0.97       | 3      | 0.38                   | 0.67                      | -                          | -                             | -                     | 2                      | -               |
+| 30      | GM-Ekspansi    | 95.81      | 0.27       | 3      | 0.38                   | 0.67                      | -                          | -                             | -                     | 3                      | -               |
+| 30      | Entropi        | 93.71      | 0.47       | 3      | -1.71                  | -3.00                     | -                          | -                             | -                     | 4                      | -               |
+| 30      | Multi-kriteria | 96.38      | 0.27       | 3      | 0.95                   | 1.67                      | +0.5714                    | +1.00                         | L1                    | 1                      | tidak           |
+| 40      | L1             | 94.86      | 0.47       | 3      | -0.57                  | -1.00                     | -                          | -                             | -                     | 2                      | -               |
+| 40      | GM-Ekspansi    | 94.48      | 0.71       | 3      | -0.95                  | -1.67                     | -                          | -                             | -                     | 3                      | -               |
+| 40      | Entropi        | 91.43      | 0.47       | 3      | -4.00                  | -7.00                     | -                          | -                             | -                     | 4                      | -               |
+| 40      | Multi-kriteria | 96.19      | 0.27       | 3      | 0.76                   | 1.33                      | +1.3333                    | +2.33                         | L1                    | 1                      | tidak           |
+| 50      | L1             | 94.29      | 0.93       | 3      | -1.14                  | -2.00                     | -                          | -                             | -                     | 1                      | -               |
+| 50      | GM-Ekspansi    | 91.43      | 0.81       | 3      | -4.00                  | -7.00                     | -                          | -                             | -                     | 3                      | -               |
+| 50      | Entropi        | 89.71      | 0.47       | 3      | -5.71                  | -10.00                    | -                          | -                             | -                     | 4                      | -               |
+| 50      | Multi-kriteria | 92.76      | 1.43       | 3      | -2.67                  | -4.67                     | -1.5238                    | -2.67                         | L1                    | 2                      | tidak           |
+| 60      | L1             | 87.43      | 0.47       | 3      | -8.00                  | -14.00                    | -                          | -                             | -                     | 3                      | -               |
+| 60      | GM-Ekspansi    | 86.67      | 0.54       | 3      | -8.76                  | -15.33                    | -                          | -                             | -                     | 4                      | -               |
+| 60      | Entropi        | 92.57      | 0.93       | 3      | -2.86                  | -5.00                     | -                          | -                             | -                     | 1                      | -               |
+| 60      | Multi-kriteria | 89.33      | 0.54       | 3      | -6.10                  | -10.67                    | -3.2381                    | -5.67                         | Entropi               | 2                      | tidak           |
+| 70      | L1             | 82.48      | 0.71       | 3      | -12.95                 | -22.67                    | -                          | -                             | -                     | 4                      | -               |
+| 70      | GM-Ekspansi    | 84.57      | 0.93       | 3      | -10.86                 | -19.00                    | -                          | -                             | -                     | 3                      | -               |
+| 70      | Entropi        | 85.14      | 1.23       | 3      | -10.29                 | -18.00                    | -                          | -                             | -                     | 2                      | -               |
+| 70      | Multi-kriteria | 88.76      | 0.27       | 3      | -6.67                  | -11.67                    | +3.6190                    | +6.33                         | Entropi               | 1                      | tidak           |
+
+[FAKTA] 1 citra test setara 0.5714 poin persentase (175 citra total).
+[FAKTA H1] Multi-kriteria menjadi TERBURUK (peringkat 4 dari 4) di rasio: (tidak pernah)
+
+--- Regresi Linier Akurasi vs Rasio (uji H2: kemiringan paling landai?) ---
+| metode         | slope_pp_per_1pp_rasio | intercept | r_squared | p_value |
+| -------------- | ---------------------- | --------- | --------- | ------- |
+| L1             | -0.1905                | 99.65     | 0.6559    | 0.027   |
+| GM-Ekspansi    | -0.1946                | 99.73     | 0.8329    | 0.004   |
+| Entropi        | -0.1463                | 97.82     | 0.7244    | 0.015   |
+| Multi-kriteria | -0.1333                | 98.91     | 0.7451    | 0.012   |
+(slope = perubahan akurasi test dalam pp untuk tiap kenaikan 1 titik persentase rasio pemangkasan; makin mendekati 0 = makin landai)
+
+[INFO] Tabel disimpan: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\outputs\perbandingan_akurasi_test_lengkap.csv (33 baris)
+
+====================================================================================================
+BAGIAN 2 -- CONFUSION MATRIX (memuat checkpoint yang SUDAH ADA, forward pass saja, TIDAK ADA training)
+====================================================================================================
+[TRAIN] 812 gambar, 9 kelas, batch_size=32
+[VAL] 174 gambar, 9 kelas, batch_size=32
+[TEST] 175 gambar, 9 kelas, batch_size=32
+[INFO] Total checkpoint akan dievaluasi (forward pass saja): 27
+[INFO] MobileNetV2 tanpa pretrained dimuat.
+[INFO] Classifier head diganti: 1280 -> 9 kelas
+[INFO] Checkpoint dimuat: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\baseline_30ep_seed42.pth
+  Best Acc: 0.9367816091954023
+D:\S2 UMAYAH\TESIS\Pra Penelitian 2\venv\Lib\site-packages\torch\utils\data\dataloader.py:1102: UserWarning: 'pin_memory' argument is set as true but no accelerator is found, then device pinned memory won't be used.
+  super().__init__(loader)
+[OK] Baseline rasio=0% seed=42 ckpt=baseline_30ep_seed42.pth -- akurasi test=96.00%
+[INFO] MobileNetV2 tanpa pretrained dimuat.
+[INFO] Classifier head diganti: 1280 -> 9 kelas
+[INFO] Checkpoint dimuat: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\baseline_30ep_seed123.pth
+  Best Acc: 0.9310344827586207
+[OK] Baseline rasio=0% seed=123 ckpt=baseline_30ep_seed123.pth -- akurasi test=94.29%
+[INFO] MobileNetV2 tanpa pretrained dimuat.
+[INFO] Classifier head diganti: 1280 -> 9 kelas
+[INFO] Checkpoint dimuat: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\baseline_30ep_seed2024.pth
+  Best Acc: 0.9597701149425287
+[OK] Baseline rasio=0% seed=2024 ckpt=baseline_30ep_seed2024.pth -- akurasi test=96.00%
+[INFO] MobileNetV2 tanpa pretrained dimuat.
+[INFO] Classifier head diganti: 1280 -> 9 kelas
+[INFO] Checkpoint dimuat: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\ablation_l1_20pct_30ep.pth
+  Best Acc: 0.9482758620689655
+[OK] L1 rasio=20% seed=42 ckpt=ablation_l1_20pct_30ep.pth -- akurasi test=93.14%
+[INFO] MobileNetV2 tanpa pretrained dimuat.
+[INFO] Classifier head diganti: 1280 -> 9 kelas
+[INFO] Checkpoint dimuat: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\ablation_l1_20pct_30ep_seed123.pth
+  Best Acc: 0.9425287356321839
+[OK] L1 rasio=20% seed=123 ckpt=ablation_l1_20pct_30ep_seed123.pth -- akurasi test=93.71%
+[INFO] MobileNetV2 tanpa pretrained dimuat.
+[INFO] Classifier head diganti: 1280 -> 9 kelas
+[INFO] Checkpoint dimuat: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\ablation_l1_20pct_30ep_seed2024.pth
+  Best Acc: 0.9482758620689655
+[OK] L1 rasio=20% seed=2024 ckpt=ablation_l1_20pct_30ep_seed2024.pth -- akurasi test=94.86%
+[INFO] MobileNetV2 tanpa pretrained dimuat.
+[INFO] Classifier head diganti: 1280 -> 9 kelas
+[INFO] Checkpoint dimuat: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\ablation_l1_30pct_30ep.pth
+  Best Acc: 0.9367816091954023
+[OK] L1 rasio=30% seed=42 ckpt=ablation_l1_30pct_30ep.pth -- akurasi test=95.43%
+[INFO] MobileNetV2 tanpa pretrained dimuat.
+[INFO] Classifier head diganti: 1280 -> 9 kelas
+[INFO] Checkpoint dimuat: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\ablation_l1_30pct_30ep_seed123.pth
+  Best Acc: 0.9425287356321839
+[OK] L1 rasio=30% seed=123 ckpt=ablation_l1_30pct_30ep_seed123.pth -- akurasi test=97.14%
+[INFO] MobileNetV2 tanpa pretrained dimuat.
+[INFO] Classifier head diganti: 1280 -> 9 kelas
+[INFO] Checkpoint dimuat: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\ablation_l1_30pct_30ep_seed2024.pth
+  Best Acc: 0.9367816091954023
+[OK] L1 rasio=30% seed=2024 ckpt=ablation_l1_30pct_30ep_seed2024.pth -- akurasi test=94.86%
+[INFO] MobileNetV2 tanpa pretrained dimuat.
+[INFO] Classifier head diganti: 1280 -> 9 kelas
+[INFO] Checkpoint dimuat: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\ablation_gmexp_20pct_30ep.pth
+  Best Acc: 0.9482758620689655
+[OK] GM-Ekspansi rasio=20% seed=42 ckpt=ablation_gmexp_20pct_30ep.pth -- akurasi test=96.57%
+[INFO] MobileNetV2 tanpa pretrained dimuat.
+[INFO] Classifier head diganti: 1280 -> 9 kelas
+[INFO] Checkpoint dimuat: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\ablation_gmexp_20pct_30ep_seed123.pth
+  Best Acc: 0.9482758620689655
+[OK] GM-Ekspansi rasio=20% seed=123 ckpt=ablation_gmexp_20pct_30ep_seed123.pth -- akurasi test=93.14%
+[INFO] MobileNetV2 tanpa pretrained dimuat.
+[INFO] Classifier head diganti: 1280 -> 9 kelas
+[INFO] Checkpoint dimuat: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\ablation_gmexp_20pct_30ep_seed2024.pth
+  Best Acc: 0.9482758620689655
+[OK] GM-Ekspansi rasio=20% seed=2024 ckpt=ablation_gmexp_20pct_30ep_seed2024.pth -- akurasi test=94.86%
+[INFO] MobileNetV2 tanpa pretrained dimuat.
+[INFO] Classifier head diganti: 1280 -> 9 kelas
+[INFO] Checkpoint dimuat: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\ablation_gmexp_30pct_30ep.pth
+  Best Acc: 0.9310344827586207
+[OK] GM-Ekspansi rasio=30% seed=42 ckpt=ablation_gmexp_30pct_30ep.pth -- akurasi test=96.00%
+[INFO] MobileNetV2 tanpa pretrained dimuat.
+[INFO] Classifier head diganti: 1280 -> 9 kelas
+[INFO] Checkpoint dimuat: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\ablation_gmexp_30pct_30ep_seed123.pth
+  Best Acc: 0.9310344827586207
+[OK] GM-Ekspansi rasio=30% seed=123 ckpt=ablation_gmexp_30pct_30ep_seed123.pth -- akurasi test=96.00%
+[INFO] MobileNetV2 tanpa pretrained dimuat.
+[INFO] Classifier head diganti: 1280 -> 9 kelas
+[INFO] Checkpoint dimuat: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\ablation_gmexp_30pct_30ep_seed2024.pth
+  Best Acc: 0.9310344827586207
+[OK] GM-Ekspansi rasio=30% seed=2024 ckpt=ablation_gmexp_30pct_30ep_seed2024.pth -- akurasi test=95.43%
+[INFO] MobileNetV2 tanpa pretrained dimuat.
+[INFO] Classifier head diganti: 1280 -> 9 kelas
+[INFO] Checkpoint dimuat: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\ablation_entropy_20pct_30ep_traincal.pth
+  Best Acc: 0.9540229885057471
+[OK] Entropi rasio=20% seed=42 ckpt=ablation_entropy_20pct_30ep_traincal.pth -- akurasi test=96.57%
+[INFO] MobileNetV2 tanpa pretrained dimuat.
+[INFO] Classifier head diganti: 1280 -> 9 kelas
+[INFO] Checkpoint dimuat: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\ablation_entropy_20pct_30ep_traincal_seed123.pth
+  Best Acc: 0.9367816091954023
+[OK] Entropi rasio=20% seed=123 ckpt=ablation_entropy_20pct_30ep_traincal_seed123.pth -- akurasi test=95.43%
+[INFO] MobileNetV2 tanpa pretrained dimuat.
+[INFO] Classifier head diganti: 1280 -> 9 kelas
+[INFO] Checkpoint dimuat: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\ablation_entropy_20pct_30ep_traincal_seed2024.pth
+  Best Acc: 0.9252873563218391
+[OK] Entropi rasio=20% seed=2024 ckpt=ablation_entropy_20pct_30ep_traincal_seed2024.pth -- akurasi test=96.57%
+[INFO] MobileNetV2 tanpa pretrained dimuat.
+[INFO] Classifier head diganti: 1280 -> 9 kelas
+[INFO] Checkpoint dimuat: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\ablation_entropy_30pct_30ep_traincal.pth
+  Best Acc: 0.9252873563218391
+[OK] Entropi rasio=30% seed=42 ckpt=ablation_entropy_30pct_30ep_traincal.pth -- akurasi test=93.14%
+[INFO] MobileNetV2 tanpa pretrained dimuat.
+[INFO] Classifier head diganti: 1280 -> 9 kelas
+[INFO] Checkpoint dimuat: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\ablation_entropy_30pct_30ep_traincal_seed123.pth
+  Best Acc: 0.9367816091954023
+[OK] Entropi rasio=30% seed=123 ckpt=ablation_entropy_30pct_30ep_traincal_seed123.pth -- akurasi test=94.29%
+[INFO] MobileNetV2 tanpa pretrained dimuat.
+[INFO] Classifier head diganti: 1280 -> 9 kelas
+[INFO] Checkpoint dimuat: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\ablation_entropy_30pct_30ep_traincal_seed2024.pth
+  Best Acc: 0.9310344827586207
+[OK] Entropi rasio=30% seed=2024 ckpt=ablation_entropy_30pct_30ep_traincal_seed2024.pth -- akurasi test=93.71%
+[INFO] MobileNetV2 tanpa pretrained dimuat.
+[INFO] Classifier head diganti: 1280 -> 9 kelas
+[INFO] Checkpoint dimuat: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\multicriteria_per_rasio_20pct_30ep.pth
+  Best Acc: 0.9540229885057471
+[OK] Multi-kriteria rasio=20% seed=42 ckpt=multicriteria_per_rasio_20pct_30ep.pth -- akurasi test=97.14%
+[INFO] MobileNetV2 tanpa pretrained dimuat.
+[INFO] Classifier head diganti: 1280 -> 9 kelas
+[INFO] Checkpoint dimuat: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\multicriteria_per_rasio_20pct_30ep_seed123.pth
+  Best Acc: 0.9367816091954023
+[OK] Multi-kriteria rasio=20% seed=123 ckpt=multicriteria_per_rasio_20pct_30ep_seed123.pth -- akurasi test=94.86%
+[INFO] MobileNetV2 tanpa pretrained dimuat.
+[INFO] Classifier head diganti: 1280 -> 9 kelas
+[INFO] Checkpoint dimuat: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\multicriteria_per_rasio_20pct_30ep_seed2024.pth
+  Best Acc: 0.9367816091954023
+[OK] Multi-kriteria rasio=20% seed=2024 ckpt=multicriteria_per_rasio_20pct_30ep_seed2024.pth -- akurasi test=96.57%
+[INFO] MobileNetV2 tanpa pretrained dimuat.
+[INFO] Classifier head diganti: 1280 -> 9 kelas
+[INFO] Checkpoint dimuat: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\multicriteria_per_rasio_30pct_30ep_seed42.pth
+  Best Acc: 0.9482758620689655
+[OK] Multi-kriteria rasio=30% seed=42 ckpt=multicriteria_per_rasio_30pct_30ep_seed42.pth -- akurasi test=96.57%
+[INFO] MobileNetV2 tanpa pretrained dimuat.
+[INFO] Classifier head diganti: 1280 -> 9 kelas
+[INFO] Checkpoint dimuat: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\multicriteria_per_rasio_30pct_30ep_seed123.pth
+  Best Acc: 0.9425287356321839
+[OK] Multi-kriteria rasio=30% seed=123 ckpt=multicriteria_per_rasio_30pct_30ep_seed123.pth -- akurasi test=96.57%
+[INFO] MobileNetV2 tanpa pretrained dimuat.
+[INFO] Classifier head diganti: 1280 -> 9 kelas
+[INFO] Checkpoint dimuat: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\multicriteria_per_rasio_30pct_30ep_seed2024.pth
+  Best Acc: 0.9482758620689655
+[OK] Multi-kriteria rasio=30% seed=2024 ckpt=multicriteria_per_rasio_30pct_30ep_seed2024.pth -- akurasi test=96.00%
+
+--- Ringkasan per grup (metode x rasio) ---
+| metode         | rasio_% | kelas_paling_sering_salah | jumlah_error | pasangan_paling_tertukar           | nilai_pasangan | error_within_family | error_cross_family | total_error |
+| -------------- | ------- | ------------------------- | ------------ | ---------------------------------- | -------------- | ------------------- | ------------------ | ----------- |
+| Baseline       | 0       | Leaf_Blast_Rice           | 3.00         | Leaf_Blast_Rice -> Brown_Spot_Rice | 3.00           | 7.00                | 1.00               | 8.00        |
+| L1             | 20      | Leaf_Blast_Rice           | 3.67         | Leaf_Blast_Rice -> Brown_Spot_Rice | 3.67           | 9.00                | 1.67               | 10.67       |
+| L1             | 30      | Leaf_Blast_Rice           | 2.00         | Leaf_Blast_Rice -> Brown_Spot_Rice | 2.00           | 6.00                | 1.33               | 7.33        |
+| GM-Ekspansi    | 20      | Leaf_Blast_Rice           | 2.67         | Leaf_Blast_Rice -> Brown_Spot_Rice | 2.33           | 7.00                | 2.00               | 9.00        |
+| GM-Ekspansi    | 30      | Leaf_Blast_Rice           | 2.00         | Leaf_Blast_Rice -> Brown_Spot_Rice | 2.00           | 6.33                | 1.00               | 7.33        |
+| Entropi        | 20      | Leaf_Blast_Rice           | 2.00         | Leaf_Blast_Rice -> Brown_Spot_Rice | 2.00           | 5.67                | 1.00               | 6.67        |
+| Entropi        | 30      | Leaf_Blast_Rice           | 4.00         | Leaf_Blast_Rice -> Brown_Spot_Rice | 4.00           | 9.00                | 2.00               | 11.00       |
+| Multi-kriteria | 20      | Leaf_Blast_Rice           | 3.00         | Leaf_Blast_Rice -> Brown_Spot_Rice | 3.00           | 6.00                | 0.67               | 6.67        |
+| Multi-kriteria | 30      | Leaf_Blast_Rice           | 2.67         | Leaf_Blast_Rice -> Brown_Spot_Rice | 2.67           | 6.33                | 0.00               | 6.33        |
+
+[INFO] Confusion matrix (detail penuh) disimpan: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\outputs\confusion_matrix_perbandingan.csv (155 baris)
+[INFO] Gambar confusion matrix disimpan: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\outputs\confusion_matrix_perbandingan.png (dpi=200)
+
+====================================================================================================
+[SELESAI] Data mentah saja -- TIDAK ada kesimpulan metode mana yang lebih baik.
+====================================================================================================

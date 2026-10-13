@@ -292,7 +292,9 @@ def compute_importance_scores(l1_scores, bn_scores, entropy_scores,
 
     Args:
         l1_scores: dict skor L1 mentah
-        bn_scores: dict skor BN mentah
+        bn_scores: dict skor kriteria kedua mentah. Nama parameter dipertahankan
+            dari formula lama (BN gamma). Formula aktif mengisinya dengan skor
+            GM-Ekspansi (CLAUDE.md Bagian 2), skrip lama (03/04/12) dengan BN gamma.
         entropy_scores: dict skor entropi mentah
         w1, w2, w3: bobot (wajib diisi eksplisit, tidak ada default)
 
@@ -306,7 +308,7 @@ def compute_importance_scores(l1_scores, bn_scores, entropy_scores,
     assert w1 >= 0 and w2 >= 0 and w3 >= 0, \
         "Semua bobot harus >= 0"
 
-    print(f"[WSM] Bobot: w1(L1)={w1:.4f}, w2(BN)={w2:.4f}, w3(H)={w3:.4f}")
+    print(f"[WSM] Bobot: w1(L1)={w1:.4f}, w2(kriteria 2: GM-Ekspansi, atau BN di formula lama)={w2:.4f}, w3(H)={w3:.4f}")
     print(f"[WSM] Verifikasi: w1+w2+w3 = {total_weight:.4f}")
 
     # Normalisasi min-maks per lapisan

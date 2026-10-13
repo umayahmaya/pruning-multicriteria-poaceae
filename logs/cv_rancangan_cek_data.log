@@ -1,0 +1,22 @@
+[1] total citra: 1161 | per split: {'train': 812, 'val': 174, 'test': 175}
+    per kelas: {'Brown_Spot_Rice': 129, 'Common_Rust_Corn': 129, 'Gray_Leaf_Spot_Corn': 129, 'Healthy_Corn': 129, 'Healthy_Rice': 129, 'Healthy_Sugarcane': 129, 'Leaf_Blast_Rice': 129, 'Mosaic_Sugarcane': 129, 'Rust_Sugarcane': 129}
+[2a] pasangan (kelas, nama file) unik: 1161 | nama bertabrakan antar split: 0 []
+[2b] isi file unik (SHA-256): 1135 dari 1161 | grup duplikat: 25 | duplikat lintas split: 9 | duplikat lintas kelas: 0
+      [('train', 'Brown_Spot_Rice', 'Brown_spot  (167).jpg'), ('train', 'Brown_Spot_Rice', 'Brown_spot  (238).jpg')]
+      [('train', 'Gray_Leaf_Spot_Corn', 'DSC_0442.JPG'), ('test', 'Gray_Leaf_Spot_Corn', 'image_65.JPG')]
+      [('train', 'Gray_Leaf_Spot_Corn', 'DSC_0571.JPG'), ('train', 'Gray_Leaf_Spot_Corn', 'image_186.JPG')]
+      [('train', 'Gray_Leaf_Spot_Corn', 'image_191.JPG'), ('test', 'Gray_Leaf_Spot_Corn', 'DSC_0576.JPG')]
+      [('train', 'Healthy_Rice', 'Healthy_rice_leaf  (4).jpg'), ('val', 'Healthy_Rice', 'Healthy_rice_leaf  (3).jpg')]
+      [('train', 'Healthy_Rice', 'Healthy_rice_leaf  (41).jpg'), ('train', 'Healthy_Rice', 'Healthy_rice_leaf  (42).jpg')]
+      [('train', 'Healthy_Sugarcane', 'healthy (199).jpeg'), ('train', 'Healthy_Sugarcane', 'healthy (211).jpeg')]
+      [('train', 'Healthy_Sugarcane', 'healthy (254).jpeg'), ('train', 'Healthy_Sugarcane', 'healthy (256).jpeg')]
+      [('train', 'Healthy_Sugarcane', 'healthy (398).jpeg'), ('val', 'Healthy_Sugarcane', 'healthy (227).jpeg')]
+      [('train', 'Healthy_Sugarcane', 'healthy (489).jpeg'), ('train', 'Healthy_Sugarcane', 'healthy (494).jpeg')]
+[3] simulasi fold (tanpa menulis apa pun):
+    fold 1: latih 754, val 174 (per kelas 19-20), uji 233 (per kelas 25-26) | asal citra uji di hold-out: {'train': 156, 'val': 38, 'test': 39}
+    fold 2: latih 755, val 174 (per kelas 19-20), uji 232 (per kelas 25-26) | asal citra uji di hold-out: {'train': 162, 'val': 35, 'test': 35}
+    fold 3: latih 755, val 174 (per kelas 19-20), uji 232 (per kelas 25-26) | asal citra uji di hold-out: {'train': 165, 'val': 32, 'test': 35}
+    fold 4: latih 755, val 174 (per kelas 19-20), uji 232 (per kelas 25-26) | asal citra uji di hold-out: {'train': 161, 'val': 37, 'test': 34}
+    fold 5: latih 755, val 174 (per kelas 19-20), uji 232 (per kelas 25-26) | asal citra uji di hold-out: {'train': 168, 'val': 32, 'test': 32}
+[4] disk D: bebas 33.5 GB dari 223.7 GB | ukuran dataset_split ~0,78 GB (salinan 5 fold ~3,9 GB, hardlink ~0 GB) | checkpoint CV 150 x ~4-9 MB ~0,9 GB
+    filesystem mendukung hardlink: True

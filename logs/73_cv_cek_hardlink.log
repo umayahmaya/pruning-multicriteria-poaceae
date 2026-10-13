@@ -1,0 +1,64 @@
+fold1/train/Healthy_Rice/Healthy_rice_leaf  (69).jpg: st_nlink cv=1 sumber=1 | file-id cv=562949953598906 sumber=844424930152587 | sama=False
+fold1/train/Healthy_Sugarcane/healthy (193).jpeg: st_nlink cv=1 sumber=1 | file-id cv=562949953598943 sumber=844424930152175 | sama=False
+fold1/train/Brown_Spot_Rice/Brown_spot  (211).jpg: st_nlink cv=1 sumber=1 | file-id cv=1125899906864400 sumber=844424930152241 | sama=False
+fold1/train/Healthy_Corn/IMG_20240210_155927.jpg: st_nlink cv=1 sumber=1 | file-id cv=844424930309428 sumber=844424930152628 | sama=False
+fold1/val/Leaf_Blast_Rice/Leaf_blast  (296).jpg: st_nlink cv=1 sumber=1 | file-id cv=562949953599388 sumber=844424930152823 | sama=False
+fold1/val/Leaf_Blast_Rice/Leaf_blast  (248).jpg: st_nlink cv=1 sumber=1 | file-id cv=562949953599382 sumber=844424930153223 | sama=False
+fold1/val/Healthy_Sugarcane/healthy (203).jpeg: st_nlink cv=1 sumber=1 | file-id cv=562949953599360 sumber=844424930153295 | sama=False
+fold1/val/Healthy_Corn/healty_original_IMG_20230102_162639_Bokeh.jpg_6e853edb-1c8c-4f71-ac9f-6e9626414b15.jpg: st_nlink cv=1 sumber=1 | file-id cv=562949953599332 sumber=844424930152487 | sama=False
+fold1/test/Healthy_Rice/Healthy_rice_leaf  (54).jpg: st_nlink cv=1 sumber=1 | file-id cv=562949953599562 sumber=844424930152346 | sama=False
+fold1/test/Healthy_Corn/IMG_20240210_161459.png: st_nlink cv=1 sumber=1 | file-id cv=562949953599530 sumber=844424930152508 | sama=False
+fold1/test/Healthy_Sugarcane/healthy (470).jpeg: st_nlink cv=1 sumber=1 | file-id cv=562949953599590 sumber=844424930152980 | sama=False
+fold1/test/Gray_Leaf_Spot_Corn/DSC_1804.JPG: st_nlink cv=1 sumber=1 | file-id cv=562949953599493 sumber=844424930153106 | sama=False
+fold2/train/Leaf_Blast_Rice/Leaf_blast  (184).jpg: st_nlink cv=1 sumber=1 | file-id cv=562949953600196 sumber=844424930152236 | sama=False
+fold2/train/Common_Rust_Corn/IMG_20230429_181806.png: st_nlink cv=1 sumber=1 | file-id cv=562949953599817 sumber=844424930152907 | sama=False
+fold2/train/Healthy_Corn/IMG_20240210_161343__01.png: st_nlink cv=1 sumber=1 | file-id cv=562949953599965 sumber=844424930152179 | sama=False
+fold2/train/Common_Rust_Corn/IMG_20230429_181818.png: st_nlink cv=1 sumber=1 | file-id cv=562949953599818 sumber=844424930153145 | sama=False
+fold2/val/Common_Rust_Corn/IMG_20230429_180716.png: st_nlink cv=1 sumber=1 | file-id cv=562949953600443 sumber=844424930153173 | sama=False
+fold2/val/Rust_Sugarcane/rust (2).jpeg: st_nlink cv=1 sumber=1 | file-id cv=562949953600584 sumber=844424930152408 | sama=False
+fold2/val/Healthy_Corn/IMG_20240210_160412.png: st_nlink cv=1 sumber=1 | file-id cv=562949953600485 sumber=844424930152974 | sama=False
+fold2/val/Mosaic_Sugarcane/mosaic (11).jpeg: st_nlink cv=1 sumber=1 | file-id cv=562949953600561 sumber=844424930153178 | sama=False
+fold2/test/Mosaic_Sugarcane/mosaic (163).jpeg: st_nlink cv=1 sumber=1 | file-id cv=562949953600789 sumber=1125899906863329 | sama=False
+fold2/test/Rust_Sugarcane/rust (199).jpeg: st_nlink cv=1 sumber=1 | file-id cv=562949953600817 sumber=844424930152683 | sama=False
+fold2/test/Leaf_Blast_Rice/Leaf_blast  (112).jpg: st_nlink cv=1 sumber=1 | file-id cv=562949953600762 sumber=844424930153281 | sama=False
+fold2/test/Common_Rust_Corn/IMG_20230429_181447.png: st_nlink cv=1 sumber=1 | file-id cv=562949953600640 sumber=844424930152671 | sama=False
+fold3/train/Healthy_Corn/healty_original_DSC_1450.JPG_94574e91-e938-47e4-b78b-a646d43c837f.JPG: st_nlink cv=1 sumber=1 | file-id cv=562949953601160 sumber=1125899906863399 | sama=False
+fold3/train/Common_Rust_Corn/IMG_20230429_180934.png: st_nlink cv=1 sumber=1 | file-id cv=562949953600942 sumber=844424930153004 | sama=False
+fold3/train/Brown_Spot_Rice/Brown_spot  (77).jpg: st_nlink cv=1 sumber=1 | file-id cv=562949953600915 sumber=844424930152511 | sama=False
+fold3/train/Rust_Sugarcane/rust (389).jpeg: st_nlink cv=1 sumber=1 | file-id cv=562949953601548 sumber=844424930153243 | sama=False
+fold3/val/Healthy_Rice/Healthy_rice_leaf  (120).jpg: st_nlink cv=1 sumber=1 | file-id cv=562949953601672 sumber=1125899906863117 | sama=False
+fold3/val/Leaf_Blast_Rice/Leaf_blast  (150).jpg: st_nlink cv=1 sumber=1 | file-id cv=562949953601710 sumber=1125899906863851 | sama=False
+fold3/val/Mosaic_Sugarcane/mosaic (232).jpeg: st_nlink cv=1 sumber=1 | file-id cv=562949953654588 sumber=844424930152746 | sama=False
+fold3/val/Common_Rust_Corn/IMG_20230429_181004.png: st_nlink cv=1 sumber=1 | file-id cv=562949953601610 sumber=844424930152270 | sama=False
+fold3/test/Healthy_Corn/IMG_20240210_161544.jpg: st_nlink cv=1 sumber=1 | file-id cv=562949953654715 sumber=844424930152457 | sama=False
+fold3/test/Healthy_Rice/Healthy_rice_leaf  (152).jpg: st_nlink cv=1 sumber=1 | file-id cv=562949953654737 sumber=844424930152332 | sama=False
+fold3/test/Healthy_Corn/IMG_20240210_160412.png: st_nlink cv=1 sumber=1 | file-id cv=562949953654705 sumber=844424930152974 | sama=False
+fold3/test/Leaf_Blast_Rice/Leaf_blast  (188).jpg: st_nlink cv=1 sumber=1 | file-id cv=562949953654784 sumber=844424930153047 | sama=False
+fold4/train/Rust_Sugarcane/rust (124).jpeg: st_nlink cv=1 sumber=1 | file-id cv=562949953655523 sumber=844424930153053 | sama=False
+fold4/train/Gray_Leaf_Spot_Corn/IMG_20240210_162448.jpg: st_nlink cv=1 sumber=1 | file-id cv=562949953655071 sumber=844424930152866 | sama=False
+fold4/train/Leaf_Blast_Rice/Leaf_blast  (56).jpg: st_nlink cv=1 sumber=1 | file-id cv=562949953655431 sumber=844424930152667 | sama=False
+fold4/train/Healthy_Sugarcane/healthy (516).jpeg: st_nlink cv=1 sumber=1 | file-id cv=562949953655353 sumber=844424930153235 | sama=False
+fold4/val/Healthy_Sugarcane/healthy (497).jpeg: st_nlink cv=1 sumber=1 | file-id cv=562949953655722 sumber=844424930152212 | sama=False
+fold4/val/Leaf_Blast_Rice/Leaf_blast  (74).jpg: st_nlink cv=1 sumber=1 | file-id cv=562949953655743 sumber=1125899906863729 | sama=False
+fold4/val/Healthy_Corn/IMG_20240210_160418.png: st_nlink cv=1 sumber=1 | file-id cv=562949953655673 sumber=844424930152590 | sama=False
+fold4/val/Brown_Spot_Rice/Brown_spot  (46).jpg: st_nlink cv=1 sumber=1 | file-id cv=562949953655619 sumber=844424930152690 | sama=False
+fold4/test/Rust_Sugarcane/rust (146).jpeg: st_nlink cv=1 sumber=1 | file-id cv=562949953656002 sumber=1125899906863272 | sama=False
+fold4/test/Healthy_Sugarcane/healthy (345).jpeg: st_nlink cv=1 sumber=1 | file-id cv=562949953655933 sumber=844424930152752 | sama=False
+fold4/test/Brown_Spot_Rice/Brown_spot  (122).jpg: st_nlink cv=1 sumber=1 | file-id cv=562949953655791 sumber=844424930152692 | sama=False
+fold4/test/Brown_Spot_Rice/Brown_spot  (91).jpg: st_nlink cv=1 sumber=1 | file-id cv=562949953655811 sumber=844424930152850 | sama=False
+fold5/train/Healthy_Rice/Healthy_rice_leaf  (9).jpg: st_nlink cv=1 sumber=1 | file-id cv=562949953656438 sumber=1125899906862935 | sama=False
+fold5/train/Rust_Sugarcane/rust (71).jpeg: st_nlink cv=1 sumber=1 | file-id cv=562949953656761 sumber=1125899906863075 | sama=False
+fold5/train/Rust_Sugarcane/rust (267).jpeg: st_nlink cv=1 sumber=1 | file-id cv=562949953656718 sumber=844424930152952 | sama=False
+fold5/train/Mosaic_Sugarcane/mosaic (435).jpeg: st_nlink cv=1 sumber=1 | file-id cv=562949953656673 sumber=844424930152417 | sama=False
+fold5/val/Brown_Spot_Rice/Brown_spot  (104).jpg: st_nlink cv=1 sumber=1 | file-id cv=562949953656770 sumber=844424930152770 | sama=False
+fold5/val/Rust_Sugarcane/rust (130).jpeg: st_nlink cv=1 sumber=1 | file-id cv=562949953656934 sumber=844424930153034 | sama=False
+fold5/val/Leaf_Blast_Rice/Leaf_blast  (260).jpg: st_nlink cv=1 sumber=1 | file-id cv=562949953656902 sumber=844424930152250 | sama=False
+fold5/val/Healthy_Rice/Healthy_rice_leaf  (128).jpg: st_nlink cv=1 sumber=1 | file-id cv=562949953656859 sumber=844424930153032 | sama=False
+fold5/test/Gray_Leaf_Spot_Corn/DSC_1747.JPG: st_nlink cv=1 sumber=1 | file-id cv=562949953657018 sumber=844424930152643 | sama=False
+fold5/test/Mosaic_Sugarcane/mosaic (292).jpeg: st_nlink cv=1 sumber=1 | file-id cv=562949953657147 sumber=844424930152719 | sama=False
+fold5/test/Healthy_Corn/IMG_20240210_160136.png: st_nlink cv=1 sumber=1 | file-id cv=562949953657040 sumber=844424930152791 | sama=False
+fold5/test/Mosaic_Sugarcane/mosaic (174).jpeg: st_nlink cv=1 sumber=1 | file-id cv=562949953657141 sumber=844424930152583 | sama=False
+
+SAMPEL: 60 file | st_nlink>1: 0 | file-id sama dengan sumber: 0
+SELURUH dataset_cv: 5675 file | st_nlink>1: 0
+KESIMPULAN: SALINAN PENUH

@@ -1,0 +1,70 @@
+
+====================================================================================================
+TAHAP A -- PEMETAAN TITIK YANG SUDAH ADA (diurutkan berdasarkan MACs)
+====================================================================================================
+| config  | rasio_% | macs           | params  | test_acc_mean_% | test_acc_std_pp | sumber                                                                                                                                                                            |
+| ------- | ------- | -------------- | ------- | --------------- | --------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| seragam | 70      | 131081081.0000 | 971395  | 88.76           | 0.27            | outputs/multicriteria_per_rasio.json + multiseed_per_rasio_results.json (3 seed, diukur, formula sama persis dgn SERAGAM skrip 60 -- diverifikasi MACs/params identik utk 10-50%) |
+| seragam | 60      | 159010199.0000 | 1152036 | 89.33           | 0.54            | outputs/multicriteria_per_rasio.json + multiseed_per_rasio_results.json (3 seed, diukur, formula sama persis dgn SERAGAM skrip 60 -- diverifikasi MACs/params identik utk 10-50%) |
+| seragam | 50      | 186462400.0000 | 1331945 | 92.57           | 1.40            | scripts/60 (3 seed, diukur)                                                                                                                                                       |
+| adaptif | 50      | 214583941.0000 | 1307729 | 95.24           | 1.94            | scripts/60 (3 seed, diukur)                                                                                                                                                       |
+| seragam | 40      | 215008722.0000 | 1513575 | 96.00           | 0.93            | scripts/60 (3 seed, diukur)                                                                                                                                                       |
+| adaptif | 40      | 240530862.0000 | 1528671 | 95.24           | 0.54            | scripts/60 (3 seed, diukur)                                                                                                                                                       |
+| seragam | 30      | 242937840.0000 | 1694216 | 95.81           | 1.08            | scripts/60 (3 seed, diukur)                                                                                                                                                       |
+| adaptif | 30      | 257987504.0000 | 1770664 | 96.00           | 1.23            | scripts/60 (3 seed, diukur)                                                                                                                                                       |
+| seragam | 20      | 270836921.0000 | 1874851 | 94.29           | 1.68            | scripts/60 (3 seed, diukur)                                                                                                                                                       |
+| adaptif | 20      | 279471015.0000 | 1918691 | 94.86           | 0.93            | scripts/60 (3 seed, diukur)                                                                                                                                                       |
+| seragam | 10      | 298766039.0000 | 2055492 | 96.19           | 1.17            | scripts/60 (3 seed, diukur)                                                                                                                                                       |
+| adaptif | 10      | 300943991.0000 | 2101020 | 95.05           | 1.08            | scripts/60 (3 seed, diukur)                                                                                                                                                       |
+| seragam | 0       | 326220000.0000 | 2235401 | 95.43           | 0.81            | outputs/multiseed_results.json (baseline, 3 seed, diukur, tidak bergantung formula I(c))                                                                                          |
+
+====================================================================================================
+TAHAP B -- KURVA AKURASI VS MACS
+====================================================================================================
+| adaptif_rasio_% | adaptif_macs | seragam_macs_pembanding | selisih_macs_% | adaptif_acc_% | seragam_acc_%_(*) | selisih_acc_pp | status                               |
+| --------------- | ------------ | ----------------------- | -------------- | ------------- | ----------------- | -------------- | ------------------------------------ |
+| 50              | 214583941    | 214583941               | 0.00           | 95.24         | 95.95             | -0.71          | INTERPOLASI (antara seragam 50%-40%) |
+| 40              | 240530862    | 240530862               | 0.00           | 95.24         | 95.83             | -0.59          | INTERPOLASI (antara seragam 40%-30%) |
+| 30              | 257987504    | 257987504               | 0.00           | 96.00         | 94.99             | 1.01           | INTERPOLASI (antara seragam 30%-20%) |
+| 20              | 279471015    | 279471015               | 0.00           | 94.86         | 94.87             | -0.02          | INTERPOLASI (antara seragam 20%-10%) |
+| 10              | 300943991    | 300943991               | 0.00           | 95.05         | 96.13             | -1.08          | INTERPOLASI (antara seragam 10%-0%)  |
+(*) akurasi SERAGAM pada MACs yang SAMA dengan ADAPTIF -- PENGUKURAN kalau ADAPTIF berada dalam 0.1% dari satu titik SERAGAM asli, kalau tidak INTERPOLASI linier antara dua titik SERAGAM yang mengapit (ditandai jelas di kolom status).
+
+====================================================================================================
+TAHAP B -- KURVA AKURASI VS PARAMS
+====================================================================================================
+| adaptif_rasio_% | adaptif_params | seragam_params_pembanding | selisih_params_% | adaptif_acc_% | seragam_acc_%_(*) | selisih_acc_pp | status                               |
+| --------------- | -------------- | ------------------------- | ---------------- | ------------- | ----------------- | -------------- | ------------------------------------ |
+| 50              | 1307729        | 1307729                   | 0.00             | 95.24         | 92.14             | 3.10           | INTERPOLASI (antara seragam 60%-50%) |
+| 40              | 1528671        | 1528671                   | 0.00             | 95.24         | 95.98             | -0.75          | INTERPOLASI (antara seragam 40%-30%) |
+| 30              | 1770664        | 1770664                   | 0.00             | 96.00         | 95.16             | 0.84           | INTERPOLASI (antara seragam 30%-20%) |
+| 20              | 1918691        | 1918691                   | 0.00             | 94.86         | 94.75             | 0.11           | INTERPOLASI (antara seragam 20%-10%) |
+| 10              | 2101020        | 2101020                   | 0.00             | 95.05         | 96.00             | -0.95          | INTERPOLASI (antara seragam 10%-0%)  |
+(*) akurasi SERAGAM pada params yang SAMA dengan ADAPTIF -- PENGUKURAN kalau ADAPTIF berada dalam 0.1% dari satu titik SERAGAM asli, kalau tidak INTERPOLASI linier antara dua titik SERAGAM yang mengapit (ditandai jelas di kolom status).
+
+====================================================================================================
+TAHAP C -- RASIO SERAGAM YANG SETARA MACS (interpolasi balik dari MACs ke rasio)
+====================================================================================================
+| adaptif_rasio_% | adaptif_macs | rasio_seragam_setara_% | status                |
+| --------------- | ------------ | ---------------------- | --------------------- |
+| 50              | 214583941    | 40.15                  | INTERPOLASI (50%-40%) |
+| 40              | 240530862    | 30.86                  | INTERPOLASI (40%-30%) |
+| 30              | 257987504    | 24.61                  | INTERPOLASI (30%-20%) |
+| 20              | 279471015    | 16.91                  | INTERPOLASI (20%-10%) |
+| 10              | 300943991    | 9.21                   | INTERPOLASI (10%-0%)  |
+
+====================================================================================================
+TAHAP D -- TITIK SERAGAM YANG PERLU DIUKUR LANGSUNG (DAFTAR SAJA, TIDAK DIJALANKAN)
+====================================================================================================
+Rasio SERAGAM yang sudah diukur langsung: [0, 10, 20, 30, 40, 50, 60, 70]
+Rasio SERAGAM setara hasil Tahap C yang BELUM ada pengukuran langsung: [9.2, 16.9, 24.6, 30.9, 40.1]
+
+[INFO] Kalau 5 rasio ini diukur langsung (3 seed masing-masing, 15 run baru), estimasi waktu = 15 x 50.38 menit/run (rerata AKTUAL skrip 60) = 756 menit = 12.60 jam.
+[INGAT] Daftar ini TIDAK dijalankan -- murni identifikasi, sesuai instruksi.
+
+[INFO] Tabel disimpan: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\outputs\perbandingan_pada_macs_setara.csv (33 baris)
+[INFO] Grafik disimpan: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\outputs\kurva_akurasi_vs_macs.png (dpi=200)
+
+====================================================================================================
+[SELESAI] Data mentah saja -- TIDAK ada kesimpulan konfigurasi mana yang lebih baik.
+====================================================================================================

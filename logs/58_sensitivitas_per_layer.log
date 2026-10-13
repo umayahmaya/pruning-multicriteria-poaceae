@@ -1,0 +1,212 @@
+[INFO] MobileNetV2 tanpa pretrained dimuat.
+[INFO] Classifier head diganti: 1280 -> 9 kelas
+[INFO] Checkpoint dimuat: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\baseline_9class.pth
+  Best Acc: 0.9367816091954023
+[INFO] Bobot dipakai (rasio acuan 20%): w_L1=0.2797, w_GM=0.2797, w_Ent=0.4405
+[TRAIN] 812 gambar, 9 kelas, batch_size=32
+[VAL] 174 gambar, 9 kelas, batch_size=32
+[TEST] 175 gambar, 9 kelas, batch_size=32
+
+[INFO] Menghitung skor mentah L1, GM-Ekspansi, Entropi, dan I(c) (sekali, dipakai ulang)...
+[L1-Norm] Dihitung untuk 16 lapisan depthwise (skip t=1)
+[GM-Ekspansi] Dihitung untuk 16 lapisan (skip t=1)
+[Entropi] Dihitung untuk 16 lapisan menggunakan 180 gambar kalibrasi (20 per kelas x 9 kelas, seed=42)
+[WSM] Bobot: w1(L1)=0.2797, w2(BN)=0.2797, w3(H)=0.4405
+[WSM] Verifikasi: w1+w2+w3 = 1.0000
+[WSM] Skor gabungan dihitung untuk 16 lapisan
+
+[INFO] Menghitung akurasi baseline (TANPA pemangkasan) di validasi...
+D:\S2 UMAYAH\TESIS\Pra Penelitian 2\venv\Lib\site-packages\torch\utils\data\dataloader.py:1102: UserWarning: 'pin_memory' argument is set as true but no accelerator is found, then device pinned memory won't be used.
+  super().__init__(loader)
+[INFO] Akurasi baseline (val): 93.68% (satu evaluasi ~23.67 detik)
+[INFO] Estimasi kasar waktu 16 layer x 7 rasio = 112 evaluasi: ~44.2 menit (model terpangkas biasanya SAMA cepat atau lebih cepat dari baseline, jadi ini perkiraan batas ATAS, bukan pasti)
+
+==========================================================================================
+TAHAP A -- PENGUKURAN SENSITIVITAS (satu layer dipangkas, 16 layer lain utuh)
+==========================================================================================
+
+[INFO] Melanjutkan dari sensitivitas_per_layer.csv: 86 percobaan sudah ada, DIPAKAI ULANG (tidak dihitung ulang).
+[Pruning] Rasio: 30%
+  Channel total  : 576
+  Channel dipangkas: 172
+  Channel tersisa  : 404
+[PROGRES] layer_idx=12 block_idx=14 rasio=30% -> akurasi=87.93% (1 baru selesai, 86 dipakai ulang, 87/112 total)
+[Pruning] Rasio: 40%
+  Channel total  : 576
+  Channel dipangkas: 230
+  Channel tersisa  : 346
+[PROGRES] layer_idx=12 block_idx=14 rasio=40% -> akurasi=86.21% (2 baru selesai, 86 dipakai ulang, 88/112 total)
+[Pruning] Rasio: 50%
+  Channel total  : 576
+  Channel dipangkas: 288
+  Channel tersisa  : 288
+[PROGRES] layer_idx=12 block_idx=14 rasio=50% -> akurasi=79.89% (3 baru selesai, 86 dipakai ulang, 89/112 total)
+[Pruning] Rasio: 60%
+  Channel total  : 576
+  Channel dipangkas: 345
+  Channel tersisa  : 231
+[PROGRES] layer_idx=12 block_idx=14 rasio=60% -> akurasi=78.74% (4 baru selesai, 86 dipakai ulang, 90/112 total)
+[Pruning] Rasio: 70%
+  Channel total  : 576
+  Channel dipangkas: 403
+  Channel tersisa  : 173
+[PROGRES] layer_idx=12 block_idx=14 rasio=70% -> akurasi=52.87% (5 baru selesai, 86 dipakai ulang, 91/112 total)
+[Pruning] Rasio: 10%
+  Channel total  : 960
+  Channel dipangkas: 96
+  Channel tersisa  : 864
+[PROGRES] layer_idx=13 block_idx=15 rasio=10% -> akurasi=92.53% (6 baru selesai, 86 dipakai ulang, 92/112 total)
+[Pruning] Rasio: 20%
+  Channel total  : 960
+  Channel dipangkas: 192
+  Channel tersisa  : 768
+[PROGRES] layer_idx=13 block_idx=15 rasio=20% -> akurasi=91.95% (7 baru selesai, 86 dipakai ulang, 93/112 total)
+[Pruning] Rasio: 30%
+  Channel total  : 960
+  Channel dipangkas: 288
+  Channel tersisa  : 672
+[PROGRES] layer_idx=13 block_idx=15 rasio=30% -> akurasi=91.95% (8 baru selesai, 86 dipakai ulang, 94/112 total)
+[Pruning] Rasio: 40%
+  Channel total  : 960
+  Channel dipangkas: 384
+  Channel tersisa  : 576
+[PROGRES] layer_idx=13 block_idx=15 rasio=40% -> akurasi=90.80% (9 baru selesai, 86 dipakai ulang, 95/112 total)
+[Pruning] Rasio: 50%
+  Channel total  : 960
+  Channel dipangkas: 480
+  Channel tersisa  : 480
+[PROGRES] layer_idx=13 block_idx=15 rasio=50% -> akurasi=90.23% (10 baru selesai, 86 dipakai ulang, 96/112 total)
+[Pruning] Rasio: 60%
+  Channel total  : 960
+  Channel dipangkas: 576
+  Channel tersisa  : 384
+[PROGRES] layer_idx=13 block_idx=15 rasio=60% -> akurasi=90.23% (11 baru selesai, 86 dipakai ulang, 97/112 total)
+[Pruning] Rasio: 70%
+  Channel total  : 960
+  Channel dipangkas: 672
+  Channel tersisa  : 288
+[PROGRES] layer_idx=13 block_idx=15 rasio=70% -> akurasi=90.23% (12 baru selesai, 86 dipakai ulang, 98/112 total)
+[Pruning] Rasio: 10%
+  Channel total  : 960
+  Channel dipangkas: 96
+  Channel tersisa  : 864
+[PROGRES] layer_idx=14 block_idx=16 rasio=10% -> akurasi=93.10% (13 baru selesai, 86 dipakai ulang, 99/112 total)
+[Pruning] Rasio: 20%
+  Channel total  : 960
+  Channel dipangkas: 192
+  Channel tersisa  : 768
+[PROGRES] layer_idx=14 block_idx=16 rasio=20% -> akurasi=93.10% (14 baru selesai, 86 dipakai ulang, 100/112 total)
+[Pruning] Rasio: 30%
+  Channel total  : 960
+  Channel dipangkas: 288
+  Channel tersisa  : 672
+[PROGRES] layer_idx=14 block_idx=16 rasio=30% -> akurasi=93.10% (15 baru selesai, 86 dipakai ulang, 101/112 total)
+[Pruning] Rasio: 40%
+  Channel total  : 960
+  Channel dipangkas: 384
+  Channel tersisa  : 576
+[PROGRES] layer_idx=14 block_idx=16 rasio=40% -> akurasi=92.53% (16 baru selesai, 86 dipakai ulang, 102/112 total)
+[Pruning] Rasio: 50%
+  Channel total  : 960
+  Channel dipangkas: 480
+  Channel tersisa  : 480
+[PROGRES] layer_idx=14 block_idx=16 rasio=50% -> akurasi=90.80% (17 baru selesai, 86 dipakai ulang, 103/112 total)
+[Pruning] Rasio: 60%
+  Channel total  : 960
+  Channel dipangkas: 576
+  Channel tersisa  : 384
+[PROGRES] layer_idx=14 block_idx=16 rasio=60% -> akurasi=90.80% (18 baru selesai, 86 dipakai ulang, 104/112 total)
+[Pruning] Rasio: 70%
+  Channel total  : 960
+  Channel dipangkas: 672
+  Channel tersisa  : 288
+[PROGRES] layer_idx=14 block_idx=16 rasio=70% -> akurasi=90.80% (19 baru selesai, 86 dipakai ulang, 105/112 total)
+[Pruning] Rasio: 10%
+  Channel total  : 960
+  Channel dipangkas: 96
+  Channel tersisa  : 864
+[PROGRES] layer_idx=15 block_idx=17 rasio=10% -> akurasi=93.68% (20 baru selesai, 86 dipakai ulang, 106/112 total)
+[Pruning] Rasio: 20%
+  Channel total  : 960
+  Channel dipangkas: 192
+  Channel tersisa  : 768
+[PROGRES] layer_idx=15 block_idx=17 rasio=20% -> akurasi=93.10% (21 baru selesai, 86 dipakai ulang, 107/112 total)
+[Pruning] Rasio: 30%
+  Channel total  : 960
+  Channel dipangkas: 288
+  Channel tersisa  : 672
+[PROGRES] layer_idx=15 block_idx=17 rasio=30% -> akurasi=91.38% (22 baru selesai, 86 dipakai ulang, 108/112 total)
+[Pruning] Rasio: 40%
+  Channel total  : 960
+  Channel dipangkas: 384
+  Channel tersisa  : 576
+[PROGRES] layer_idx=15 block_idx=17 rasio=40% -> akurasi=91.38% (23 baru selesai, 86 dipakai ulang, 109/112 total)
+[Pruning] Rasio: 50%
+  Channel total  : 960
+  Channel dipangkas: 480
+  Channel tersisa  : 480
+[PROGRES] layer_idx=15 block_idx=17 rasio=50% -> akurasi=86.78% (24 baru selesai, 86 dipakai ulang, 110/112 total)
+[Pruning] Rasio: 60%
+  Channel total  : 960
+  Channel dipangkas: 576
+  Channel tersisa  : 384
+[PROGRES] layer_idx=15 block_idx=17 rasio=60% -> akurasi=83.91% (25 baru selesai, 86 dipakai ulang, 111/112 total)
+[Pruning] Rasio: 70%
+  Channel total  : 960
+  Channel dipangkas: 672
+  Channel tersisa  : 288
+[PROGRES] layer_idx=15 block_idx=17 rasio=70% -> akurasi=82.76% (26 baru selesai, 86 dipakai ulang, 112/112 total)
+
+[INFO] 26 percobaan BARU selesai + 86 dipakai ulang dari run sebelumnya = 112/112 total, dalam 8.9 menit (hanya menghitung waktu percobaan BARU).
+[INFO] SELURUH 16 layer lengkap.
+
+==========================================================================================
+TAHAP B -- TABEL SENSITIVITAS (diurutkan: paling tahan -> paling sensitif)
+==========================================================================================
+| block_idx | n_channel | akurasi_10% | akurasi_20% | akurasi_30% | akurasi_40% | akurasi_50% | akurasi_60% | akurasi_70% | turun_10%_pp | turun_20%_pp | turun_30%_pp | turun_40%_pp | turun_50%_pp | turun_60%_pp | turun_70%_pp | rata2_turun_pp |
+| --------- | --------- | ----------- | ----------- | ----------- | ----------- | ----------- | ----------- | ----------- | ------------ | ------------ | ------------ | ------------ | ------------ | ------------ | ------------ | -------------- |
+| 10        | 384       | 93.68       | 94.25       | 94.25       | 93.68       | 93.10       | 92.53       | 91.95       | -0.00        | -0.57        | -0.57        | -0.00        | 0.57         | 1.15         | 1.72         | 0.33           |
+| 13        | 576       | 93.68       | 93.10       | 93.68       | 92.53       | 92.53       | 91.95       | 91.38       | -0.00        | 0.57         | -0.00        | 1.15         | 1.15         | 1.72         | 2.30         | 0.99           |
+| 9         | 384       | 93.10       | 92.53       | 92.53       | 92.53       | 91.95       | 91.95       | 92.53       | 0.57         | 1.15         | 1.15         | 1.15         | 1.72         | 1.72         | 1.15         | 1.23           |
+| 5         | 192       | 93.68       | 93.68       | 92.53       | 91.95       | 93.10       | 91.38       | 90.23       | -0.00        | -0.00        | 1.15         | 1.72         | 0.57         | 2.30         | 3.45         | 1.31           |
+| 16        | 960       | 93.10       | 93.10       | 93.10       | 92.53       | 90.80       | 90.80       | 90.80       | 0.57         | 0.57         | 0.57         | 1.15         | 2.87         | 2.87         | 2.87         | 1.64           |
+| 6         | 192       | 93.10       | 91.38       | 91.38       | 92.53       | 91.95       | 92.53       | 89.66       | 0.57         | 2.30         | 2.30         | 1.15         | 1.72         | 1.15         | 4.02         | 1.89           |
+| 8         | 384       | 93.68       | 92.53       | 92.53       | 91.95       | 91.38       | 89.66       | 89.66       | -0.00        | 1.15         | 1.15         | 1.72         | 2.30         | 4.02         | 4.02         | 2.05           |
+| 15        | 960       | 92.53       | 91.95       | 91.95       | 90.80       | 90.23       | 90.23       | 90.23       | 1.15         | 1.72         | 1.72         | 2.87         | 3.45         | 3.45         | 3.45         | 2.55           |
+| 12        | 576       | 93.10       | 91.95       | 90.80       | 90.80       | 89.66       | 89.08       | 86.78       | 0.57         | 1.72         | 2.87         | 2.87         | 4.02         | 4.60         | 6.90         | 3.37           |
+| 17        | 960       | 93.68       | 93.10       | 91.38       | 91.38       | 86.78       | 83.91       | 82.76       | 0.00         | 0.57         | 2.30         | 2.30         | 6.90         | 9.77         | 10.92        | 4.68           |
+| 14        | 576       | 93.10       | 90.80       | 87.93       | 86.21       | 79.89       | 78.74       | 52.87       | 0.57         | 2.87         | 5.75         | 7.47         | 13.79        | 14.94        | 40.80        | 12.32          |
+| 3         | 144       | 90.80       | 91.95       | 92.53       | 83.33       | 81.61       | 70.11       | 54.02       | 2.87         | 1.72         | 1.15         | 10.34        | 12.07        | 23.56        | 39.66        | 13.05          |
+| 4         | 144       | 91.95       | 88.51       | 87.36       | 82.18       | 71.26       | 64.37       | 54.02       | 1.72         | 5.17         | 6.32         | 11.49        | 22.41        | 29.31        | 39.66        | 16.58          |
+| 2         | 96        | 91.38       | 91.38       | 86.21       | 82.18       | 68.97       | 56.90       | 22.99       | 2.30         | 2.30         | 7.47         | 11.49        | 24.71        | 36.78        | 70.69        | 22.25          |
+| 11        | 384       | 92.53       | 89.66       | 85.63       | 82.76       | 66.09       | 49.43       | 20.11       | 1.15         | 4.02         | 8.05         | 10.92        | 27.59        | 44.25        | 73.56        | 24.22          |
+| 7         | 192       | 90.80       | 89.66       | 79.89       | 62.07       | 50.57       | 45.40       | 25.29       | 2.87         | 4.02         | 13.79        | 31.61        | 43.10        | 48.28        | 68.39        | 30.30          |
+
+==========================================================================================
+TAHAP C -- PEMERIKSAAN HUBUNGAN (Spearman)
+==========================================================================================
+
+Sensitivitas vs jumlah channel per layer : rho=-0.3576 (p=1.74e-01)
+Sensitivitas vs posisi (block_idx)        : rho=-0.2706 (p=3.11e-01)
+
+--- Korelasi sensitivitas vs rasio_efektif_persen (target 30%) per skema, outputs/eksplorasi_rasio_adaptif.csv (skrip 57) ---
+| skema                  | spearman_rho | p_value |
+| ---------------------- | ------------ | ------- |
+| minmax_per_layer       | -0.1735      | 0.52    |
+| scalefree_globalminmax | -0.8912      | 0.00    |
+| scalefree_globalrobust | -0.8618      | 0.00    |
+| scalefree_globalzscore | -0.8853      | 0.00    |
+| zscore_per_layer       | 0.2428       | 0.36    |
+
+==========================================================================================
+[INFO] Akurasi baseline (val, tanpa pemangkasan): 93.68%
+[INFO] Korelasi sensitivitas vs n_channel: rho=-0.3576 (p=1.74e-01)
+[INFO] Korelasi sensitivitas vs posisi (block_idx): rho=-0.2706 (p=3.11e-01)
+[INFO] Korelasi sensitivitas vs alokasi skema 'minmax_per_layer' (target 30%): rho=-0.1735 (p=5.20e-01)
+[INFO] Korelasi sensitivitas vs alokasi skema 'scalefree_globalminmax' (target 30%): rho=-0.8912 (p=3.62e-06)
+[INFO] Korelasi sensitivitas vs alokasi skema 'scalefree_globalrobust' (target 30%): rho=-0.8618 (p=1.78e-05)
+[INFO] Korelasi sensitivitas vs alokasi skema 'scalefree_globalzscore' (target 30%): rho=-0.8853 (p=5.15e-06)
+[INFO] Korelasi sensitivitas vs alokasi skema 'zscore_per_layer' (target 30%): rho=0.2428 (p=3.65e-01)
+[SELESAI] Tabel disimpan: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\outputs\sensitivitas_per_layer.csv (16 baris)
+[INGAT] Skrip ini TIDAK melakukan fine-tuning apa pun -- murni forward-pass di data validasi, tanpa mengubah bobot model.
+==========================================================================================

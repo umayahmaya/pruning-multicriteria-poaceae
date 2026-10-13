@@ -1,0 +1,1362 @@
+{
+  "deskripsi": "Seed tambahan 7 dan 99 untuk semua metode Tabel II, plus seed 42 di-reset untuk formula aktif 20%/60% dan ketiga kriteria tunggal. Metode tidak berubah. CLAUDE.md Bagian 8 butir 16.",
+  "seed_tambahan": [
+    7,
+    99
+  ],
+  "seed_tambahan_ditetapkan": "2026-10-05, sebelum training dimulai",
+  "titik_awal": "baseline_9class.pth",
+  "epochs": 30,
+  "lr": 0.0001,
+  "weight_decay": 0.0001,
+  "batch_size": 32,
+  "scheduler": "StepLR(step_size=10, gamma=0.1)",
+  "bobot_per_rasio_dipakai": {
+    "10%": {
+      "w_l1": 0.33333333333333337,
+      "w_gm": 0.33333333333333337,
+      "w_entropi": 0.33333333333333337
+    },
+    "20%": {
+      "w_l1": 0.2797427652733124,
+      "w_gm": 0.2797427652733124,
+      "w_entropi": 0.4405144694533753
+    },
+    "30%": {
+      "w_l1": 0.4549878345498788,
+      "w_gm": 0.33333333333333254,
+      "w_entropi": 0.21167883211678865
+    },
+    "40%": {
+      "w_l1": 0.544303797468354,
+      "w_gm": 0.3333333333333338,
+      "w_entropi": 0.12236286919831225
+    },
+    "50%": {
+      "w_l1": 0.4655035685963521,
+      "w_gm": 0.4655035685963521,
+      "w_entropi": 0.06899286280729576
+    },
+    "60%": {
+      "w_l1": 0.1702544031311157,
+      "w_gm": 0.5616438356164387,
+      "w_entropi": 0.26810176125244556
+    },
+    "70%": {
+      "w_l1": 0.08605341246290805,
+      "w_gm": 0.38278931750741824,
+      "w_entropi": 0.5311572700296737
+    }
+  },
+  "sumber_bobot": "outputs/multicriteria_per_rasio.json (bobot_per_rasio), tidak dihitung ulang",
+  "catatan_inferensi": "Waktu inferensi yang dicetak evaluate_model di log run ini HANYA diagnostik dan sengaja tidak disimpan di JSON. Pengukuran di dalam run training tidak terkendali (Modern Standby, beban CPU, urutan model tidak diselang-seling). Angka inferensi untuk paper dan tesis: outputs/inferensi_ulang_satu_sesi.json (skrip 65) atau pengukuran ulang satu sesi setelah semua training selesai.",
+  "perangkat": {
+    "device": "cpu",
+    "prosesor": "AMD64 Family 23 Model 104 Stepping 1, AuthenticAMD",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "torch": "2.13.0+cpu",
+    "num_threads": 4
+  },
+  "runs": {
+    "per_rasio": {
+      "10%": {
+        "7": {
+          "accuracy": 0.9428571428571428,
+          "f1_score": 0.9428917323026771,
+          "val_accuracy": 0.9597701149425287,
+          "correct": 165,
+          "total": 175,
+          "num_params": 2055492,
+          "checkpoint": "multicriteria_per_rasio_10pct_30ep_seed7.pth",
+          "dilatih_di_run_ini": true,
+          "durasi_detik": 3486.37442111969,
+          "seed_direset_per_run": true,
+          "tahap": "A"
+        },
+        "99": {
+          "accuracy": 0.9485714285714286,
+          "f1_score": 0.9489953429777164,
+          "val_accuracy": 0.9540229885057471,
+          "correct": 166,
+          "total": 175,
+          "num_params": 2055492,
+          "checkpoint": "multicriteria_per_rasio_10pct_30ep_seed99.pth",
+          "dilatih_di_run_ini": true,
+          "durasi_detik": 3486.9803037643433,
+          "seed_direset_per_run": true,
+          "tahap": "A"
+        }
+      },
+      "20%": {
+        "7": {
+          "accuracy": 0.9714285714285714,
+          "f1_score": 0.9715711315711316,
+          "val_accuracy": 0.9482758620689655,
+          "correct": 170,
+          "total": 175,
+          "num_params": 1874851,
+          "checkpoint": "multicriteria_per_rasio_20pct_30ep_seed7.pth",
+          "dilatih_di_run_ini": true,
+          "durasi_detik": 3305.3742797374725,
+          "seed_direset_per_run": true,
+          "tahap": "A"
+        },
+        "99": {
+          "accuracy": 0.9714285714285714,
+          "f1_score": 0.9717710918176032,
+          "val_accuracy": 0.9425287356321839,
+          "correct": 170,
+          "total": 175,
+          "num_params": 1874851,
+          "checkpoint": "multicriteria_per_rasio_20pct_30ep_seed99.pth",
+          "dilatih_di_run_ini": true,
+          "durasi_detik": 3201.147602081299,
+          "seed_direset_per_run": true,
+          "tahap": "A"
+        },
+        "42": {
+          "accuracy": 0.96,
+          "f1_score": 0.9603790174521881,
+          "val_accuracy": 0.9540229885057471,
+          "correct": 168,
+          "total": 175,
+          "num_params": 1874851,
+          "checkpoint": "multicriteria_per_rasio_20pct_30ep_seed42.pth",
+          "dilatih_di_run_ini": true,
+          "durasi_detik": 3412.269613981247,
+          "seed_direset_per_run": true,
+          "tahap": "A"
+        }
+      },
+      "30%": {
+        "7": {
+          "accuracy": 0.9657142857142857,
+          "f1_score": 0.9660173543379119,
+          "val_accuracy": 0.9367816091954023,
+          "correct": 169,
+          "total": 175,
+          "num_params": 1694216,
+          "checkpoint": "multicriteria_per_rasio_30pct_30ep_seed7.pth",
+          "dilatih_di_run_ini": true,
+          "durasi_detik": 2723.730638742447,
+          "seed_direset_per_run": true,
+          "tahap": "A"
+        },
+        "99": {
+          "accuracy": 0.9314285714285714,
+          "f1_score": 0.9322217321112442,
+          "val_accuracy": 0.9367816091954023,
+          "correct": 163,
+          "total": 175,
+          "num_params": 1694216,
+          "checkpoint": "multicriteria_per_rasio_30pct_30ep_seed99.pth",
+          "dilatih_di_run_ini": true,
+          "durasi_detik": 2633.4199028015137,
+          "seed_direset_per_run": true,
+          "tahap": "A"
+        }
+      },
+      "40%": {
+        "7": {
+          "accuracy": 0.9371428571428572,
+          "f1_score": 0.9375349434618536,
+          "val_accuracy": 0.9310344827586207,
+          "correct": 164,
+          "total": 175,
+          "num_params": 1513575,
+          "checkpoint": "multicriteria_per_rasio_40pct_30ep_seed7.pth",
+          "dilatih_di_run_ini": true,
+          "durasi_detik": 2451.2722012996674,
+          "seed_direset_per_run": true,
+          "tahap": "A"
+        },
+        "99": {
+          "accuracy": 0.9542857142857143,
+          "f1_score": 0.954174777603349,
+          "val_accuracy": 0.9425287356321839,
+          "correct": 167,
+          "total": 175,
+          "num_params": 1513575,
+          "checkpoint": "multicriteria_per_rasio_40pct_30ep_seed99.pth",
+          "dilatih_di_run_ini": true,
+          "durasi_detik": 2464.8471870422363,
+          "seed_direset_per_run": true,
+          "tahap": "A"
+        }
+      },
+      "50%": {
+        "7": {
+          "accuracy": 0.9371428571428572,
+          "f1_score": 0.9366336550123926,
+          "val_accuracy": 0.9310344827586207,
+          "correct": 164,
+          "total": 175,
+          "num_params": 1331945,
+          "checkpoint": "multicriteria_per_rasio_50pct_30ep_seed7.pth",
+          "dilatih_di_run_ini": true,
+          "durasi_detik": 2267.3336770534515,
+          "seed_direset_per_run": true,
+          "tahap": "A"
+        },
+        "99": {
+          "accuracy": 0.9257142857142857,
+          "f1_score": 0.9250470248299578,
+          "val_accuracy": 0.9310344827586207,
+          "correct": 162,
+          "total": 175,
+          "num_params": 1331945,
+          "checkpoint": "multicriteria_per_rasio_50pct_30ep_seed99.pth",
+          "dilatih_di_run_ini": true,
+          "durasi_detik": 2277.099718093872,
+          "seed_direset_per_run": true,
+          "tahap": "A"
+        }
+      },
+      "60%": {
+        "7": {
+          "accuracy": 0.8971428571428571,
+          "f1_score": 0.896708713851571,
+          "val_accuracy": 0.8908045977011494,
+          "correct": 157,
+          "total": 175,
+          "num_params": 1152036,
+          "checkpoint": "multicriteria_per_rasio_60pct_30ep_seed7.pth",
+          "dilatih_di_run_ini": true,
+          "durasi_detik": 2119.064862012863,
+          "seed_direset_per_run": true,
+          "tahap": "A"
+        },
+        "99": {
+          "accuracy": 0.8914285714285715,
+          "f1_score": 0.8917017377145745,
+          "val_accuracy": 0.8735632183908046,
+          "correct": 156,
+          "total": 175,
+          "num_params": 1152036,
+          "checkpoint": "multicriteria_per_rasio_60pct_30ep_seed99.pth",
+          "dilatih_di_run_ini": true,
+          "durasi_detik": 2144.641816854477,
+          "seed_direset_per_run": true,
+          "tahap": "A"
+        },
+        "42": {
+          "accuracy": 0.8857142857142857,
+          "f1_score": 0.8858265834990574,
+          "val_accuracy": 0.8793103448275862,
+          "correct": 155,
+          "total": 175,
+          "num_params": 1152036,
+          "checkpoint": "multicriteria_per_rasio_60pct_30ep_seed42.pth",
+          "dilatih_di_run_ini": true,
+          "durasi_detik": 2114.670466899872,
+          "seed_direset_per_run": true,
+          "tahap": "A"
+        }
+      },
+      "70%": {
+        "7": {
+          "accuracy": 0.8742857142857143,
+          "f1_score": 0.8729740101168674,
+          "val_accuracy": 0.8160919540229885,
+          "correct": 153,
+          "total": 175,
+          "num_params": 971395,
+          "checkpoint": "multicriteria_per_rasio_70pct_30ep_seed7.pth",
+          "dilatih_di_run_ini": true,
+          "durasi_detik": 2083.160312652588,
+          "seed_direset_per_run": true,
+          "tahap": "A"
+        },
+        "99": {
+          "accuracy": 0.8742857142857143,
+          "f1_score": 0.8730505471798016,
+          "val_accuracy": 0.8218390804597702,
+          "correct": 153,
+          "total": 175,
+          "num_params": 971395,
+          "checkpoint": "multicriteria_per_rasio_70pct_30ep_seed99.pth",
+          "dilatih_di_run_ini": true,
+          "durasi_detik": 2124.9872164726257,
+          "seed_direset_per_run": true,
+          "tahap": "A"
+        }
+      }
+    },
+    "kontrol": {
+      "0%": {
+        "7": {
+          "accuracy": 0.96,
+          "f1_score": 0.9601271064685698,
+          "val_accuracy": 0.9425287356321839,
+          "correct": 168,
+          "total": 175,
+          "num_params": 2235401,
+          "checkpoint": "baseline_kontrol_rasio0_30ep_seed7.pth",
+          "dilatih_di_run_ini": true,
+          "durasi_detik": 3144.0816898345947,
+          "seed_direset_per_run": true,
+          "tahap": "B"
+        },
+        "99": {
+          "accuracy": 0.9485714285714286,
+          "f1_score": 0.9488519556731552,
+          "val_accuracy": 0.9482758620689655,
+          "correct": 166,
+          "total": 175,
+          "num_params": 2235401,
+          "checkpoint": "baseline_kontrol_rasio0_30ep_seed99.pth",
+          "dilatih_di_run_ini": true,
+          "durasi_detik": 3141.8061289787292,
+          "seed_direset_per_run": true,
+          "tahap": "B"
+        }
+      }
+    },
+    "seragam": {
+      "20%": {
+        "7": {
+          "accuracy": 0.9657142857142857,
+          "f1_score": 0.9659926450170352,
+          "val_accuracy": 0.9482758620689655,
+          "correct": 169,
+          "total": 175,
+          "num_params": 1874851,
+          "checkpoint": "ablasi_seragam_20pct_seed7.pth",
+          "dilatih_di_run_ini": true,
+          "durasi_detik": 2821.6324870586395,
+          "seed_direset_per_run": true,
+          "tahap": "C"
+        },
+        "99": {
+          "accuracy": 0.9428571428571428,
+          "f1_score": 0.9424272034395154,
+          "val_accuracy": 0.9425287356321839,
+          "correct": 165,
+          "total": 175,
+          "num_params": 1874851,
+          "checkpoint": "ablasi_seragam_20pct_seed99.pth",
+          "dilatih_di_run_ini": true,
+          "durasi_detik": 2827.8414585590363,
+          "seed_direset_per_run": true,
+          "tahap": "C"
+        }
+      },
+      "30%": {
+        "7": {
+          "accuracy": 0.9428571428571428,
+          "f1_score": 0.943433555698364,
+          "val_accuracy": 0.9252873563218391,
+          "correct": 165,
+          "total": 175,
+          "num_params": 1694216,
+          "checkpoint": "ablasi_seragam_30pct_seed7.pth",
+          "dilatih_di_run_ini": true,
+          "durasi_detik": 2645.241158246994,
+          "seed_direset_per_run": true,
+          "tahap": "C"
+        },
+        "99": {
+          "accuracy": 0.9428571428571428,
+          "f1_score": 0.9430519638371513,
+          "val_accuracy": 0.9425287356321839,
+          "correct": 165,
+          "total": 175,
+          "num_params": 1694216,
+          "checkpoint": "ablasi_seragam_30pct_seed99.pth",
+          "dilatih_di_run_ini": true,
+          "durasi_detik": 2635.4726724624634,
+          "seed_direset_per_run": true,
+          "tahap": "C"
+        }
+      },
+      "40%": {
+        "7": {
+          "accuracy": 0.9485714285714286,
+          "f1_score": 0.9489953429777164,
+          "val_accuracy": 0.9195402298850575,
+          "correct": 166,
+          "total": 175,
+          "num_params": 1513575,
+          "checkpoint": "ablasi_seragam_40pct_seed7.pth",
+          "dilatih_di_run_ini": true,
+          "durasi_detik": 2448.6903860569,
+          "seed_direset_per_run": true,
+          "tahap": "C"
+        },
+        "99": {
+          "accuracy": 0.9542857142857143,
+          "f1_score": 0.9545738295318126,
+          "val_accuracy": 0.9310344827586207,
+          "correct": 167,
+          "total": 175,
+          "num_params": 1513575,
+          "checkpoint": "ablasi_seragam_40pct_seed99.pth",
+          "dilatih_di_run_ini": true,
+          "durasi_detik": 2448.3770196437836,
+          "seed_direset_per_run": true,
+          "tahap": "C"
+        }
+      },
+      "50%": {
+        "7": {
+          "accuracy": 0.92,
+          "f1_score": 0.9193325152499022,
+          "val_accuracy": 0.9195402298850575,
+          "correct": 161,
+          "total": 175,
+          "num_params": 1331945,
+          "checkpoint": "ablasi_seragam_50pct_seed7.pth",
+          "dilatih_di_run_ini": true,
+          "durasi_detik": 2264.8914935588837,
+          "seed_direset_per_run": true,
+          "tahap": "C"
+        },
+        "99": {
+          "accuracy": 0.9314285714285714,
+          "f1_score": 0.931641644029619,
+          "val_accuracy": 0.9310344827586207,
+          "correct": 163,
+          "total": 175,
+          "num_params": 1331945,
+          "checkpoint": "ablasi_seragam_50pct_seed99.pth",
+          "dilatih_di_run_ini": true,
+          "durasi_detik": 2419.553879737854,
+          "seed_direset_per_run": true,
+          "tahap": "C"
+        }
+      },
+      "60%": {
+        "7": {
+          "accuracy": 0.88,
+          "f1_score": 0.8783395136143255,
+          "val_accuracy": 0.8793103448275862,
+          "correct": 154,
+          "total": 175,
+          "num_params": 1152036,
+          "checkpoint": "ablasi_seragam_60pct_seed7.pth",
+          "dilatih_di_run_ini": true,
+          "durasi_detik": 2127.6857631206512,
+          "seed_direset_per_run": true,
+          "tahap": "C"
+        },
+        "99": {
+          "accuracy": 0.8857142857142857,
+          "f1_score": 0.8852622151405983,
+          "val_accuracy": 0.867816091954023,
+          "correct": 155,
+          "total": 175,
+          "num_params": 1152036,
+          "checkpoint": "ablasi_seragam_60pct_seed99.pth",
+          "dilatih_di_run_ini": true,
+          "durasi_detik": 2091.372216939926,
+          "seed_direset_per_run": true,
+          "tahap": "C"
+        }
+      },
+      "70%": {
+        "7": {
+          "accuracy": 0.84,
+          "f1_score": 0.8405958187003484,
+          "val_accuracy": 0.8218390804597702,
+          "correct": 147,
+          "total": 175,
+          "num_params": 971395,
+          "checkpoint": "ablasi_seragam_70pct_seed7.pth",
+          "dilatih_di_run_ini": true,
+          "durasi_detik": 2070.8384552001953,
+          "seed_direset_per_run": true,
+          "tahap": "C"
+        },
+        "99": {
+          "accuracy": 0.8685714285714285,
+          "f1_score": 0.8692258606872256,
+          "val_accuracy": 0.8333333333333334,
+          "correct": 152,
+          "total": 175,
+          "num_params": 971395,
+          "checkpoint": "ablasi_seragam_70pct_seed99.pth",
+          "dilatih_di_run_ini": true,
+          "durasi_detik": 2002.521646976471,
+          "seed_direset_per_run": true,
+          "tahap": "C"
+        }
+      }
+    },
+    "l1": {
+      "10%": {
+        "7": {
+          "accuracy": 0.96,
+          "f1_score": 0.9602562688276974,
+          "val_accuracy": 0.9540229885057471,
+          "correct": 168,
+          "total": 175,
+          "num_params": 2055492,
+          "checkpoint": "ablation_l1_10pct_30ep_seed7.pth",
+          "dilatih_di_run_ini": true,
+          "durasi_detik": 2980.7208008766174,
+          "seed_direset_per_run": true,
+          "tahap": "D"
+        },
+        "99": {
+          "accuracy": 0.9371428571428572,
+          "f1_score": 0.937128256180521,
+          "val_accuracy": 0.9482758620689655,
+          "correct": 164,
+          "total": 175,
+          "num_params": 2055492,
+          "checkpoint": "ablation_l1_10pct_30ep_seed99.pth",
+          "dilatih_di_run_ini": true,
+          "durasi_detik": 2930.83864068985,
+          "seed_direset_per_run": true,
+          "tahap": "D"
+        },
+        "42": {
+          "accuracy": 0.96,
+          "f1_score": 0.9601271064685699,
+          "val_accuracy": 0.9540229885057471,
+          "correct": 168,
+          "total": 175,
+          "num_params": 2055492,
+          "checkpoint": "ablation_l1_10pct_30ep_seed42.pth",
+          "dilatih_di_run_ini": true,
+          "durasi_detik": 3101.416839122772,
+          "seed_direset_per_run": true,
+          "tahap": "E"
+        }
+      },
+      "20%": {
+        "7": {
+          "accuracy": 0.9485714285714286,
+          "f1_score": 0.9484993086665559,
+          "val_accuracy": 0.9482758620689655,
+          "correct": 166,
+          "total": 175,
+          "num_params": 1874851,
+          "checkpoint": "ablation_l1_20pct_30ep_seed7.pth",
+          "dilatih_di_run_ini": true,
+          "durasi_detik": 2912.4379897117615,
+          "seed_direset_per_run": true,
+          "tahap": "D"
+        },
+        "99": {
+          "accuracy": 0.9428571428571428,
+          "f1_score": 0.9418799952714546,
+          "val_accuracy": 0.9425287356321839,
+          "correct": 165,
+          "total": 175,
+          "num_params": 1874851,
+          "checkpoint": "ablation_l1_20pct_30ep_seed99.pth",
+          "dilatih_di_run_ini": true,
+          "durasi_detik": 2773.9356853961945,
+          "seed_direset_per_run": true,
+          "tahap": "D"
+        },
+        "42": {
+          "accuracy": 0.9371428571428572,
+          "f1_score": 0.9371813505890162,
+          "val_accuracy": 0.9482758620689655,
+          "correct": 164,
+          "total": 175,
+          "num_params": 1874851,
+          "checkpoint": "ablation_l1_20pct_30ep_seed42.pth",
+          "dilatih_di_run_ini": true,
+          "durasi_detik": 2924.9088084697723,
+          "seed_direset_per_run": true,
+          "tahap": "E"
+        }
+      },
+      "30%": {
+        "7": {
+          "accuracy": 0.9542857142857143,
+          "f1_score": 0.9543476577622919,
+          "val_accuracy": 0.9310344827586207,
+          "correct": 167,
+          "total": 175,
+          "num_params": 1694216,
+          "checkpoint": "ablation_l1_30pct_30ep_seed7.pth",
+          "dilatih_di_run_ini": true,
+          "durasi_detik": 2570.832736492157,
+          "seed_direset_per_run": true,
+          "tahap": "D"
+        },
+        "99": {
+          "accuracy": 0.9542857142857143,
+          "f1_score": 0.9542861567391183,
+          "val_accuracy": 0.9310344827586207,
+          "correct": 167,
+          "total": 175,
+          "num_params": 1694216,
+          "checkpoint": "ablation_l1_30pct_30ep_seed99.pth",
+          "dilatih_di_run_ini": true,
+          "durasi_detik": 2722.3008983135223,
+          "seed_direset_per_run": true,
+          "tahap": "D"
+        },
+        "42": {
+          "accuracy": 0.9371428571428572,
+          "f1_score": 0.9369985475988611,
+          "val_accuracy": 0.9367816091954023,
+          "correct": 164,
+          "total": 175,
+          "num_params": 1694216,
+          "checkpoint": "ablation_l1_30pct_30ep_seed42.pth",
+          "dilatih_di_run_ini": true,
+          "durasi_detik": 2868.227202653885,
+          "seed_direset_per_run": true,
+          "tahap": "E"
+        }
+      },
+      "40%": {
+        "7": {
+          "accuracy": 0.9428571428571428,
+          "f1_score": 0.9431136180172723,
+          "val_accuracy": 0.9425287356321839,
+          "correct": 165,
+          "total": 175,
+          "num_params": 1513575,
+          "checkpoint": "ablation_l1_40pct_30ep_seed7.pth",
+          "dilatih_di_run_ini": true,
+          "durasi_detik": 2647.1526927948,
+          "seed_direset_per_run": true,
+          "tahap": "D"
+        },
+        "99": {
+          "accuracy": 0.9371428571428572,
+          "f1_score": 0.9371037851037852,
+          "val_accuracy": 0.9310344827586207,
+          "correct": 164,
+          "total": 175,
+          "num_params": 1513575,
+          "checkpoint": "ablation_l1_40pct_30ep_seed99.pth",
+          "dilatih_di_run_ini": true,
+          "durasi_detik": 2521.8036935329437,
+          "seed_direset_per_run": true,
+          "tahap": "D"
+        },
+        "42": {
+          "accuracy": 0.96,
+          "f1_score": 0.9602364573096279,
+          "val_accuracy": 0.9482758620689655,
+          "correct": 168,
+          "total": 175,
+          "num_params": 1513575,
+          "checkpoint": "ablation_l1_40pct_30ep_seed42.pth",
+          "dilatih_di_run_ini": true,
+          "durasi_detik": 2436.2211544513702,
+          "seed_direset_per_run": true,
+          "tahap": "E"
+        }
+      },
+      "50%": {
+        "7": {
+          "accuracy": 0.9257142857142857,
+          "f1_score": 0.9255009735009735,
+          "val_accuracy": 0.9137931034482759,
+          "correct": 162,
+          "total": 175,
+          "num_params": 1331945,
+          "checkpoint": "ablation_l1_50pct_30ep_seed7.pth",
+          "dilatih_di_run_ini": true,
+          "durasi_detik": 2383.4052283763885,
+          "seed_direset_per_run": true,
+          "tahap": "D"
+        },
+        "99": {
+          "accuracy": 0.9428571428571428,
+          "f1_score": 0.9427585097828999,
+          "val_accuracy": 0.9080459770114943,
+          "correct": 165,
+          "total": 175,
+          "num_params": 1331945,
+          "checkpoint": "ablation_l1_50pct_30ep_seed99.pth",
+          "dilatih_di_run_ini": true,
+          "durasi_detik": 2427.455424785614,
+          "seed_direset_per_run": true,
+          "tahap": "D"
+        },
+        "42": {
+          "accuracy": 0.9371428571428572,
+          "f1_score": 0.9372099313771789,
+          "val_accuracy": 0.9080459770114943,
+          "correct": 164,
+          "total": 175,
+          "num_params": 1331945,
+          "checkpoint": "ablation_l1_50pct_30ep_seed42.pth",
+          "dilatih_di_run_ini": true,
+          "durasi_detik": 2240.7603030204773,
+          "seed_direset_per_run": true,
+          "tahap": "E"
+        }
+      },
+      "60%": {
+        "7": {
+          "accuracy": 0.88,
+          "f1_score": 0.8777089135463659,
+          "val_accuracy": 0.8505747126436781,
+          "correct": 154,
+          "total": 175,
+          "num_params": 1152036,
+          "checkpoint": "ablation_l1_60pct_30ep_seed7.pth",
+          "dilatih_di_run_ini": true,
+          "durasi_detik": 2643.2704265117645,
+          "seed_direset_per_run": true,
+          "tahap": "D"
+        },
+        "99": {
+          "accuracy": 0.8685714285714285,
+          "f1_score": 0.866866422703875,
+          "val_accuracy": 0.8448275862068966,
+          "correct": 152,
+          "total": 175,
+          "num_params": 1152036,
+          "checkpoint": "ablation_l1_60pct_30ep_seed99.pth",
+          "dilatih_di_run_ini": true,
+          "durasi_detik": 4315.9852643013,
+          "seed_direset_per_run": true,
+          "tahap": "D"
+        },
+        "42": {
+          "accuracy": 0.8685714285714285,
+          "f1_score": 0.8679311281636863,
+          "val_accuracy": 0.8563218390804598,
+          "correct": 152,
+          "total": 175,
+          "num_params": 1152036,
+          "checkpoint": "ablation_l1_60pct_30ep_seed42.pth",
+          "dilatih_di_run_ini": true,
+          "durasi_detik": 2102.2940106391907,
+          "seed_direset_per_run": true,
+          "tahap": "E"
+        }
+      },
+      "70%": {
+        "7": {
+          "accuracy": 0.8228571428571428,
+          "f1_score": 0.8230208498311754,
+          "val_accuracy": 0.7701149425287356,
+          "correct": 144,
+          "total": 175,
+          "num_params": 971395,
+          "checkpoint": "ablation_l1_70pct_30ep_seed7.pth",
+          "dilatih_di_run_ini": true,
+          "durasi_detik": 1952.477573633194,
+          "seed_direset_per_run": true,
+          "tahap": "D"
+        },
+        "99": {
+          "accuracy": 0.8114285714285714,
+          "f1_score": 0.8108495777067206,
+          "val_accuracy": 0.7816091954022989,
+          "correct": 142,
+          "total": 175,
+          "num_params": 971395,
+          "checkpoint": "ablation_l1_70pct_30ep_seed99.pth",
+          "dilatih_di_run_ini": true,
+          "durasi_detik": 1965.372636795044,
+          "seed_direset_per_run": true,
+          "tahap": "D"
+        },
+        "42": {
+          "accuracy": 0.7485714285714286,
+          "f1_score": 0.7471007654627472,
+          "val_accuracy": 0.7528735632183908,
+          "correct": 131,
+          "total": 175,
+          "num_params": 971395,
+          "checkpoint": "ablation_l1_70pct_30ep_seed42.pth",
+          "dilatih_di_run_ini": true,
+          "durasi_detik": 1948.8504467010498,
+          "seed_direset_per_run": true,
+          "tahap": "E"
+        }
+      }
+    },
+    "gm": {
+      "10%": {
+        "7": {
+          "accuracy": 0.9485714285714286,
+          "f1_score": 0.9488141923436042,
+          "val_accuracy": 0.9540229885057471,
+          "correct": 166,
+          "total": 175,
+          "num_params": 2055492,
+          "checkpoint": "ablation_gmexp_10pct_30ep_seed7.pth",
+          "dilatih_di_run_ini": true,
+          "durasi_detik": 3009.6841185092926,
+          "seed_direset_per_run": true,
+          "tahap": "D"
+        },
+        "99": {
+          "accuracy": 0.9485714285714286,
+          "f1_score": 0.9488989767805099,
+          "val_accuracy": 0.9482758620689655,
+          "correct": 166,
+          "total": 175,
+          "num_params": 2055492,
+          "checkpoint": "ablation_gmexp_10pct_30ep_seed99.pth",
+          "dilatih_di_run_ini": true,
+          "durasi_detik": 3304.7856380939484,
+          "seed_direset_per_run": true,
+          "tahap": "D"
+        },
+        "42": {
+          "accuracy": 0.9542857142857143,
+          "f1_score": 0.9543993156987625,
+          "val_accuracy": 0.9540229885057471,
+          "correct": 167,
+          "total": 175,
+          "num_params": 2055492,
+          "checkpoint": "ablation_gmexp_10pct_30ep_seed42.pth",
+          "dilatih_di_run_ini": true,
+          "durasi_detik": 2961.451272010803,
+          "seed_direset_per_run": true,
+          "tahap": "E"
+        }
+      },
+      "20%": {
+        "7": {
+          "accuracy": 0.9542857142857143,
+          "f1_score": 0.954566195709053,
+          "val_accuracy": 0.9482758620689655,
+          "correct": 167,
+          "total": 175,
+          "num_params": 1874851,
+          "checkpoint": "ablation_gmexp_20pct_30ep_seed7.pth",
+          "dilatih_di_run_ini": true,
+          "durasi_detik": 3605.944037437439,
+          "seed_direset_per_run": true,
+          "tahap": "D"
+        },
+        "99": {
+          "accuracy": 0.9485714285714286,
+          "f1_score": 0.9488744971950546,
+          "val_accuracy": 0.9367816091954023,
+          "correct": 166,
+          "total": 175,
+          "num_params": 1874851,
+          "checkpoint": "ablation_gmexp_20pct_30ep_seed99.pth",
+          "dilatih_di_run_ini": true,
+          "durasi_detik": 2759.4869952201843,
+          "seed_direset_per_run": true,
+          "tahap": "D"
+        },
+        "42": {
+          "accuracy": 0.9371428571428572,
+          "f1_score": 0.9372942851559227,
+          "val_accuracy": 0.9597701149425287,
+          "correct": 164,
+          "total": 175,
+          "num_params": 1874851,
+          "checkpoint": "ablation_gmexp_20pct_30ep_seed42.pth",
+          "dilatih_di_run_ini": true,
+          "durasi_detik": 2794.1852118968964,
+          "seed_direset_per_run": true,
+          "tahap": "E"
+        }
+      },
+      "30%": {
+        "7": {
+          "accuracy": 0.9428571428571428,
+          "f1_score": 0.9431428536933764,
+          "val_accuracy": 0.9367816091954023,
+          "correct": 165,
+          "total": 175,
+          "num_params": 1694216,
+          "checkpoint": "ablation_gmexp_30pct_30ep_seed7.pth",
+          "dilatih_di_run_ini": true,
+          "durasi_detik": 2599.107442140579,
+          "seed_direset_per_run": true,
+          "tahap": "D"
+        },
+        "99": {
+          "accuracy": 0.9257142857142857,
+          "f1_score": 0.9264209217093651,
+          "val_accuracy": 0.9367816091954023,
+          "correct": 162,
+          "total": 175,
+          "num_params": 1694216,
+          "checkpoint": "ablation_gmexp_30pct_30ep_seed99.pth",
+          "dilatih_di_run_ini": true,
+          "durasi_detik": 2612.2666625976562,
+          "seed_direset_per_run": true,
+          "tahap": "D"
+        },
+        "42": {
+          "accuracy": 0.96,
+          "f1_score": 0.9599510748639669,
+          "val_accuracy": 0.9425287356321839,
+          "correct": 168,
+          "total": 175,
+          "num_params": 1694216,
+          "checkpoint": "ablation_gmexp_30pct_30ep_seed42.pth",
+          "dilatih_di_run_ini": true,
+          "durasi_detik": 2645.470852613449,
+          "seed_direset_per_run": true,
+          "tahap": "E"
+        }
+      },
+      "40%": {
+        "7": {
+          "accuracy": 0.92,
+          "f1_score": 0.9199340067911497,
+          "val_accuracy": 0.9252873563218391,
+          "correct": 161,
+          "total": 175,
+          "num_params": 1513575,
+          "checkpoint": "ablation_gmexp_40pct_30ep_seed7.pth",
+          "dilatih_di_run_ini": true,
+          "durasi_detik": 2487.358876466751,
+          "seed_direset_per_run": true,
+          "tahap": "D"
+        },
+        "99": {
+          "accuracy": 0.9314285714285714,
+          "f1_score": 0.9311882952055118,
+          "val_accuracy": 0.9195402298850575,
+          "correct": 163,
+          "total": 175,
+          "num_params": 1513575,
+          "checkpoint": "ablation_gmexp_40pct_30ep_seed99.pth",
+          "dilatih_di_run_ini": true,
+          "durasi_detik": 2424.061357021332,
+          "seed_direset_per_run": true,
+          "tahap": "D"
+        },
+        "42": {
+          "accuracy": 0.9371428571428572,
+          "f1_score": 0.9369764571238091,
+          "val_accuracy": 0.9310344827586207,
+          "correct": 164,
+          "total": 175,
+          "num_params": 1513575,
+          "checkpoint": "ablation_gmexp_40pct_30ep_seed42.pth",
+          "dilatih_di_run_ini": true,
+          "durasi_detik": 2460.7296612262726,
+          "seed_direset_per_run": true,
+          "tahap": "E"
+        }
+      },
+      "50%": {
+        "7": {
+          "accuracy": 0.9142857142857143,
+          "f1_score": 0.913967889554181,
+          "val_accuracy": 0.9080459770114943,
+          "correct": 160,
+          "total": 175,
+          "num_params": 1331945,
+          "checkpoint": "ablation_gmexp_50pct_30ep_seed7.pth",
+          "dilatih_di_run_ini": true,
+          "durasi_detik": 2248.5578100681305,
+          "seed_direset_per_run": true,
+          "tahap": "D"
+        },
+        "99": {
+          "accuracy": 0.92,
+          "f1_score": 0.9202799148696904,
+          "val_accuracy": 0.9137931034482759,
+          "correct": 161,
+          "total": 175,
+          "num_params": 1331945,
+          "checkpoint": "ablation_gmexp_50pct_30ep_seed99.pth",
+          "dilatih_di_run_ini": true,
+          "durasi_detik": 2245.8265464305878,
+          "seed_direset_per_run": true,
+          "tahap": "D"
+        },
+        "42": {
+          "accuracy": 0.9028571428571428,
+          "f1_score": 0.9030348297525999,
+          "val_accuracy": 0.9252873563218391,
+          "correct": 158,
+          "total": 175,
+          "num_params": 1331945,
+          "checkpoint": "ablation_gmexp_50pct_30ep_seed42.pth",
+          "dilatih_di_run_ini": true,
+          "durasi_detik": 2258.74800825119,
+          "seed_direset_per_run": true,
+          "tahap": "E"
+        }
+      },
+      "60%": {
+        "7": {
+          "accuracy": 0.8685714285714285,
+          "f1_score": 0.8683753926629408,
+          "val_accuracy": 0.9022988505747126,
+          "correct": 152,
+          "total": 175,
+          "num_params": 1152036,
+          "checkpoint": "ablation_gmexp_60pct_30ep_seed7.pth",
+          "dilatih_di_run_ini": true,
+          "durasi_detik": 2098.234701395035,
+          "seed_direset_per_run": true,
+          "tahap": "D"
+        },
+        "99": {
+          "accuracy": 0.8628571428571429,
+          "f1_score": 0.8630068811271818,
+          "val_accuracy": 0.8735632183908046,
+          "correct": 151,
+          "total": 175,
+          "num_params": 1152036,
+          "checkpoint": "ablation_gmexp_60pct_30ep_seed99.pth",
+          "dilatih_di_run_ini": true,
+          "durasi_detik": 2093.718545436859,
+          "seed_direset_per_run": true,
+          "tahap": "D"
+        },
+        "42": {
+          "accuracy": 0.8685714285714285,
+          "f1_score": 0.8685967265915917,
+          "val_accuracy": 0.9022988505747126,
+          "correct": 152,
+          "total": 175,
+          "num_params": 1152036,
+          "checkpoint": "ablation_gmexp_60pct_30ep_seed42.pth",
+          "dilatih_di_run_ini": true,
+          "durasi_detik": 2111.637971162796,
+          "seed_direset_per_run": true,
+          "tahap": "E"
+        }
+      },
+      "70%": {
+        "7": {
+          "accuracy": 0.8571428571428571,
+          "f1_score": 0.8568823329374761,
+          "val_accuracy": 0.8275862068965517,
+          "correct": 150,
+          "total": 175,
+          "num_params": 971395,
+          "checkpoint": "ablation_gmexp_70pct_30ep_seed7.pth",
+          "dilatih_di_run_ini": true,
+          "durasi_detik": 1933.01691532135,
+          "seed_direset_per_run": true,
+          "tahap": "D"
+        },
+        "99": {
+          "accuracy": 0.8228571428571428,
+          "f1_score": 0.8230351387007733,
+          "val_accuracy": 0.8333333333333334,
+          "correct": 144,
+          "total": 175,
+          "num_params": 971395,
+          "checkpoint": "ablation_gmexp_70pct_30ep_seed99.pth",
+          "dilatih_di_run_ini": true,
+          "durasi_detik": 1946.9099102020264,
+          "seed_direset_per_run": true,
+          "tahap": "D"
+        },
+        "42": {
+          "accuracy": 0.8114285714285714,
+          "f1_score": 0.8102806494105279,
+          "val_accuracy": 0.8045977011494253,
+          "correct": 142,
+          "total": 175,
+          "num_params": 971395,
+          "checkpoint": "ablation_gmexp_70pct_30ep_seed42.pth",
+          "dilatih_di_run_ini": true,
+          "durasi_detik": 1956.0441074371338,
+          "seed_direset_per_run": true,
+          "tahap": "E"
+        }
+      }
+    },
+    "entropy": {
+      "10%": {
+        "7": {
+          "accuracy": 0.96,
+          "f1_score": 0.9603483860626717,
+          "val_accuracy": 0.9482758620689655,
+          "correct": 168,
+          "total": 175,
+          "num_params": 2055492,
+          "checkpoint": "ablation_entropy_10pct_30ep_traincal_seed7.pth",
+          "dilatih_di_run_ini": true,
+          "durasi_detik": 3095.5071539878845,
+          "seed_direset_per_run": true,
+          "tahap": "D"
+        },
+        "99": {
+          "accuracy": 0.9485714285714286,
+          "f1_score": 0.9488842972917578,
+          "val_accuracy": 0.9425287356321839,
+          "correct": 166,
+          "total": 175,
+          "num_params": 2055492,
+          "checkpoint": "ablation_entropy_10pct_30ep_traincal_seed99.pth",
+          "dilatih_di_run_ini": true,
+          "durasi_detik": 3211.1037855148315,
+          "seed_direset_per_run": true,
+          "tahap": "D"
+        },
+        "42": {
+          "accuracy": 0.9428571428571428,
+          "f1_score": 0.9431945066788272,
+          "val_accuracy": 0.9482758620689655,
+          "correct": 165,
+          "total": 175,
+          "num_params": 2055492,
+          "checkpoint": "ablation_entropy_10pct_30ep_traincal_seed42.pth",
+          "dilatih_di_run_ini": true,
+          "durasi_detik": 2941.830445766449,
+          "seed_direset_per_run": true,
+          "tahap": "E"
+        }
+      },
+      "20%": {
+        "7": {
+          "accuracy": 0.9714285714285714,
+          "f1_score": 0.9717866574312567,
+          "val_accuracy": 0.9367816091954023,
+          "correct": 170,
+          "total": 175,
+          "num_params": 1874851,
+          "checkpoint": "ablation_entropy_20pct_30ep_traincal_seed7.pth",
+          "dilatih_di_run_ini": true,
+          "durasi_detik": 2801.874768257141,
+          "seed_direset_per_run": true,
+          "tahap": "D"
+        },
+        "99": {
+          "accuracy": 0.9371428571428572,
+          "f1_score": 0.9381237268183772,
+          "val_accuracy": 0.9540229885057471,
+          "correct": 164,
+          "total": 175,
+          "num_params": 1874851,
+          "checkpoint": "ablation_entropy_20pct_30ep_traincal_seed99.pth",
+          "dilatih_di_run_ini": true,
+          "durasi_detik": 2812.0483243465424,
+          "seed_direset_per_run": true,
+          "tahap": "D"
+        },
+        "42": {
+          "accuracy": 0.9542857142857143,
+          "f1_score": 0.9543666125019508,
+          "val_accuracy": 0.9482758620689655,
+          "correct": 167,
+          "total": 175,
+          "num_params": 1874851,
+          "checkpoint": "ablation_entropy_20pct_30ep_traincal_seed42.pth",
+          "dilatih_di_run_ini": true,
+          "durasi_detik": 2781.605097770691,
+          "seed_direset_per_run": true,
+          "tahap": "E"
+        }
+      },
+      "30%": {
+        "7": {
+          "accuracy": 0.9428571428571428,
+          "f1_score": 0.9429924628420869,
+          "val_accuracy": 0.9310344827586207,
+          "correct": 165,
+          "total": 175,
+          "num_params": 1694216,
+          "checkpoint": "ablation_entropy_30pct_30ep_traincal_seed7.pth",
+          "dilatih_di_run_ini": true,
+          "durasi_detik": 2833.3346602916718,
+          "seed_direset_per_run": true,
+          "tahap": "D"
+        },
+        "99": {
+          "accuracy": 0.9314285714285714,
+          "f1_score": 0.9313742397952925,
+          "val_accuracy": 0.9310344827586207,
+          "correct": 163,
+          "total": 175,
+          "num_params": 1694216,
+          "checkpoint": "ablation_entropy_30pct_30ep_traincal_seed99.pth",
+          "dilatih_di_run_ini": true,
+          "durasi_detik": 2854.977647781372,
+          "seed_direset_per_run": true,
+          "tahap": "D"
+        },
+        "42": {
+          "accuracy": 0.9257142857142857,
+          "f1_score": 0.9261619015966865,
+          "val_accuracy": 0.9252873563218391,
+          "correct": 162,
+          "total": 175,
+          "num_params": 1694216,
+          "checkpoint": "ablation_entropy_30pct_30ep_traincal_seed42.pth",
+          "dilatih_di_run_ini": true,
+          "durasi_detik": 2603.382978439331,
+          "seed_direset_per_run": true,
+          "tahap": "E"
+        }
+      },
+      "40%": {
+        "7": {
+          "accuracy": 0.9085714285714286,
+          "f1_score": 0.9092065584748512,
+          "val_accuracy": 0.9080459770114943,
+          "correct": 159,
+          "total": 175,
+          "num_params": 1513575,
+          "checkpoint": "ablation_entropy_40pct_30ep_traincal_seed7.pth",
+          "dilatih_di_run_ini": true,
+          "durasi_detik": 2462.0020699501038,
+          "seed_direset_per_run": true,
+          "tahap": "D"
+        },
+        "99": {
+          "accuracy": 0.9142857142857143,
+          "f1_score": 0.9147686248252586,
+          "val_accuracy": 0.9137931034482759,
+          "correct": 160,
+          "total": 175,
+          "num_params": 1513575,
+          "checkpoint": "ablation_entropy_40pct_30ep_traincal_seed99.pth",
+          "dilatih_di_run_ini": true,
+          "durasi_detik": 2453.088918685913,
+          "seed_direset_per_run": true,
+          "tahap": "D"
+        },
+        "42": {
+          "accuracy": 0.8685714285714285,
+          "f1_score": 0.8693980266771069,
+          "val_accuracy": 0.9080459770114943,
+          "correct": 152,
+          "total": 175,
+          "num_params": 1513575,
+          "checkpoint": "ablation_entropy_40pct_30ep_traincal_seed42.pth",
+          "dilatih_di_run_ini": true,
+          "durasi_detik": 2455.8990213871,
+          "seed_direset_per_run": true,
+          "tahap": "E"
+        }
+      },
+      "50%": {
+        "7": {
+          "accuracy": 0.8971428571428571,
+          "f1_score": 0.8972496075353217,
+          "val_accuracy": 0.8735632183908046,
+          "correct": 157,
+          "total": 175,
+          "num_params": 1331945,
+          "checkpoint": "ablation_entropy_50pct_30ep_traincal_seed7.pth",
+          "dilatih_di_run_ini": true,
+          "durasi_detik": 2246.831337451935,
+          "seed_direset_per_run": true,
+          "tahap": "D"
+        },
+        "99": {
+          "accuracy": 0.9257142857142857,
+          "f1_score": 0.9253837018979227,
+          "val_accuracy": 0.8735632183908046,
+          "correct": 162,
+          "total": 175,
+          "num_params": 1331945,
+          "checkpoint": "ablation_entropy_50pct_30ep_traincal_seed99.pth",
+          "dilatih_di_run_ini": true,
+          "durasi_detik": 2398.246646642685,
+          "seed_direset_per_run": true,
+          "tahap": "D"
+        },
+        "42": {
+          "accuracy": 0.9257142857142857,
+          "f1_score": 0.9253714231902385,
+          "val_accuracy": 0.867816091954023,
+          "correct": 162,
+          "total": 175,
+          "num_params": 1331945,
+          "checkpoint": "ablation_entropy_50pct_30ep_traincal_seed42.pth",
+          "dilatih_di_run_ini": true,
+          "durasi_detik": 2253.4309561252594,
+          "seed_direset_per_run": true,
+          "tahap": "E"
+        }
+      },
+      "60%": {
+        "7": {
+          "accuracy": 0.9085714285714286,
+          "f1_score": 0.9087091988375685,
+          "val_accuracy": 0.867816091954023,
+          "correct": 159,
+          "total": 175,
+          "num_params": 1152036,
+          "checkpoint": "ablation_entropy_60pct_30ep_traincal_seed7.pth",
+          "dilatih_di_run_ini": true,
+          "durasi_detik": 2103.123660326004,
+          "seed_direset_per_run": true,
+          "tahap": "D"
+        },
+        "99": {
+          "accuracy": 0.9142857142857143,
+          "f1_score": 0.913875401904161,
+          "val_accuracy": 0.8563218390804598,
+          "correct": 160,
+          "total": 175,
+          "num_params": 1152036,
+          "checkpoint": "ablation_entropy_60pct_30ep_traincal_seed99.pth",
+          "dilatih_di_run_ini": true,
+          "durasi_detik": 2119.257326364517,
+          "seed_direset_per_run": true,
+          "tahap": "D"
+        },
+        "42": {
+          "accuracy": 0.92,
+          "f1_score": 0.9195834641548928,
+          "val_accuracy": 0.8448275862068966,
+          "correct": 161,
+          "total": 175,
+          "num_params": 1152036,
+          "checkpoint": "ablation_entropy_60pct_30ep_traincal_seed42.pth",
+          "dilatih_di_run_ini": true,
+          "durasi_detik": 2115.2118785381317,
+          "seed_direset_per_run": true,
+          "tahap": "E"
+        }
+      },
+      "70%": {
+        "7": {
+          "accuracy": 0.8457142857142858,
+          "f1_score": 0.8466054556298458,
+          "val_accuracy": 0.8333333333333334,
+          "correct": 148,
+          "total": 175,
+          "num_params": 971395,
+          "checkpoint": "ablation_entropy_70pct_30ep_traincal_seed7.pth",
+          "dilatih_di_run_ini": true,
+          "durasi_detik": 2102.612436056137,
+          "seed_direset_per_run": true,
+          "tahap": "D"
+        },
+        "99": {
+          "accuracy": 0.8457142857142858,
+          "f1_score": 0.846500171629825,
+          "val_accuracy": 0.8333333333333334,
+          "correct": 148,
+          "total": 175,
+          "num_params": 971395,
+          "checkpoint": "ablation_entropy_70pct_30ep_traincal_seed99.pth",
+          "dilatih_di_run_ini": true,
+          "durasi_detik": 2159.2735888957977,
+          "seed_direset_per_run": true,
+          "tahap": "D"
+        },
+        "42": {
+          "accuracy": 0.8628571428571429,
+          "f1_score": 0.8632442645074224,
+          "val_accuracy": 0.8218390804597702,
+          "correct": 151,
+          "total": 175,
+          "num_params": 971395,
+          "checkpoint": "ablation_entropy_70pct_30ep_traincal_seed42.pth",
+          "dilatih_di_run_ini": true,
+          "durasi_detik": 1938.2793407440186,
+          "seed_direset_per_run": true,
+          "tahap": "E"
+        }
+      }
+    }
+  },
+  "status": "SELESAI",
+  "tahap_dijalankan_terakhir": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+  ],
+  "waktu_sesi_terakhir_detik": 242950.70294070244
+}

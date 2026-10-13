@@ -1,0 +1,53 @@
+======================================================================
+VISUALISASI PETA FITUR -- CHANNEL SKOR I(c) TERTINGGI vs TERENDAH
+======================================================================
+[INFO] MobileNetV2 tanpa pretrained dimuat.
+[INFO] Classifier head diganti: 1280 -> 9 kelas
+[INFO] Checkpoint dimuat: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\baseline_9class.pth
+  Best Acc: 0.9367816091954023
+[INFO] Model dimuat: baseline_9class.pth (baseline terlatih, BUKAN pretrained mentah, BUKAN dipangkas)
+
+[INFO] Bobot I(c) dipakai (rasio acuan 20%, titik operasi utama tesis): w_L1=0.2797  w_GM=0.2797  w_Ent=0.4405
+[TRAIN] 812 gambar, 9 kelas, batch_size=32
+[VAL] 174 gambar, 9 kelas, batch_size=32
+[TEST] 175 gambar, 9 kelas, batch_size=32
+[L1-Norm] Dihitung untuk 16 lapisan depthwise (skip t=1)
+[GM-Ekspansi] Dihitung untuk 16 lapisan (skip t=1)
+[Entropi] Dihitung untuk 16 lapisan menggunakan 180 gambar kalibrasi (20 per kelas x 9 kelas, seed=42)
+[WSM] Bobot: w1(L1)=0.2797, w2(BN)=0.2797, w3(H)=0.4405
+[WSM] Verifikasi: w1+w2+w3 = 1.0000
+[WSM] Skor gabungan dihitung untuk 16 lapisan
+
+[INFO] Block dipilih: layer_idx=8 (block_idx=10 di model.features), 384 channel intermediate.
+[INFO] Alasan: index tengah dari 16 layer yang bisa dipangkas (8 dari 0-15) -- layer awal cenderung menangkap fitur generik (tepi, warna), layer akhir terlalu abstrak untuk diinterpretasi mata langsung dari peta fitur.
+
+[INFO] 5 channel skor I(c) TERTINGGI: #247 (0.977), #93 (0.824), #62 (0.799), #255 (0.760), #235 (0.747)
+[INFO] 5 channel skor I(c) TERENDAH: #149 (0.000), #0 (0.000), #182 (0.000), #271 (0.000), #156 (0.000)
+
+[INFO] 4 gambar uji dipilih (dari dataset_split/val/):
+    - Brown_spot  (11).jpg  (kelas: Brown_Spot_Rice)
+    - IMG_20230429_174918.png  (kelas: Common_Rust_Corn)
+    - rust (101).jpeg  (kelas: Rust_Sugarcane)
+    - Healthy_rice_leaf  (104).jpg  (kelas: Healthy_Rice)
+
+[INFO] vmin/vmax GLOBAL dipakai untuk SEMUA subplot (kedua grid): vmin=0.0000  vmax=1.1244
+
+[INFO] Statistik aktivasi per channel (rata-rata dan std, digabung dari 4 gambar):
+  --- TERTINGGI ---
+    Channel # 247  I(c)=0.977  mean=0.3151  std=0.2206
+    Channel #  93  I(c)=0.824  mean=0.3697  std=0.1711
+    Channel #  62  I(c)=0.799  mean=0.3064  std=0.1100
+    Channel # 255  I(c)=0.760  mean=0.2383  std=0.1533
+    Channel # 235  I(c)=0.747  mean=0.2057  std=0.1972
+  --- TERENDAH ---
+    Channel # 149  I(c)=0.000  mean=0.0000  std=0.0000
+    Channel #   0  I(c)=0.000  mean=0.0000  std=0.0000
+    Channel # 182  I(c)=0.000  mean=0.0000  std=0.0000
+    Channel # 271  I(c)=0.000  mean=0.0000  std=0.0000
+    Channel # 156  I(c)=0.000  mean=0.0000  std=0.0000
+[INFO] Gambar paper disimpan: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\outputs\figures_paper\fig4_feature_maps.png (lebar 7.0 in, teks 8 pt)
+[INFO] Gambar paper 1 kolom disimpan: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\outputs\figures_paper\fig4_feature_maps_col.png (ukuran 3.5 x 1.58 in, teks 8 pt)
+
+======================================================================
+[SELESAI] Data dan gambar disimpan apa adanya, tanpa kesimpulan.
+======================================================================

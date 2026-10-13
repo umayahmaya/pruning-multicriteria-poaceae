@@ -1,0 +1,9 @@
+==============================================================================
+CV 5-FOLD [MODE UJI -> C:/Users/HP/AppData/Local/Temp/claude/d--S2-UMAYAH-TESIS-Pra-Penelitian-2/86bf7a9f-5487-442a-8ee5-514c9c29a7cd/scratchpad/uji_cv] | batas 10.5 jam | epoch 2
+  torch 2.13.0+cpu, 4 thread, device cpu, AMD64 Family 23 Model 104 Stepping 1, AuthenticAMD
+==============================================================================
+[HOLD-OUT AWAL SESI] 1468 berkas | hilang 0 | baru 0 | berubah 0 -> UTUH
+[DAYA] Penahan standby aktif selama proses berjalan: ya
+
+[SESI SELESAI] semua unit dalam rencana selesai | unit sesi ini: 0 | total selesai 1/150
+[HOLD-OUT AKHIR SESI] 1468 berkas | hilang 0 | baru 0 | berubah 0 -> UTUH

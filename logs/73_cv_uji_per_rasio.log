@@ -1,0 +1,40 @@
+==============================================================================
+CV 5-FOLD [MODE UJI -> C:/Users/HP/AppData/Local/Temp/claude/d--S2-UMAYAH-TESIS-Pra-Penelitian-2/86bf7a9f-5487-442a-8ee5-514c9c29a7cd/scratchpad/uji_cv] | batas 10.5 jam | epoch 1
+  torch 2.13.0+cpu, 4 thread, device cpu, AMD64 Family 23 Model 104 Stepping 1, AuthenticAMD
+==============================================================================
+[HOLD-OUT AWAL SESI] 1468 berkas | hilang 0 | baru 0 | berubah 0 -> UTUH
+[DAYA] Penahan standby aktif selama proses berjalan: ya
+[INFO] MobileNetV2 tanpa pretrained dimuat.
+[INFO] Classifier head diganti: 1280 -> 9 kelas
+[INFO] Checkpoint dimuat: C:\Users\HP\AppData\Local\Temp\claude\d--S2-UMAYAH-TESIS-Pra-Penelitian-2\86bf7a9f-5487-442a-8ee5-514c9c29a7cd\scratchpad\uji_cv\checkpoints\fold1\baseline_fold1.pth
+  Best Acc: 0.7873563218390804
+[WSM] Bobot: w1(L1)=0.4380, w2(kriteria 2: GM-Ekspansi, atau BN di formula lama)=0.0455, w3(H)=0.5165
+[WSM] Verifikasi: w1+w2+w3 = 1.0000
+[WSM] Skor gabungan dihitung untuk 16 lapisan
+[Pruning] Rasio: 70%
+  Channel total  : 7104
+  Channel dipangkas: 4966
+  Channel tersisa  : 2138
+
+>>> fold1/per_rasio/70 | perkiraan 3 menit | sesi berjalan 0.0 menit
+[TRAIN] 734 gambar, 9 kelas, batch_size=32
+[VAL] 174 gambar, 9 kelas, batch_size=32
+[TEST] 227 gambar, 9 kelas, batch_size=32
+[INFO] Training CV fold1 per_rasio 70% pada cpu, 1 epoch, lr=0.0001
+
+Epoch 1/1
+----------------------------------------
+D:\S2 UMAYAH\TESIS\Pra Penelitian 2\venv\Lib\site-packages\torch\utils\data\dataloader.py:1102: UserWarning: 'pin_memory' argument is set as true but no accelerator is found, then device pinned memory won't be used.
+  super().__init__(loader)
+  train Loss: 1.5940 Acc: 0.4196
+  val   Loss: 2.9382 Acc: 0.2816
+  >> Model terbaik diperbarui! Val Acc: 0.2816
+
+[SELESAI] CV fold1 per_rasio 70% - Best Val Acc: 0.2816
+[INFO] Checkpoint disimpan: C:\Users\HP\AppData\Local\Temp\claude\d--S2-UMAYAH-TESIS-Pra-Penelitian-2\86bf7a9f-5487-442a-8ee5-514c9c29a7cd\scratchpad\uji_cv\checkpoints\fold1\per_rasio_70pct_fold1.pth.tmp
+D:\S2 UMAYAH\TESIS\Pra Penelitian 2\venv\Lib\site-packages\torch\utils\data\dataloader.py:1102: UserWarning: 'pin_memory' argument is set as true but no accelerator is found, then device pinned memory won't be used.
+  super().__init__(loader)
+[HASIL] fold1/per_rasio/70: val 28.16% | test 28.19% | 1.1 menit | charger tersambung
+
+[SESI SELESAI] semua unit dalam rencana selesai | unit sesi ini: 1 | total selesai 24/150
+[HOLD-OUT AKHIR SESI] 1468 berkas | hilang 0 | baru 0 | berubah 0 -> UTUH

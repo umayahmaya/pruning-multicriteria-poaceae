@@ -1,0 +1,68 @@
+[INFO] MobileNetV2 tanpa pretrained dimuat.
+[INFO] Classifier head diganti: 1280 -> 9 kelas
+[INFO] Checkpoint dimuat: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\baseline_9class.pth
+  Best Acc: 0.9367816091954023
+[INFO] MobileNetV2 tanpa pretrained dimuat.
+[INFO] Classifier head diganti: 1280 -> 9 kelas
+[INFO] Checkpoint dimuat: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\multicriteria_per_rasio_10pct_30ep.pth
+  Best Acc: 0.9482758620689655
+[INFO] MobileNetV2 tanpa pretrained dimuat.
+[INFO] Classifier head diganti: 1280 -> 9 kelas
+[INFO] Checkpoint dimuat: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\multicriteria_per_rasio_20pct_30ep.pth
+  Best Acc: 0.9540229885057471
+[INFO] MobileNetV2 tanpa pretrained dimuat.
+[INFO] Classifier head diganti: 1280 -> 9 kelas
+[INFO] Checkpoint dimuat: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\multicriteria_per_rasio_30pct_30ep.pth
+  Best Acc: 0.9425287356321839
+[INFO] MobileNetV2 tanpa pretrained dimuat.
+[INFO] Classifier head diganti: 1280 -> 9 kelas
+[INFO] Checkpoint dimuat: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\multicriteria_per_rasio_40pct_30ep.pth
+  Best Acc: 0.9425287356321839
+[INFO] MobileNetV2 tanpa pretrained dimuat.
+[INFO] Classifier head diganti: 1280 -> 9 kelas
+[INFO] Checkpoint dimuat: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\multicriteria_per_rasio_50pct_30ep.pth
+  Best Acc: 0.9367816091954023
+[INFO] MobileNetV2 tanpa pretrained dimuat.
+[INFO] Classifier head diganti: 1280 -> 9 kelas
+[INFO] Checkpoint dimuat: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\multicriteria_per_rasio_60pct_30ep.pth
+  Best Acc: 0.8793103448275862
+[INFO] MobileNetV2 tanpa pretrained dimuat.
+[INFO] Classifier head diganti: 1280 -> 9 kelas
+[INFO] Checkpoint dimuat: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\multicriteria_per_rasio_70pct_30ep.pth
+  Best Acc: 0.8390804597701149
+[Putaran 1]   0%: median 30.06 ms
+[Putaran 1]  10%: median 28.10 ms
+[Putaran 1]  20%: median 25.89 ms
+[Putaran 1]  30%: median 23.61 ms
+[Putaran 1]  40%: median 21.29 ms
+[Putaran 1]  50%: median 18.20 ms
+[Putaran 1]  60%: median 16.64 ms
+[Putaran 1]  70%: median 14.57 ms
+[Putaran 2]  70%: median 14.64 ms
+[Putaran 2]  60%: median 16.56 ms
+[Putaran 2]  50%: median 18.29 ms
+[Putaran 2]  40%: median 21.16 ms
+[Putaran 2]  30%: median 23.49 ms
+[Putaran 2]  20%: median 26.04 ms
+[Putaran 2]  10%: median 32.22 ms
+[Putaran 2]   0%: median 30.56 ms
+[Putaran 3]   0%: median 35.93 ms
+[Putaran 3]  10%: median 29.20 ms
+[Putaran 3]  20%: median 26.29 ms
+[Putaran 3]  30%: median 23.67 ms
+[Putaran 3]  40%: median 21.20 ms
+[Putaran 3]  50%: median 19.28 ms
+[Putaran 3]  60%: median 17.02 ms
+[Putaran 3]  70%: median 14.64 ms
+
+Ringkasan (gabungan seluruh putaran):
+    0%: median 31.03 ms, std 8.70, IQR 4.72, per putaran [30.06, 30.56, 35.93]
+   10%: median 29.05 ms, std 5.71, IQR 4.81, per putaran [28.1, 32.22, 29.2]
+   20%: median 26.04 ms, std 3.58, IQR 2.48, per putaran [25.89, 26.04, 26.29]
+   30%: median 23.58 ms, std 3.02, IQR 1.83, per putaran [23.61, 23.49, 23.67]
+   40%: median 21.21 ms, std 5.17, IQR 2.02, per putaran [21.29, 21.16, 21.2]
+   50%: median 18.46 ms, std 4.46, IQR 1.81, per putaran [18.2, 18.29, 19.28]
+   60%: median 16.69 ms, std 2.70, IQR 1.60, per putaran [16.64, 16.56, 17.02]
+   70%: median 14.62 ms, std 1.92, IQR 1.35, per putaran [14.57, 14.64, 14.64]
+
+[SELESAI] D:\S2 UMAYAH\TESIS\Pra Penelitian 2\outputs\inferensi_ulang_satu_sesi.json

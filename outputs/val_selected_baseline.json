@@ -1,0 +1,247 @@
+{
+  "definisi": "Per rasio, kriteria tunggal dengan akurasi validasi seed 42 tertinggi dipilih, lalu akurasi test 3 seed-nya dilaporkan. Seri di validasi: akurasi test per seed dirata-rata lintas kriteria yang seri.",
+  "ddof_std": 1,
+  "kontrol_rasio0": {
+    "test_per_seed_persen": {
+      "42": 95.42857142857143,
+      "123": 96.0,
+      "2024": 96.57142857142857
+    },
+    "test_mean": 96.0,
+    "test_std_ddof1": 0.5714285714285694,
+    "sumber": "outputs/baseline_kontrol_rasio0.json (skrip 67)"
+  },
+  "baseline_lama": {
+    "test_per_seed_persen": {
+      "42": 96.0,
+      "123": 94.28571428571428,
+      "2024": 96.0
+    },
+    "test_mean": 95.42857142857143,
+    "test_std_ddof1": 0.9897433186107917
+  },
+  "per_rasio": {
+    "10%": {
+      "val_accuracy_seed42_persen": {
+        "l1": 94.82758620689656,
+        "gm": 94.82758620689656,
+        "entropy": 94.82758620689656
+      },
+      "val_benar_dari_174": {
+        "l1": 165,
+        "gm": 165,
+        "entropy": 165
+      },
+      "pemenang_validasi": [
+        "l1",
+        "gm",
+        "entropy"
+      ],
+      "seri": true,
+      "test_per_seed_persen": {
+        "42": 96.76190476190476,
+        "123": 95.04761904761904,
+        "2024": 94.47619047619048
+      },
+      "test_mean": 95.42857142857143,
+      "test_std_ddof1": 1.1895234282663596,
+      "multi_test_mean": 95.42857142857143,
+      "multi_test_std_ddof1": 0.5714285714285694
+    },
+    "20%": {
+      "val_accuracy_seed42_persen": {
+        "l1": 94.82758620689656,
+        "gm": 94.82758620689656,
+        "entropy": 95.40229885057471
+      },
+      "val_benar_dari_174": {
+        "l1": 165,
+        "gm": 165,
+        "entropy": 166
+      },
+      "pemenang_validasi": [
+        "entropy"
+      ],
+      "seri": false,
+      "test_per_seed_persen": {
+        "42": 96.57142857142857,
+        "123": 95.42857142857143,
+        "2024": 96.57142857142857
+      },
+      "test_mean": 96.19047619047619,
+      "test_std_ddof1": 0.6598288790738557,
+      "multi_test_mean": 96.19047619047619,
+      "multi_test_std_ddof1": 1.1895234282663574
+    },
+    "30%": {
+      "val_accuracy_seed42_persen": {
+        "l1": 93.67816091954023,
+        "gm": 93.10344827586206,
+        "entropy": 92.52873563218391
+      },
+      "val_benar_dari_174": {
+        "l1": 163,
+        "gm": 162,
+        "entropy": 161
+      },
+      "pemenang_validasi": [
+        "l1"
+      ],
+      "seri": false,
+      "test_per_seed_persen": {
+        "42": 95.42857142857143,
+        "123": 97.14285714285714,
+        "2024": 94.85714285714286
+      },
+      "test_mean": 95.80952380952381,
+      "test_std_ddof1": 1.1895234282663574,
+      "multi_test_mean": 96.38095238095237,
+      "multi_test_std_ddof1": 0.32991443953692784
+    },
+    "40%": {
+      "val_accuracy_seed42_persen": {
+        "l1": 94.25287356321839,
+        "gm": 92.52873563218391,
+        "entropy": 90.80459770114942
+      },
+      "val_benar_dari_174": {
+        "l1": 164,
+        "gm": 161,
+        "entropy": 158
+      },
+      "pemenang_validasi": [
+        "l1"
+      ],
+      "seri": false,
+      "test_per_seed_persen": {
+        "42": 95.42857142857143,
+        "123": 94.28571428571428,
+        "2024": 94.85714285714286
+      },
+      "test_mean": 94.85714285714285,
+      "test_std_ddof1": 0.5714285714285765,
+      "multi_test_mean": 96.19047619047619,
+      "multi_test_std_ddof1": 0.32991443953692784
+    },
+    "50%": {
+      "val_accuracy_seed42_persen": {
+        "l1": 91.95402298850574,
+        "gm": 91.95402298850574,
+        "entropy": 86.20689655172413
+      },
+      "val_benar_dari_174": {
+        "l1": 160,
+        "gm": 160,
+        "entropy": 150
+      },
+      "pemenang_validasi": [
+        "l1",
+        "gm"
+      ],
+      "seri": true,
+      "test_per_seed_persen": {
+        "42": 93.14285714285714,
+        "123": 93.42857142857142,
+        "2024": 92.0
+      },
+      "test_mean": 92.85714285714285,
+      "test_std_ddof1": 0.7559289460184491,
+      "multi_test_mean": 92.76190476190476,
+      "multi_test_std_ddof1": 1.745743121887933
+    },
+    "60%": {
+      "val_accuracy_seed42_persen": {
+        "l1": 85.63218390804597,
+        "gm": 87.93103448275862,
+        "entropy": 86.20689655172413
+      },
+      "val_benar_dari_174": {
+        "l1": 149,
+        "gm": 153,
+        "entropy": 150
+      },
+      "pemenang_validasi": [
+        "gm"
+      ],
+      "seri": false,
+      "test_per_seed_persen": {
+        "42": 87.42857142857143,
+        "123": 86.28571428571429,
+        "2024": 86.28571428571429
+      },
+      "test_mean": 86.66666666666667,
+      "test_std_ddof1": 0.6598288790738557,
+      "multi_test_mean": 89.33333333333333,
+      "multi_test_std_ddof1": 0.6598288790738557
+    },
+    "70%": {
+      "val_accuracy_seed42_persen": {
+        "l1": 78.16091954022988,
+        "gm": 81.60919540229885,
+        "entropy": 83.33333333333334
+      },
+      "val_benar_dari_174": {
+        "l1": 136,
+        "gm": 142,
+        "entropy": 145
+      },
+      "pemenang_validasi": [
+        "entropy"
+      ],
+      "seri": false,
+      "test_per_seed_persen": {
+        "42": 84.57142857142857,
+        "123": 84.0,
+        "2024": 86.85714285714286
+      },
+      "test_mean": 85.14285714285714,
+      "test_std_ddof1": 1.5118578920369115,
+      "multi_test_mean": 88.76190476190476,
+      "multi_test_std_ddof1": 0.32991443953692784
+    }
+  },
+  "metrik_ringkas": {
+    "l1": {
+      "mean_acc_10_70": 92.02721088435375,
+      "worst_drop_vs_baseline": 13.523809523809518,
+      "worst_drop_vs_baseline_lama": 12.952380952380949,
+      "slope": -0.19047619047619055,
+      "r2": 0.6559132588180184
+    },
+    "gm": {
+      "mean_acc_10_70": 91.94557823129252,
+      "worst_drop_vs_baseline": 11.42857142857143,
+      "worst_drop_vs_baseline_lama": 10.857142857142861,
+      "slope": -0.19455782312925154,
+      "r2": 0.8328853046594974
+    },
+    "entropy": {
+      "mean_acc_10_70": 91.97278911564626,
+      "worst_drop_vs_baseline": 10.857142857142861,
+      "worst_drop_vs_baseline_lama": 10.285714285714292,
+      "slope": -0.14625850340136048,
+      "r2": 0.7244389418254761
+    },
+    "multi": {
+      "mean_acc_10_70": 93.578231292517,
+      "worst_drop_vs_baseline": 7.238095238095241,
+      "worst_drop_vs_baseline_lama": 6.666666666666671,
+      "slope": -0.1333333333333334,
+      "r2": 0.7450737005430573
+    },
+    "val_selected": {
+      "mean_acc_10_70": 92.42176870748298,
+      "worst_drop_vs_baseline": 10.857142857142861,
+      "worst_drop_vs_baseline_lama": 10.285714285714292,
+      "slope": -0.1887755102040817,
+      "r2": 0.7860186791875071
+    }
+  },
+  "sumber": [
+    "outputs/ablation_val_results.json",
+    "outputs/ablation_gm_expansion.json",
+    "outputs/multiseed_single_criteria_results.json",
+    "outputs/multiseed_per_rasio_results.json",
+    "outputs/multiseed_results.json"
+  ]
+}

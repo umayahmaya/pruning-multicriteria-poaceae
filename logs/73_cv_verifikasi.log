@@ -1,0 +1,52 @@
+[HOLD-OUT VERIFIKASI] 1468 berkas | hilang 0 | baru 0 | berubah 0 -> UTUH
+  fold1: latih 734, val 174, uji 227 | citra di >1 bagian: 0 | kembaran SHA-256 uji-vs-(latih/val) atau val-vs-latih: 0
+      Brown_Spot_Rice        latih  83  val  19  uji  26
+      Common_Rust_Corn       latih  83  val  20  uji  26
+      Gray_Leaf_Spot_Corn    latih  81  val  19  uji  25
+      Healthy_Corn           latih  83  val  20  uji  26
+      Healthy_Rice           latih  82  val  20  uji  25
+      Healthy_Sugarcane      latih  81  val  19  uji  25
+      Leaf_Blast_Rice        latih  80  val  19  uji  25
+      Mosaic_Sugarcane       latih  79  val  19  uji  24
+      Rust_Sugarcane         latih  82  val  19  uji  25
+  fold2: latih 734, val 174, uji 227 | citra di >1 bagian: 0 | kembaran SHA-256 uji-vs-(latih/val) atau val-vs-latih: 0
+      Brown_Spot_Rice        latih  82  val  20  uji  26
+      Common_Rust_Corn       latih  83  val  20  uji  26
+      Gray_Leaf_Spot_Corn    latih  81  val  19  uji  25
+      Healthy_Corn           latih  84  val  20  uji  25
+      Healthy_Rice           latih  82  val  19  uji  26
+      Healthy_Sugarcane      latih  81  val  19  uji  25
+      Leaf_Blast_Rice        latih  80  val  19  uji  25
+      Mosaic_Sugarcane       latih  79  val  19  uji  24
+      Rust_Sugarcane         latih  82  val  19  uji  25
+  fold3: latih 734, val 174, uji 227 | citra di >1 bagian: 0 | kembaran SHA-256 uji-vs-(latih/val) atau val-vs-latih: 0
+      Brown_Spot_Rice        latih  82  val  20  uji  26
+      Common_Rust_Corn       latih  84  val  20  uji  25
+      Gray_Leaf_Spot_Corn    latih  81  val  19  uji  25
+      Healthy_Corn           latih  83  val  20  uji  26
+      Healthy_Rice           latih  82  val  19  uji  26
+      Healthy_Sugarcane      latih  81  val  19  uji  25
+      Leaf_Blast_Rice        latih  81  val  19  uji  24
+      Mosaic_Sugarcane       latih  78  val  19  uji  25
+      Rust_Sugarcane         latih  82  val  19  uji  25
+  fold4: latih 734, val 174, uji 227 | citra di >1 bagian: 0 | kembaran SHA-256 uji-vs-(latih/val) atau val-vs-latih: 0
+      Brown_Spot_Rice        latih  83  val  20  uji  25
+      Common_Rust_Corn       latih  83  val  20  uji  26
+      Gray_Leaf_Spot_Corn    latih  81  val  19  uji  25
+      Healthy_Corn           latih  83  val  20  uji  26
+      Healthy_Rice           latih  83  val  19  uji  25
+      Healthy_Sugarcane      latih  81  val  19  uji  25
+      Leaf_Blast_Rice        latih  80  val  19  uji  25
+      Mosaic_Sugarcane       latih  78  val  19  uji  25
+      Rust_Sugarcane         latih  82  val  19  uji  25
+  fold5: latih 734, val 174, uji 227 | citra di >1 bagian: 0 | kembaran SHA-256 uji-vs-(latih/val) atau val-vs-latih: 0
+      Brown_Spot_Rice        latih  83  val  20  uji  25
+      Common_Rust_Corn       latih  83  val  20  uji  26
+      Gray_Leaf_Spot_Corn    latih  81  val  19  uji  25
+      Healthy_Corn           latih  83  val  20  uji  26
+      Healthy_Rice           latih  83  val  19  uji  25
+      Healthy_Sugarcane      latih  81  val  19  uji  25
+      Leaf_Blast_Rice        latih  80  val  19  uji  25
+      Mosaic_Sugarcane       latih  79  val  19  uji  24
+      Rust_Sugarcane         latih  81  val  19  uji  26
+[VERIFIKASI dataset_cv] LOLOS

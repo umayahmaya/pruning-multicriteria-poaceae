@@ -1,0 +1,56 @@
+{
+  "deskripsi": "Kontrol rasio 0%: baseline_9class.pth (seed 42, 30 epoch LR 1e-3) di-fine-tune ulang 30 epoch LR 1e-4 TANPA pruning, protokol identik model pruned skrip 45/46/48. Total 60 epoch, titik awal sama untuk ketiga seed, seed hanya memvariasikan fine-tuning.",
+  "titik_awal": "baseline_9class.pth",
+  "epochs_fine_tune": 30,
+  "lr": 0.0001,
+  "weight_decay": 0.0001,
+  "batch_size": 32,
+  "scheduler": "StepLR(step_size=10, gamma=0.1)",
+  "ddof_std": 1,
+  "perangkat": {
+    "device": "cpu",
+    "alasan": "Dikunci ke CPU, sama dengan skrip 45/46/48 (angka test 3 seed di paper).",
+    "cuda_tersedia_tapi_tidak_dipakai": false,
+    "prosesor": "AMD64 Family 23 Model 104 Stepping 1, AuthenticAMD",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "torch": "2.13.0+cpu",
+    "num_threads": 4
+  },
+  "per_seed": {
+    "42": {
+      "accuracy": 0.9542857142857143,
+      "val_accuracy": 0.9482758620689655,
+      "f1_score": 0.9545963165754104,
+      "num_params": 2235401,
+      "checkpoint": "baseline_kontrol_rasio0_30ep_seed42.pth",
+      "dilatih_di_run_ini": true,
+      "durasi_detik": 3191.650638818741
+    },
+    "123": {
+      "accuracy": 0.96,
+      "val_accuracy": 0.9482758620689655,
+      "f1_score": 0.9602539682539682,
+      "num_params": 2235401,
+      "checkpoint": "baseline_kontrol_rasio0_30ep_seed123.pth",
+      "dilatih_di_run_ini": true,
+      "durasi_detik": 3172.508406639099
+    },
+    "2024": {
+      "accuracy": 0.9657142857142857,
+      "val_accuracy": 0.9425287356321839,
+      "f1_score": 0.9659607203021837,
+      "num_params": 2235401,
+      "checkpoint": "baseline_kontrol_rasio0_30ep_seed2024.pth",
+      "dilatih_di_run_ini": true,
+      "durasi_detik": 3101.8386783599854
+    }
+  },
+  "ringkasan": {
+    "mean_accuracy_persen": 96.0,
+    "std_accuracy_persen_ddof1": 0.5714285714285694,
+    "min_accuracy_persen": 95.42857142857143,
+    "max_accuracy_persen": 96.57142857142857,
+    "n_seeds": 3
+  },
+  "status": "SELESAI"
+}

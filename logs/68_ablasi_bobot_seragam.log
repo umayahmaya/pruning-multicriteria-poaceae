@@ -1,0 +1,4418 @@
+==============================================================================
+ABLASI BOBOT SERAGAM (1/3-1/3-1/3) vs BOBOT PER-RASIO RESMI -- 3 SEED
+==============================================================================
+  Rasio (urutan eksekusi) : [40, 70, 60, 50, 30, 20]%  (10% DILEWATI, lihat alasan di JSON)
+  Seed                    : [42, 123, 2024]
+  Epoch                   : 30, LR 0.0001, batch 32
+  Device                  : cpu  (torch 2.13.0+cpu)
+
+[INFO] Memuat baseline & menghitung skor L1, GM-Ekspansi, Entropi FINAL sekali (dipakai ulang utk keenam rasio x 3 seed)...
+[INFO] MobileNetV2 tanpa pretrained dimuat.
+[INFO] Classifier head diganti: 1280 -> 9 kelas
+[INFO] Checkpoint dimuat: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\baseline_9class.pth
+  Best Acc: 0.9367816091954023
+[TRAIN] 812 gambar, 9 kelas, batch_size=32
+[VAL] 174 gambar, 9 kelas, batch_size=32
+[TEST] 175 gambar, 9 kelas, batch_size=32
+[L1-Norm] Dihitung untuk 16 lapisan depthwise (skip t=1)
+[GM-Ekspansi] Dihitung untuk 16 lapisan (skip t=1)
+[Entropi] Dihitung untuk 16 lapisan menggunakan 180 gambar kalibrasi (20 per kelas x 9 kelas, seed=42)
+[WSM] Bobot: w1(L1)=0.3333, w2(BN)=0.3333, w3(H)=0.3333
+[WSM] Verifikasi: w1+w2+w3 = 1.0000
+[WSM] Skor gabungan dihitung untuk 16 lapisan
+[Pruning] Rasio: 40%
+  Channel total  : 7104
+  Channel dipangkas: 2834
+  Channel tersisa  : 4270
+[Pruning] Rasio: 70%
+  Channel total  : 7104
+  Channel dipangkas: 4966
+  Channel tersisa  : 2138
+[Pruning] Rasio: 60%
+  Channel total  : 7104
+  Channel dipangkas: 4257
+  Channel tersisa  : 2847
+[Pruning] Rasio: 50%
+  Channel total  : 7104
+  Channel dipangkas: 3552
+  Channel tersisa  : 3552
+[Pruning] Rasio: 30%
+  Channel total  : 7104
+  Channel dipangkas: 2125
+  Channel tersisa  : 4979
+[Pruning] Rasio: 20%
+  Channel total  : 7104
+  Channel dipangkas: 1414
+  Channel tersisa  : 5690
+[WSM] Bobot: w1(L1)=0.5443, w2(BN)=0.3333, w3(H)=0.1224
+[WSM] Verifikasi: w1+w2+w3 = 1.0000
+[WSM] Skor gabungan dihitung untuk 16 lapisan
+[Pruning] Rasio: 40%
+  Channel total  : 7104
+  Channel dipangkas: 2834
+  Channel tersisa  : 4270
+
+==============================================================================
+VERIFIKASI CHANNEL DIPANGKAS PER BLOK -- rasio 40% (bobot seragam 1/3 vs bobot resmi per-rasio)
+==============================================================================
+layer_idx block_idx (features[i])   Dipangkas (seragam)   Dipangkas (resmi)   Cocok?
+0         2                         38                    38                  YA
+1         3                         57                    57                  YA
+2         4                         57                    57                  YA
+3         5                         76                    76                  YA
+4         6                         76                    76                  YA
+5         7                         76                    76                  YA
+6         8                         153                   153                 YA
+7         9                         153                   153                 YA
+8         10                        153                   153                 YA
+9         11                        153                   153                 YA
+10        12                        230                   230                 YA
+11        13                        230                   230                 YA
+12        14                        230                   230                 YA
+13        15                        384                   384                 YA
+14        16                        384                   384                 YA
+15        17                        384                   384                 YA
+==============================================================================
+[OK] Jumlah channel dipangkas per blok IDENTIK di seluruh 16 lapisan pada rasio 40% (sesuai ekspektasi get_pruning_mask() per-layer).
+
+>>> Run 1/18 | rasio=40% seed=42 | Waktu berjalan: 0.0 menit
+[TRAIN] 812 gambar, 9 kelas, batch_size=32
+[VAL] 174 gambar, 9 kelas, batch_size=32
+[TEST] 175 gambar, 9 kelas, batch_size=32
+
+============================================================
+ABLASI-SERAGAM 40% seed=42 (bobot 1/3-1/3-1/3, mask identik di ketiga seed)
+============================================================
+[INFO] Training Ablasi-Seragam 40% seed=42 pada cpu, 30 epoch, lr=0.0001
+
+Epoch 1/30
+----------------------------------------
+D:\S2 UMAYAH\TESIS\Pra Penelitian 2\venv\Lib\site-packages\torch\utils\data\dataloader.py:1102: UserWarning: 'pin_memory' argument is set as true but no accelerator is found, then device pinned memory won't be used.
+  super().__init__(loader)
+  train Loss: 0.2274 Acc: 0.9027
+  val   Loss: 0.4863 Acc: 0.8563
+  >> Model terbaik diperbarui! Val Acc: 0.8563
+
+Epoch 2/30
+----------------------------------------
+  train Loss: 0.1490 Acc: 0.9298
+  val   Loss: 0.3874 Acc: 0.8621
+  >> Model terbaik diperbarui! Val Acc: 0.8621
+
+Epoch 3/30
+----------------------------------------
+  train Loss: 0.1133 Acc: 0.9384
+  val   Loss: 0.3391 Acc: 0.8851
+  >> Model terbaik diperbarui! Val Acc: 0.8851
+
+Epoch 4/30
+----------------------------------------
+  train Loss: 0.1269 Acc: 0.9446
+  val   Loss: 0.3752 Acc: 0.8678
+
+Epoch 5/30
+----------------------------------------
+  train Loss: 0.0819 Acc: 0.9594
+  val   Loss: 0.3500 Acc: 0.8966
+  >> Model terbaik diperbarui! Val Acc: 0.8966
+
+Epoch 6/30
+----------------------------------------
+  train Loss: 0.0978 Acc: 0.9495
+  val   Loss: 0.3262 Acc: 0.8793
+
+Epoch 7/30
+----------------------------------------
+  train Loss: 0.0933 Acc: 0.9520
+  val   Loss: 0.3643 Acc: 0.8851
+
+Epoch 8/30
+----------------------------------------
+  train Loss: 0.1034 Acc: 0.9446
+  val   Loss: 0.3401 Acc: 0.8908
+
+Epoch 9/30
+----------------------------------------
+  train Loss: 0.0957 Acc: 0.9470
+  val   Loss: 0.3234 Acc: 0.9195
+  >> Model terbaik diperbarui! Val Acc: 0.9195
+
+Epoch 10/30
+----------------------------------------
+  train Loss: 0.0742 Acc: 0.9606
+  val   Loss: 0.3197 Acc: 0.9195
+
+Epoch 11/30
+----------------------------------------
+  train Loss: 0.0574 Acc: 0.9692
+  val   Loss: 0.3150 Acc: 0.9195
+
+Epoch 12/30
+----------------------------------------
+  train Loss: 0.0728 Acc: 0.9569
+  val   Loss: 0.3020 Acc: 0.9253
+  >> Model terbaik diperbarui! Val Acc: 0.9253
+
+Epoch 13/30
+----------------------------------------
+  train Loss: 0.0562 Acc: 0.9655
+  val   Loss: 0.2960 Acc: 0.9253
+
+Epoch 14/30
+----------------------------------------
+  train Loss: 0.0451 Acc: 0.9729
+  val   Loss: 0.2983 Acc: 0.9195
+
+Epoch 15/30
+----------------------------------------
+  train Loss: 0.0449 Acc: 0.9741
+  val   Loss: 0.2982 Acc: 0.9195
+
+Epoch 16/30
+----------------------------------------
+  train Loss: 0.0595 Acc: 0.9655
+  val   Loss: 0.2934 Acc: 0.9195
+
+Epoch 17/30
+----------------------------------------
+  train Loss: 0.0524 Acc: 0.9692
+  val   Loss: 0.2858 Acc: 0.9080
+
+Epoch 18/30
+----------------------------------------
+  train Loss: 0.0400 Acc: 0.9729
+  val   Loss: 0.2896 Acc: 0.9080
+
+Epoch 19/30
+----------------------------------------
+  train Loss: 0.0552 Acc: 0.9680
+  val   Loss: 0.2931 Acc: 0.9138
+
+Epoch 20/30
+----------------------------------------
+  train Loss: 0.0471 Acc: 0.9729
+  val   Loss: 0.2839 Acc: 0.9195
+
+Epoch 21/30
+----------------------------------------
+  train Loss: 0.0514 Acc: 0.9667
+  val   Loss: 0.2862 Acc: 0.9195
+
+Epoch 22/30
+----------------------------------------
+  train Loss: 0.0338 Acc: 0.9754
+  val   Loss: 0.2833 Acc: 0.9195
+
+Epoch 23/30
+----------------------------------------
+  train Loss: 0.0419 Acc: 0.9704
+  val   Loss: 0.2842 Acc: 0.9195
+
+Epoch 24/30
+----------------------------------------
+  train Loss: 0.0414 Acc: 0.9729
+  val   Loss: 0.2876 Acc: 0.9195
+
+Epoch 25/30
+----------------------------------------
+  train Loss: 0.0249 Acc: 0.9803
+  val   Loss: 0.2892 Acc: 0.9253
+
+Epoch 26/30
+----------------------------------------
+  train Loss: 0.0297 Acc: 0.9803
+  val   Loss: 0.2842 Acc: 0.9195
+
+Epoch 27/30
+----------------------------------------
+  train Loss: 0.0451 Acc: 0.9729
+  val   Loss: 0.2769 Acc: 0.9310
+  >> Model terbaik diperbarui! Val Acc: 0.9310
+
+Epoch 28/30
+----------------------------------------
+  train Loss: 0.0456 Acc: 0.9717
+  val   Loss: 0.2836 Acc: 0.9253
+
+Epoch 29/30
+----------------------------------------
+  train Loss: 0.0465 Acc: 0.9692
+  val   Loss: 0.2791 Acc: 0.9253
+
+Epoch 30/30
+----------------------------------------
+  train Loss: 0.0399 Acc: 0.9704
+  val   Loss: 0.2841 Acc: 0.9195
+
+[SELESAI] Ablasi-Seragam 40% seed=42 - Best Val Acc: 0.9310
+[INFO] Checkpoint disimpan: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\ablasi_seragam_40pct_seed42.pth
+[INFO] Inferensi: median=22.37 ms (rata-rata=22.73 +/- 1.58 ms, 300 runs, 30 warmup, 1 thread)
+
+============================================================
+HASIL EVALUASI
+============================================================
+  Akurasi      : 0.9310 (93.10%)
+  Precision    : 0.9325
+  Recall       : 0.9310
+  F1-Score     : 0.9307
+  Parameter    : 1,513,575
+  Ukuran (MB)  : 5.86
+  FLOPs        : 215.009 M
+  Inferensi    : 22.37 ms (median, std=1.58, n=300)
+============================================================
+
+Classification Report:
+                     precision    recall  f1-score   support
+
+    Brown_Spot_Rice     0.8571    0.9000    0.8780        20
+   Common_Rust_Corn     1.0000    0.9474    0.9730        19
+Gray_Leaf_Spot_Corn     1.0000    0.9000    0.9474        20
+       Healthy_Corn     0.9048    1.0000    0.9500        19
+       Healthy_Rice     0.9500    1.0000    0.9744        19
+  Healthy_Sugarcane     0.9474    0.9474    0.9474        19
+    Leaf_Blast_Rice     0.8889    0.8000    0.8421        20
+   Mosaic_Sugarcane     0.9000    0.9474    0.9231        19
+     Rust_Sugarcane     0.9474    0.9474    0.9474        19
+
+           accuracy                         0.9310       174
+          macro avg     0.9328    0.9322    0.9314       174
+       weighted avg     0.9325    0.9310    0.9307       174
+
+D:\S2 UMAYAH\TESIS\Pra Penelitian 2\venv\Lib\site-packages\torch\utils\data\dataloader.py:1102: UserWarning: 'pin_memory' argument is set as true but no accelerator is found, then device pinned memory won't be used.
+  super().__init__(loader)
+[INFO] Inferensi: median=22.74 ms (rata-rata=23.16 +/- 2.01 ms, 300 runs, 30 warmup, 1 thread)
+
+============================================================
+HASIL EVALUASI
+============================================================
+  Akurasi      : 0.9657 (96.57%)
+  Precision    : 0.9684
+  Recall       : 0.9657
+  F1-Score     : 0.9661
+  Parameter    : 1,513,575
+  Ukuran (MB)  : 5.86
+  FLOPs        : 215.009 M
+  Inferensi    : 22.74 ms (median, std=2.01, n=300)
+============================================================
+
+Classification Report:
+                     precision    recall  f1-score   support
+
+    Brown_Spot_Rice     0.8571    0.9474    0.9000        19
+   Common_Rust_Corn     1.0000    1.0000    1.0000        19
+Gray_Leaf_Spot_Corn     1.0000    1.0000    1.0000        19
+       Healthy_Corn     1.0000    1.0000    1.0000        20
+       Healthy_Rice     0.9500    0.9500    0.9500        20
+  Healthy_Sugarcane     0.9091    1.0000    0.9524        20
+    Leaf_Blast_Rice     1.0000    0.8947    0.9444        19
+   Mosaic_Sugarcane     1.0000    0.9474    0.9730        19
+     Rust_Sugarcane     1.0000    0.9500    0.9744        20
+
+           accuracy                         0.9657       175
+          macro avg     0.9685    0.9655    0.9660       175
+       weighted avg     0.9684    0.9657    0.9661       175
+
+[HASIL] rasio=40% seed=42: val=93.10%  test=96.57%  (46.3 menit)
+[INFO] Hasil sementara disimpan: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\outputs\ablasi_bobot_seragam.json
+
+>>> Run 2/18 | rasio=40% seed=123 | Waktu berjalan: 47.5 menit
+[TRAIN] 812 gambar, 9 kelas, batch_size=32
+[VAL] 174 gambar, 9 kelas, batch_size=32
+[TEST] 175 gambar, 9 kelas, batch_size=32
+
+============================================================
+ABLASI-SERAGAM 40% seed=123 (bobot 1/3-1/3-1/3, mask identik di ketiga seed)
+============================================================
+[INFO] Training Ablasi-Seragam 40% seed=123 pada cpu, 30 epoch, lr=0.0001
+
+Epoch 1/30
+----------------------------------------
+D:\S2 UMAYAH\TESIS\Pra Penelitian 2\venv\Lib\site-packages\torch\utils\data\dataloader.py:1102: UserWarning: 'pin_memory' argument is set as true but no accelerator is found, then device pinned memory won't be used.
+  super().__init__(loader)
+  train Loss: 0.2647 Acc: 0.8978
+  val   Loss: 0.4162 Acc: 0.8506
+  >> Model terbaik diperbarui! Val Acc: 0.8506
+
+Epoch 2/30
+----------------------------------------
+  train Loss: 0.1394 Acc: 0.9360
+  val   Loss: 0.3540 Acc: 0.8678
+  >> Model terbaik diperbarui! Val Acc: 0.8678
+
+Epoch 3/30
+----------------------------------------
+  train Loss: 0.1148 Acc: 0.9421
+  val   Loss: 0.3487 Acc: 0.8851
+  >> Model terbaik diperbarui! Val Acc: 0.8851
+
+Epoch 4/30
+----------------------------------------
+  train Loss: 0.1058 Acc: 0.9532
+  val   Loss: 0.3625 Acc: 0.8793
+
+Epoch 5/30
+----------------------------------------
+  train Loss: 0.1033 Acc: 0.9507
+  val   Loss: 0.3429 Acc: 0.8793
+
+Epoch 6/30
+----------------------------------------
+  train Loss: 0.0680 Acc: 0.9655
+  val   Loss: 0.3660 Acc: 0.8793
+
+Epoch 7/30
+----------------------------------------
+  train Loss: 0.0639 Acc: 0.9643
+  val   Loss: 0.3615 Acc: 0.8851
+
+Epoch 8/30
+----------------------------------------
+  train Loss: 0.0798 Acc: 0.9520
+  val   Loss: 0.3965 Acc: 0.8966
+  >> Model terbaik diperbarui! Val Acc: 0.8966
+
+Epoch 9/30
+----------------------------------------
+  train Loss: 0.0493 Acc: 0.9692
+  val   Loss: 0.3382 Acc: 0.9080
+  >> Model terbaik diperbarui! Val Acc: 0.9080
+
+Epoch 10/30
+----------------------------------------
+  train Loss: 0.0657 Acc: 0.9667
+  val   Loss: 0.3611 Acc: 0.9195
+  >> Model terbaik diperbarui! Val Acc: 0.9195
+
+Epoch 11/30
+----------------------------------------
+  train Loss: 0.0700 Acc: 0.9618
+  val   Loss: 0.3535 Acc: 0.9195
+
+Epoch 12/30
+----------------------------------------
+  train Loss: 0.0588 Acc: 0.9692
+  val   Loss: 0.3518 Acc: 0.9138
+
+Epoch 13/30
+----------------------------------------
+  train Loss: 0.0566 Acc: 0.9667
+  val   Loss: 0.3417 Acc: 0.9138
+
+Epoch 14/30
+----------------------------------------
+  train Loss: 0.0773 Acc: 0.9594
+  val   Loss: 0.3407 Acc: 0.9195
+
+Epoch 15/30
+----------------------------------------
+  train Loss: 0.0511 Acc: 0.9717
+  val   Loss: 0.3372 Acc: 0.9195
+
+Epoch 16/30
+----------------------------------------
+  train Loss: 0.0448 Acc: 0.9704
+  val   Loss: 0.3339 Acc: 0.9138
+
+Epoch 17/30
+----------------------------------------
+  train Loss: 0.0416 Acc: 0.9717
+  val   Loss: 0.3351 Acc: 0.9138
+
+Epoch 18/30
+----------------------------------------
+  train Loss: 0.0431 Acc: 0.9704
+  val   Loss: 0.3299 Acc: 0.9195
+
+Epoch 19/30
+----------------------------------------
+  train Loss: 0.0411 Acc: 0.9741
+  val   Loss: 0.3275 Acc: 0.9195
+
+Epoch 20/30
+----------------------------------------
+  train Loss: 0.0364 Acc: 0.9778
+  val   Loss: 0.3171 Acc: 0.9253
+  >> Model terbaik diperbarui! Val Acc: 0.9253
+
+Epoch 21/30
+----------------------------------------
+  train Loss: 0.0503 Acc: 0.9680
+  val   Loss: 0.3189 Acc: 0.9368
+  >> Model terbaik diperbarui! Val Acc: 0.9368
+
+Epoch 22/30
+----------------------------------------
+  train Loss: 0.0369 Acc: 0.9754
+  val   Loss: 0.3210 Acc: 0.9310
+
+Epoch 23/30
+----------------------------------------
+  train Loss: 0.0489 Acc: 0.9704
+  val   Loss: 0.3200 Acc: 0.9368
+
+Epoch 24/30
+----------------------------------------
+  train Loss: 0.0439 Acc: 0.9741
+  val   Loss: 0.3207 Acc: 0.9368
+
+Epoch 25/30
+----------------------------------------
+  train Loss: 0.0485 Acc: 0.9704
+  val   Loss: 0.3226 Acc: 0.9368
+
+Epoch 26/30
+----------------------------------------
+  train Loss: 0.0514 Acc: 0.9692
+  val   Loss: 0.3302 Acc: 0.9310
+
+Epoch 27/30
+----------------------------------------
+  train Loss: 0.0531 Acc: 0.9667
+  val   Loss: 0.3306 Acc: 0.9195
+
+Epoch 28/30
+----------------------------------------
+  train Loss: 0.0380 Acc: 0.9741
+  val   Loss: 0.3355 Acc: 0.9195
+
+Epoch 29/30
+----------------------------------------
+  train Loss: 0.0483 Acc: 0.9717
+  val   Loss: 0.3369 Acc: 0.9195
+
+Epoch 30/30
+----------------------------------------
+  train Loss: 0.0501 Acc: 0.9667
+  val   Loss: 0.3232 Acc: 0.9310
+
+[SELESAI] Ablasi-Seragam 40% seed=123 - Best Val Acc: 0.9368
+[INFO] Checkpoint disimpan: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\ablasi_seragam_40pct_seed123.pth
+[INFO] Inferensi: median=22.69 ms (rata-rata=22.90 +/- 1.42 ms, 300 runs, 30 warmup, 1 thread)
+
+============================================================
+HASIL EVALUASI
+============================================================
+  Akurasi      : 0.9368 (93.68%)
+  Precision    : 0.9389
+  Recall       : 0.9368
+  F1-Score     : 0.9370
+  Parameter    : 1,513,575
+  Ukuran (MB)  : 5.86
+  FLOPs        : 215.009 M
+  Inferensi    : 22.69 ms (median, std=1.42, n=300)
+============================================================
+
+Classification Report:
+                     precision    recall  f1-score   support
+
+    Brown_Spot_Rice     0.8182    0.9000    0.8571        20
+   Common_Rust_Corn     1.0000    0.9474    0.9730        19
+Gray_Leaf_Spot_Corn     1.0000    1.0000    1.0000        20
+       Healthy_Corn     1.0000    1.0000    1.0000        19
+       Healthy_Rice     1.0000    1.0000    1.0000        19
+  Healthy_Sugarcane     0.9444    0.8947    0.9189        19
+    Leaf_Blast_Rice     0.8889    0.8000    0.8421        20
+   Mosaic_Sugarcane     0.8571    0.9474    0.9000        19
+     Rust_Sugarcane     0.9474    0.9474    0.9474        19
+
+           accuracy                         0.9368       174
+          macro avg     0.9396    0.9374    0.9376       174
+       weighted avg     0.9389    0.9368    0.9370       174
+
+D:\S2 UMAYAH\TESIS\Pra Penelitian 2\venv\Lib\site-packages\torch\utils\data\dataloader.py:1102: UserWarning: 'pin_memory' argument is set as true but no accelerator is found, then device pinned memory won't be used.
+  super().__init__(loader)
+[INFO] Inferensi: median=22.98 ms (rata-rata=23.67 +/- 3.18 ms, 300 runs, 30 warmup, 1 thread)
+
+============================================================
+HASIL EVALUASI
+============================================================
+  Akurasi      : 0.9486 (94.86%)
+  Precision    : 0.9541
+  Recall       : 0.9486
+  F1-Score     : 0.9489
+  Parameter    : 1,513,575
+  Ukuran (MB)  : 5.86
+  FLOPs        : 215.009 M
+  Inferensi    : 22.98 ms (median, std=3.18, n=300)
+============================================================
+
+Classification Report:
+                     precision    recall  f1-score   support
+
+    Brown_Spot_Rice     0.7826    0.9474    0.8571        19
+   Common_Rust_Corn     1.0000    0.9474    0.9730        19
+Gray_Leaf_Spot_Corn     0.9500    1.0000    0.9744        19
+       Healthy_Corn     1.0000    1.0000    1.0000        20
+       Healthy_Rice     0.9500    0.9500    0.9500        20
+  Healthy_Sugarcane     1.0000    0.9500    0.9744        20
+    Leaf_Blast_Rice     1.0000    0.7895    0.8824        19
+   Mosaic_Sugarcane     0.9474    0.9474    0.9474        19
+     Rust_Sugarcane     0.9524    1.0000    0.9756        20
+
+           accuracy                         0.9486       175
+          macro avg     0.9536    0.9480    0.9482       175
+       weighted avg     0.9541    0.9486    0.9489       175
+
+[HASIL] rasio=40% seed=123: val=93.68%  test=94.86%  (49.5 menit)
+[INFO] Hasil sementara disimpan: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\outputs\ablasi_bobot_seragam.json
+
+>>> Run 3/18 | rasio=40% seed=2024 | Waktu berjalan: 98.1 menit
+[TRAIN] 812 gambar, 9 kelas, batch_size=32
+[VAL] 174 gambar, 9 kelas, batch_size=32
+[TEST] 175 gambar, 9 kelas, batch_size=32
+
+============================================================
+ABLASI-SERAGAM 40% seed=2024 (bobot 1/3-1/3-1/3, mask identik di ketiga seed)
+============================================================
+[INFO] Training Ablasi-Seragam 40% seed=2024 pada cpu, 30 epoch, lr=0.0001
+
+Epoch 1/30
+----------------------------------------
+D:\S2 UMAYAH\TESIS\Pra Penelitian 2\venv\Lib\site-packages\torch\utils\data\dataloader.py:1102: UserWarning: 'pin_memory' argument is set as true but no accelerator is found, then device pinned memory won't be used.
+  super().__init__(loader)
+  train Loss: 0.2633 Acc: 0.8842
+  val   Loss: 0.4401 Acc: 0.8678
+  >> Model terbaik diperbarui! Val Acc: 0.8678
+
+Epoch 2/30
+----------------------------------------
+  train Loss: 0.1856 Acc: 0.9150
+  val   Loss: 0.3572 Acc: 0.8736
+  >> Model terbaik diperbarui! Val Acc: 0.8736
+
+Epoch 3/30
+----------------------------------------
+  train Loss: 0.1423 Acc: 0.9433
+  val   Loss: 0.3331 Acc: 0.8908
+  >> Model terbaik diperbarui! Val Acc: 0.8908
+
+Epoch 4/30
+----------------------------------------
+  train Loss: 0.1134 Acc: 0.9409
+  val   Loss: 0.3192 Acc: 0.8908
+
+Epoch 5/30
+----------------------------------------
+  train Loss: 0.0776 Acc: 0.9606
+  val   Loss: 0.3143 Acc: 0.8966
+  >> Model terbaik diperbarui! Val Acc: 0.8966
+
+Epoch 6/30
+----------------------------------------
+  train Loss: 0.1077 Acc: 0.9483
+  val   Loss: 0.2921 Acc: 0.9023
+  >> Model terbaik diperbarui! Val Acc: 0.9023
+
+Epoch 7/30
+----------------------------------------
+  train Loss: 0.0650 Acc: 0.9631
+  val   Loss: 0.2955 Acc: 0.9195
+  >> Model terbaik diperbarui! Val Acc: 0.9195
+
+Epoch 8/30
+----------------------------------------
+  train Loss: 0.0693 Acc: 0.9655
+  val   Loss: 0.3332 Acc: 0.9023
+
+Epoch 9/30
+----------------------------------------
+  train Loss: 0.0742 Acc: 0.9581
+  val   Loss: 0.3197 Acc: 0.9080
+
+Epoch 10/30
+----------------------------------------
+  train Loss: 0.0930 Acc: 0.9569
+  val   Loss: 0.2939 Acc: 0.9253
+  >> Model terbaik diperbarui! Val Acc: 0.9253
+
+Epoch 11/30
+----------------------------------------
+  train Loss: 0.0631 Acc: 0.9667
+  val   Loss: 0.2926 Acc: 0.9253
+
+Epoch 12/30
+----------------------------------------
+  train Loss: 0.0399 Acc: 0.9754
+  val   Loss: 0.2867 Acc: 0.9253
+
+Epoch 13/30
+----------------------------------------
+  train Loss: 0.0532 Acc: 0.9717
+  val   Loss: 0.2931 Acc: 0.9195
+
+Epoch 14/30
+----------------------------------------
+  train Loss: 0.0487 Acc: 0.9717
+  val   Loss: 0.2935 Acc: 0.9253
+
+Epoch 15/30
+----------------------------------------
+  train Loss: 0.0485 Acc: 0.9692
+  val   Loss: 0.2885 Acc: 0.9253
+
+Epoch 16/30
+----------------------------------------
+  train Loss: 0.0591 Acc: 0.9643
+  val   Loss: 0.2861 Acc: 0.9195
+
+Epoch 17/30
+----------------------------------------
+  train Loss: 0.0543 Acc: 0.9717
+  val   Loss: 0.2963 Acc: 0.9253
+
+Epoch 18/30
+----------------------------------------
+  train Loss: 0.0447 Acc: 0.9754
+  val   Loss: 0.2939 Acc: 0.9138
+
+Epoch 19/30
+----------------------------------------
+  train Loss: 0.0451 Acc: 0.9704
+  val   Loss: 0.2952 Acc: 0.9195
+
+Epoch 20/30
+----------------------------------------
+  train Loss: 0.0395 Acc: 0.9741
+  val   Loss: 0.2880 Acc: 0.9138
+
+Epoch 21/30
+----------------------------------------
+  train Loss: 0.0457 Acc: 0.9704
+  val   Loss: 0.2876 Acc: 0.9195
+
+Epoch 22/30
+----------------------------------------
+  train Loss: 0.0452 Acc: 0.9717
+  val   Loss: 0.2901 Acc: 0.9195
+
+Epoch 23/30
+----------------------------------------
+  train Loss: 0.0542 Acc: 0.9692
+  val   Loss: 0.2867 Acc: 0.9195
+
+Epoch 24/30
+----------------------------------------
+  train Loss: 0.0510 Acc: 0.9729
+  val   Loss: 0.2913 Acc: 0.9310
+  >> Model terbaik diperbarui! Val Acc: 0.9310
+
+Epoch 25/30
+----------------------------------------
+  train Loss: 0.0387 Acc: 0.9717
+  val   Loss: 0.2906 Acc: 0.9138
+
+Epoch 26/30
+----------------------------------------
+  train Loss: 0.0386 Acc: 0.9729
+  val   Loss: 0.2908 Acc: 0.9195
+
+Epoch 27/30
+----------------------------------------
+  train Loss: 0.0478 Acc: 0.9704
+  val   Loss: 0.2921 Acc: 0.9253
+
+Epoch 28/30
+----------------------------------------
+  train Loss: 0.0337 Acc: 0.9766
+  val   Loss: 0.2902 Acc: 0.9310
+
+Epoch 29/30
+----------------------------------------
+  train Loss: 0.0353 Acc: 0.9754
+  val   Loss: 0.2961 Acc: 0.9195
+
+Epoch 30/30
+----------------------------------------
+  train Loss: 0.0505 Acc: 0.9754
+  val   Loss: 0.2951 Acc: 0.9253
+
+[SELESAI] Ablasi-Seragam 40% seed=2024 - Best Val Acc: 0.9310
+[INFO] Checkpoint disimpan: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\ablasi_seragam_40pct_seed2024.pth
+[INFO] Inferensi: median=39.54 ms (rata-rata=40.89 +/- 6.83 ms, 300 runs, 30 warmup, 1 thread)
+
+============================================================
+HASIL EVALUASI
+============================================================
+  Akurasi      : 0.9310 (93.10%)
+  Precision    : 0.9332
+  Recall       : 0.9310
+  F1-Score     : 0.9312
+  Parameter    : 1,513,575
+  Ukuran (MB)  : 5.86
+  FLOPs        : 215.009 M
+  Inferensi    : 39.54 ms (median, std=6.83, n=300)
+============================================================
+
+Classification Report:
+                     precision    recall  f1-score   support
+
+    Brown_Spot_Rice     0.8182    0.9000    0.8571        20
+   Common_Rust_Corn     0.9474    0.9474    0.9474        19
+Gray_Leaf_Spot_Corn     1.0000    0.9500    0.9744        20
+       Healthy_Corn     1.0000    1.0000    1.0000        19
+       Healthy_Rice     1.0000    1.0000    1.0000        19
+  Healthy_Sugarcane     0.9444    0.8947    0.9189        19
+    Leaf_Blast_Rice     0.8889    0.8000    0.8421        20
+   Mosaic_Sugarcane     0.8571    0.9474    0.9000        19
+     Rust_Sugarcane     0.9474    0.9474    0.9474        19
+
+           accuracy                         0.9310       174
+          macro avg     0.9337    0.9319    0.9319       174
+       weighted avg     0.9332    0.9310    0.9312       174
+
+D:\S2 UMAYAH\TESIS\Pra Penelitian 2\venv\Lib\site-packages\torch\utils\data\dataloader.py:1102: UserWarning: 'pin_memory' argument is set as true but no accelerator is found, then device pinned memory won't be used.
+  super().__init__(loader)
+[INFO] Inferensi: median=39.28 ms (rata-rata=39.63 +/- 3.84 ms, 300 runs, 30 warmup, 1 thread)
+
+============================================================
+HASIL EVALUASI
+============================================================
+  Akurasi      : 0.9600 (96.00%)
+  Precision    : 0.9632
+  Recall       : 0.9600
+  F1-Score     : 0.9602
+  Parameter    : 1,513,575
+  Ukuran (MB)  : 5.86
+  FLOPs        : 215.009 M
+  Inferensi    : 39.28 ms (median, std=3.84, n=300)
+============================================================
+
+Classification Report:
+                     precision    recall  f1-score   support
+
+    Brown_Spot_Rice     0.8636    1.0000    0.9268        19
+   Common_Rust_Corn     1.0000    1.0000    1.0000        19
+Gray_Leaf_Spot_Corn     1.0000    0.8947    0.9444        19
+       Healthy_Corn     0.9524    1.0000    0.9756        20
+       Healthy_Rice     1.0000    0.9500    0.9744        20
+  Healthy_Sugarcane     0.9500    0.9500    0.9500        20
+    Leaf_Blast_Rice     1.0000    0.8947    0.9444        19
+   Mosaic_Sugarcane     0.9000    0.9474    0.9231        19
+     Rust_Sugarcane     1.0000    1.0000    1.0000        20
+
+           accuracy                         0.9600       175
+          macro avg     0.9629    0.9596    0.9599       175
+       weighted avg     0.9632    0.9600    0.9602       175
+
+[HASIL] rasio=40% seed=2024: val=93.10%  test=96.00%  (57.8 menit)
+[INFO] Hasil sementara disimpan: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\outputs\ablasi_bobot_seragam.json
+
+>>> Run 4/18 | rasio=70% seed=42 | Waktu berjalan: 157.6 menit
+[TRAIN] 812 gambar, 9 kelas, batch_size=32
+[VAL] 174 gambar, 9 kelas, batch_size=32
+[TEST] 175 gambar, 9 kelas, batch_size=32
+
+============================================================
+ABLASI-SERAGAM 70% seed=42 (bobot 1/3-1/3-1/3, mask identik di ketiga seed)
+============================================================
+[INFO] Training Ablasi-Seragam 70% seed=42 pada cpu, 30 epoch, lr=0.0001
+
+Epoch 1/30
+----------------------------------------
+D:\S2 UMAYAH\TESIS\Pra Penelitian 2\venv\Lib\site-packages\torch\utils\data\dataloader.py:1102: UserWarning: 'pin_memory' argument is set as true but no accelerator is found, then device pinned memory won't be used.
+  super().__init__(loader)
+  train Loss: 1.3133 Acc: 0.5751
+  val   Loss: 1.3932 Acc: 0.4943
+  >> Model terbaik diperbarui! Val Acc: 0.4943
+
+Epoch 2/30
+----------------------------------------
+  train Loss: 0.6654 Acc: 0.7438
+  val   Loss: 0.6418 Acc: 0.7299
+  >> Model terbaik diperbarui! Val Acc: 0.7299
+
+Epoch 3/30
+----------------------------------------
+  train Loss: 0.5032 Acc: 0.8030
+  val   Loss: 0.5532 Acc: 0.8103
+  >> Model terbaik diperbarui! Val Acc: 0.8103
+
+Epoch 4/30
+----------------------------------------
+  train Loss: 0.4233 Acc: 0.8399
+  val   Loss: 0.5970 Acc: 0.7471
+
+Epoch 5/30
+----------------------------------------
+  train Loss: 0.4055 Acc: 0.8350
+  val   Loss: 0.5170 Acc: 0.7931
+
+Epoch 6/30
+----------------------------------------
+  train Loss: 0.3581 Acc: 0.8473
+  val   Loss: 0.5519 Acc: 0.7989
+
+Epoch 7/30
+----------------------------------------
+  train Loss: 0.3373 Acc: 0.8547
+  val   Loss: 0.5016 Acc: 0.8161
+  >> Model terbaik diperbarui! Val Acc: 0.8161
+
+Epoch 8/30
+----------------------------------------
+  train Loss: 0.2956 Acc: 0.8830
+  val   Loss: 0.4863 Acc: 0.8103
+
+Epoch 9/30
+----------------------------------------
+  train Loss: 0.3483 Acc: 0.8621
+  val   Loss: 0.4686 Acc: 0.8161
+
+Epoch 10/30
+----------------------------------------
+  train Loss: 0.2496 Acc: 0.9039
+  val   Loss: 0.4458 Acc: 0.8276
+  >> Model terbaik diperbarui! Val Acc: 0.8276
+
+Epoch 11/30
+----------------------------------------
+  train Loss: 0.2713 Acc: 0.8855
+  val   Loss: 0.4411 Acc: 0.8276
+
+Epoch 12/30
+----------------------------------------
+  train Loss: 0.2659 Acc: 0.8781
+  val   Loss: 0.4340 Acc: 0.8333
+  >> Model terbaik diperbarui! Val Acc: 0.8333
+
+Epoch 13/30
+----------------------------------------
+  train Loss: 0.2209 Acc: 0.9187
+  val   Loss: 0.4274 Acc: 0.8276
+
+Epoch 14/30
+----------------------------------------
+  train Loss: 0.2142 Acc: 0.9015
+  val   Loss: 0.4480 Acc: 0.8276
+
+Epoch 15/30
+----------------------------------------
+  train Loss: 0.2142 Acc: 0.9113
+  val   Loss: 0.4300 Acc: 0.8218
+
+Epoch 16/30
+----------------------------------------
+  train Loss: 0.2430 Acc: 0.9052
+  val   Loss: 0.4418 Acc: 0.8218
+
+Epoch 17/30
+----------------------------------------
+  train Loss: 0.2102 Acc: 0.9113
+  val   Loss: 0.4502 Acc: 0.8161
+
+Epoch 18/30
+----------------------------------------
+  train Loss: 0.1942 Acc: 0.9187
+  val   Loss: 0.4361 Acc: 0.8276
+
+Epoch 19/30
+----------------------------------------
+  train Loss: 0.1846 Acc: 0.9236
+  val   Loss: 0.4347 Acc: 0.8218
+
+Epoch 20/30
+----------------------------------------
+  train Loss: 0.2111 Acc: 0.9052
+  val   Loss: 0.4412 Acc: 0.8276
+
+Epoch 21/30
+----------------------------------------
+  train Loss: 0.1967 Acc: 0.9163
+  val   Loss: 0.4290 Acc: 0.8276
+
+Epoch 22/30
+----------------------------------------
+  train Loss: 0.1734 Acc: 0.9323
+  val   Loss: 0.4392 Acc: 0.8218
+
+Epoch 23/30
+----------------------------------------
+  train Loss: 0.1805 Acc: 0.9236
+  val   Loss: 0.4328 Acc: 0.8276
+
+Epoch 24/30
+----------------------------------------
+  train Loss: 0.1760 Acc: 0.9261
+  val   Loss: 0.4262 Acc: 0.8276
+
+Epoch 25/30
+----------------------------------------
+  train Loss: 0.2012 Acc: 0.9175
+  val   Loss: 0.4272 Acc: 0.8218
+
+Epoch 26/30
+----------------------------------------
+  train Loss: 0.2162 Acc: 0.9076
+  val   Loss: 0.4323 Acc: 0.8218
+
+Epoch 27/30
+----------------------------------------
+  train Loss: 0.1923 Acc: 0.9175
+  val   Loss: 0.4288 Acc: 0.8218
+
+Epoch 28/30
+----------------------------------------
+  train Loss: 0.2209 Acc: 0.9002
+  val   Loss: 0.4207 Acc: 0.8218
+
+Epoch 29/30
+----------------------------------------
+  train Loss: 0.1910 Acc: 0.9163
+  val   Loss: 0.4315 Acc: 0.8161
+
+Epoch 30/30
+----------------------------------------
+  train Loss: 0.2183 Acc: 0.9089
+  val   Loss: 0.4353 Acc: 0.8218
+
+[SELESAI] Ablasi-Seragam 70% seed=42 - Best Val Acc: 0.8333
+[INFO] Checkpoint disimpan: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\ablasi_seragam_70pct_seed42.pth
+[INFO] Inferensi: median=13.27 ms (rata-rata=13.44 +/- 0.88 ms, 300 runs, 30 warmup, 1 thread)
+
+============================================================
+HASIL EVALUASI
+============================================================
+  Akurasi      : 0.8333 (83.33%)
+  Precision    : 0.8438
+  Recall       : 0.8333
+  F1-Score     : 0.8320
+  Parameter    : 971,395
+  Ukuran (MB)  : 3.76
+  FLOPs        : 131.081 M
+  Inferensi    : 13.27 ms (median, std=0.88, n=300)
+============================================================
+
+Classification Report:
+                     precision    recall  f1-score   support
+
+    Brown_Spot_Rice     0.8571    0.6000    0.7059        20
+   Common_Rust_Corn     0.9474    0.9474    0.9474        19
+Gray_Leaf_Spot_Corn     0.9412    0.8000    0.8649        20
+       Healthy_Corn     0.9000    0.9474    0.9231        19
+       Healthy_Rice     0.9500    1.0000    0.9744        19
+  Healthy_Sugarcane     0.8667    0.6842    0.7647        19
+    Leaf_Blast_Rice     0.6800    0.8500    0.7556        20
+   Mosaic_Sugarcane     0.6818    0.7895    0.7317        19
+     Rust_Sugarcane     0.7727    0.8947    0.8293        19
+
+           accuracy                         0.8333       174
+          macro avg     0.8441    0.8348    0.8330       174
+       weighted avg     0.8438    0.8333    0.8320       174
+
+D:\S2 UMAYAH\TESIS\Pra Penelitian 2\venv\Lib\site-packages\torch\utils\data\dataloader.py:1102: UserWarning: 'pin_memory' argument is set as true but no accelerator is found, then device pinned memory won't be used.
+  super().__init__(loader)
+[INFO] Inferensi: median=13.05 ms (rata-rata=13.24 +/- 0.75 ms, 300 runs, 30 warmup, 1 thread)
+
+============================================================
+HASIL EVALUASI
+============================================================
+  Akurasi      : 0.8743 (87.43%)
+  Precision    : 0.8821
+  Recall       : 0.8743
+  F1-Score     : 0.8756
+  Parameter    : 971,395
+  Ukuran (MB)  : 3.76
+  FLOPs        : 131.081 M
+  Inferensi    : 13.05 ms (median, std=0.75, n=300)
+============================================================
+
+Classification Report:
+                     precision    recall  f1-score   support
+
+    Brown_Spot_Rice     0.6250    0.7895    0.6977        19
+   Common_Rust_Corn     1.0000    1.0000    1.0000        19
+Gray_Leaf_Spot_Corn     1.0000    0.8947    0.9444        19
+       Healthy_Corn     0.9524    1.0000    0.9756        20
+       Healthy_Rice     0.9474    0.9000    0.9231        20
+  Healthy_Sugarcane     0.9000    0.9000    0.9000        20
+    Leaf_Blast_Rice     0.7059    0.6316    0.6667        19
+   Mosaic_Sugarcane     0.9375    0.7895    0.8571        19
+     Rust_Sugarcane     0.8636    0.9500    0.9048        20
+
+           accuracy                         0.8743       175
+          macro avg     0.8813    0.8728    0.8744       175
+       weighted avg     0.8821    0.8743    0.8756       175
+
+[HASIL] rasio=70% seed=42: val=83.33%  test=87.43%  (36.5 menit)
+[INFO] Hasil sementara disimpan: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\outputs\ablasi_bobot_seragam.json
+
+>>> Run 5/18 | rasio=70% seed=123 | Waktu berjalan: 194.8 menit
+[TRAIN] 812 gambar, 9 kelas, batch_size=32
+[VAL] 174 gambar, 9 kelas, batch_size=32
+[TEST] 175 gambar, 9 kelas, batch_size=32
+
+============================================================
+ABLASI-SERAGAM 70% seed=123 (bobot 1/3-1/3-1/3, mask identik di ketiga seed)
+============================================================
+[INFO] Training Ablasi-Seragam 70% seed=123 pada cpu, 30 epoch, lr=0.0001
+
+Epoch 1/30
+----------------------------------------
+D:\S2 UMAYAH\TESIS\Pra Penelitian 2\venv\Lib\site-packages\torch\utils\data\dataloader.py:1102: UserWarning: 'pin_memory' argument is set as true but no accelerator is found, then device pinned memory won't be used.
+  super().__init__(loader)
+  train Loss: 1.2441 Acc: 0.6071
+  val   Loss: 1.3299 Acc: 0.5057
+  >> Model terbaik diperbarui! Val Acc: 0.5057
+
+Epoch 2/30
+----------------------------------------
+  train Loss: 0.6449 Acc: 0.7562
+  val   Loss: 0.5904 Acc: 0.7701
+  >> Model terbaik diperbarui! Val Acc: 0.7701
+
+Epoch 3/30
+----------------------------------------
+  train Loss: 0.5509 Acc: 0.7796
+  val   Loss: 0.6852 Acc: 0.7241
+
+Epoch 4/30
+----------------------------------------
+  train Loss: 0.4464 Acc: 0.8067
+  val   Loss: 0.5378 Acc: 0.7931
+  >> Model terbaik diperbarui! Val Acc: 0.7931
+
+Epoch 5/30
+----------------------------------------
+  train Loss: 0.3760 Acc: 0.8374
+  val   Loss: 0.5086 Acc: 0.8103
+  >> Model terbaik diperbarui! Val Acc: 0.8103
+
+Epoch 6/30
+----------------------------------------
+  train Loss: 0.3571 Acc: 0.8473
+  val   Loss: 0.5033 Acc: 0.8161
+  >> Model terbaik diperbarui! Val Acc: 0.8161
+
+Epoch 7/30
+----------------------------------------
+  train Loss: 0.3216 Acc: 0.8633
+  val   Loss: 0.4804 Acc: 0.8333
+  >> Model terbaik diperbarui! Val Acc: 0.8333
+
+Epoch 8/30
+----------------------------------------
+  train Loss: 0.3190 Acc: 0.8682
+  val   Loss: 0.5472 Acc: 0.7759
+
+Epoch 9/30
+----------------------------------------
+  train Loss: 0.2839 Acc: 0.8707
+  val   Loss: 0.4633 Acc: 0.8218
+
+Epoch 10/30
+----------------------------------------
+  train Loss: 0.2946 Acc: 0.8695
+  val   Loss: 0.4519 Acc: 0.8276
+
+Epoch 11/30
+----------------------------------------
+  train Loss: 0.2215 Acc: 0.9064
+  val   Loss: 0.4202 Acc: 0.8563
+  >> Model terbaik diperbarui! Val Acc: 0.8563
+
+Epoch 12/30
+----------------------------------------
+  train Loss: 0.2162 Acc: 0.9113
+  val   Loss: 0.4237 Acc: 0.8448
+
+Epoch 13/30
+----------------------------------------
+  train Loss: 0.2601 Acc: 0.8953
+  val   Loss: 0.4304 Acc: 0.8391
+
+Epoch 14/30
+----------------------------------------
+  train Loss: 0.2194 Acc: 0.9126
+  val   Loss: 0.4434 Acc: 0.8333
+
+Epoch 15/30
+----------------------------------------
+  train Loss: 0.2427 Acc: 0.8953
+  val   Loss: 0.4380 Acc: 0.8391
+
+Epoch 16/30
+----------------------------------------
+  train Loss: 0.2109 Acc: 0.9052
+  val   Loss: 0.4450 Acc: 0.8448
+
+Epoch 17/30
+----------------------------------------
+  train Loss: 0.2152 Acc: 0.9126
+  val   Loss: 0.4382 Acc: 0.8391
+
+Epoch 18/30
+----------------------------------------
+  train Loss: 0.2424 Acc: 0.8941
+  val   Loss: 0.4374 Acc: 0.8448
+
+Epoch 19/30
+----------------------------------------
+  train Loss: 0.2288 Acc: 0.9101
+  val   Loss: 0.4444 Acc: 0.8391
+
+Epoch 20/30
+----------------------------------------
+  train Loss: 0.2144 Acc: 0.9101
+  val   Loss: 0.4470 Acc: 0.8333
+
+Epoch 21/30
+----------------------------------------
+  train Loss: 0.1841 Acc: 0.9249
+  val   Loss: 0.4441 Acc: 0.8333
+
+Epoch 22/30
+----------------------------------------
+  train Loss: 0.2130 Acc: 0.9113
+  val   Loss: 0.4529 Acc: 0.8448
+
+Epoch 23/30
+----------------------------------------
+  train Loss: 0.2014 Acc: 0.9236
+  val   Loss: 0.4482 Acc: 0.8448
+
+Epoch 24/30
+----------------------------------------
+  train Loss: 0.2468 Acc: 0.8941
+  val   Loss: 0.4598 Acc: 0.8391
+
+Epoch 25/30
+----------------------------------------
+  train Loss: 0.2010 Acc: 0.9113
+  val   Loss: 0.4555 Acc: 0.8391
+
+Epoch 26/30
+----------------------------------------
+  train Loss: 0.1897 Acc: 0.9175
+  val   Loss: 0.4478 Acc: 0.8391
+
+Epoch 27/30
+----------------------------------------
+  train Loss: 0.2024 Acc: 0.9126
+  val   Loss: 0.4374 Acc: 0.8506
+
+Epoch 28/30
+----------------------------------------
+  train Loss: 0.1943 Acc: 0.9224
+  val   Loss: 0.4497 Acc: 0.8448
+
+Epoch 29/30
+----------------------------------------
+  train Loss: 0.1976 Acc: 0.9113
+  val   Loss: 0.4357 Acc: 0.8448
+
+Epoch 30/30
+----------------------------------------
+  train Loss: 0.1911 Acc: 0.9101
+  val   Loss: 0.4365 Acc: 0.8506
+
+[SELESAI] Ablasi-Seragam 70% seed=123 - Best Val Acc: 0.8563
+[INFO] Checkpoint disimpan: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\ablasi_seragam_70pct_seed123.pth
+[INFO] Inferensi: median=13.48 ms (rata-rata=13.91 +/- 1.65 ms, 300 runs, 30 warmup, 1 thread)
+
+============================================================
+HASIL EVALUASI
+============================================================
+  Akurasi      : 0.8563 (85.63%)
+  Precision    : 0.8659
+  Recall       : 0.8563
+  F1-Score     : 0.8560
+  Parameter    : 971,395
+  Ukuran (MB)  : 3.76
+  FLOPs        : 131.081 M
+  Inferensi    : 13.48 ms (median, std=1.65, n=300)
+============================================================
+
+Classification Report:
+                     precision    recall  f1-score   support
+
+    Brown_Spot_Rice     0.8667    0.6500    0.7429        20
+   Common_Rust_Corn     0.9474    0.9474    0.9474        19
+Gray_Leaf_Spot_Corn     0.9444    0.8500    0.8947        20
+       Healthy_Corn     0.9474    0.9474    0.9474        19
+       Healthy_Rice     0.9500    1.0000    0.9744        19
+  Healthy_Sugarcane     0.9333    0.7368    0.8235        19
+    Leaf_Blast_Rice     0.7083    0.8500    0.7727        20
+   Mosaic_Sugarcane     0.7273    0.8421    0.7805        19
+     Rust_Sugarcane     0.7727    0.8947    0.8293        19
+
+           accuracy                         0.8563       174
+          macro avg     0.8664    0.8576    0.8570       174
+       weighted avg     0.8659    0.8563    0.8560       174
+
+D:\S2 UMAYAH\TESIS\Pra Penelitian 2\venv\Lib\site-packages\torch\utils\data\dataloader.py:1102: UserWarning: 'pin_memory' argument is set as true but no accelerator is found, then device pinned memory won't be used.
+  super().__init__(loader)
+[INFO] Inferensi: median=13.24 ms (rata-rata=13.33 +/- 0.33 ms, 300 runs, 30 warmup, 1 thread)
+
+============================================================
+HASIL EVALUASI
+============================================================
+  Akurasi      : 0.8457 (84.57%)
+  Precision    : 0.8498
+  Recall       : 0.8457
+  F1-Score     : 0.8459
+  Parameter    : 971,395
+  Ukuran (MB)  : 3.76
+  FLOPs        : 131.081 M
+  Inferensi    : 13.24 ms (median, std=0.33, n=300)
+============================================================
+
+Classification Report:
+                     precision    recall  f1-score   support
+
+    Brown_Spot_Rice     0.6190    0.6842    0.6500        19
+   Common_Rust_Corn     1.0000    1.0000    1.0000        19
+Gray_Leaf_Spot_Corn     0.8947    0.8947    0.8947        19
+       Healthy_Corn     0.9000    0.9000    0.9000        20
+       Healthy_Rice     0.8571    0.9000    0.8780        20
+  Healthy_Sugarcane     0.8095    0.8500    0.8293        20
+    Leaf_Blast_Rice     0.8125    0.6842    0.7429        19
+   Mosaic_Sugarcane     0.9375    0.7895    0.8571        19
+     Rust_Sugarcane     0.8182    0.9000    0.8571        20
+
+           accuracy                         0.8457       175
+          macro avg     0.8498    0.8447    0.8455       175
+       weighted avg     0.8498    0.8457    0.8459       175
+
+[HASIL] rasio=70% seed=123: val=85.63%  test=84.57%  (33.5 menit)
+[INFO] Hasil sementara disimpan: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\outputs\ablasi_bobot_seragam.json
+
+>>> Run 6/18 | rasio=70% seed=2024 | Waktu berjalan: 229.0 menit
+[TRAIN] 812 gambar, 9 kelas, batch_size=32
+[VAL] 174 gambar, 9 kelas, batch_size=32
+[TEST] 175 gambar, 9 kelas, batch_size=32
+
+============================================================
+ABLASI-SERAGAM 70% seed=2024 (bobot 1/3-1/3-1/3, mask identik di ketiga seed)
+============================================================
+[INFO] Training Ablasi-Seragam 70% seed=2024 pada cpu, 30 epoch, lr=0.0001
+
+Epoch 1/30
+----------------------------------------
+D:\S2 UMAYAH\TESIS\Pra Penelitian 2\venv\Lib\site-packages\torch\utils\data\dataloader.py:1102: UserWarning: 'pin_memory' argument is set as true but no accelerator is found, then device pinned memory won't be used.
+  super().__init__(loader)
+  train Loss: 1.2209 Acc: 0.6071
+  val   Loss: 1.2418 Acc: 0.5460
+  >> Model terbaik diperbarui! Val Acc: 0.5460
+
+Epoch 2/30
+----------------------------------------
+  train Loss: 0.6592 Acc: 0.7303
+  val   Loss: 0.6104 Acc: 0.7816
+  >> Model terbaik diperbarui! Val Acc: 0.7816
+
+Epoch 3/30
+----------------------------------------
+  train Loss: 0.4938 Acc: 0.7968
+  val   Loss: 0.6222 Acc: 0.7471
+
+Epoch 4/30
+----------------------------------------
+  train Loss: 0.4617 Acc: 0.7968
+  val   Loss: 0.5326 Acc: 0.7644
+
+Epoch 5/30
+----------------------------------------
+  train Loss: 0.4292 Acc: 0.8325
+  val   Loss: 0.5155 Acc: 0.7989
+  >> Model terbaik diperbarui! Val Acc: 0.7989
+
+Epoch 6/30
+----------------------------------------
+  train Loss: 0.3523 Acc: 0.8707
+  val   Loss: 0.5065 Acc: 0.8391
+  >> Model terbaik diperbarui! Val Acc: 0.8391
+
+Epoch 7/30
+----------------------------------------
+  train Loss: 0.3208 Acc: 0.8732
+  val   Loss: 0.5124 Acc: 0.8218
+
+Epoch 8/30
+----------------------------------------
+  train Loss: 0.2811 Acc: 0.8855
+  val   Loss: 0.4794 Acc: 0.8391
+
+Epoch 9/30
+----------------------------------------
+  train Loss: 0.3150 Acc: 0.8719
+  val   Loss: 0.4948 Acc: 0.8391
+
+Epoch 10/30
+----------------------------------------
+  train Loss: 0.2992 Acc: 0.8682
+  val   Loss: 0.5006 Acc: 0.8391
+
+Epoch 11/30
+----------------------------------------
+  train Loss: 0.2774 Acc: 0.8793
+  val   Loss: 0.4748 Acc: 0.8448
+  >> Model terbaik diperbarui! Val Acc: 0.8448
+
+Epoch 12/30
+----------------------------------------
+  train Loss: 0.2338 Acc: 0.8916
+  val   Loss: 0.4739 Acc: 0.8448
+
+Epoch 13/30
+----------------------------------------
+  train Loss: 0.2494 Acc: 0.8966
+  val   Loss: 0.4772 Acc: 0.8563
+  >> Model terbaik diperbarui! Val Acc: 0.8563
+
+Epoch 14/30
+----------------------------------------
+  train Loss: 0.2375 Acc: 0.9076
+  val   Loss: 0.4680 Acc: 0.8506
+
+Epoch 15/30
+----------------------------------------
+  train Loss: 0.2204 Acc: 0.9027
+  val   Loss: 0.4609 Acc: 0.8621
+  >> Model terbaik diperbarui! Val Acc: 0.8621
+
+Epoch 16/30
+----------------------------------------
+  train Loss: 0.2145 Acc: 0.9064
+  val   Loss: 0.4422 Acc: 0.8563
+
+Epoch 17/30
+----------------------------------------
+  train Loss: 0.2447 Acc: 0.9052
+  val   Loss: 0.4480 Acc: 0.8506
+
+Epoch 18/30
+----------------------------------------
+  train Loss: 0.2165 Acc: 0.9138
+  val   Loss: 0.4475 Acc: 0.8506
+
+Epoch 19/30
+----------------------------------------
+  train Loss: 0.2039 Acc: 0.9101
+  val   Loss: 0.4524 Acc: 0.8506
+
+Epoch 20/30
+----------------------------------------
+  train Loss: 0.1975 Acc: 0.9212
+  val   Loss: 0.4491 Acc: 0.8506
+
+Epoch 21/30
+----------------------------------------
+  train Loss: 0.1878 Acc: 0.9224
+  val   Loss: 0.4515 Acc: 0.8448
+
+Epoch 22/30
+----------------------------------------
+  train Loss: 0.2091 Acc: 0.9039
+  val   Loss: 0.4505 Acc: 0.8506
+
+Epoch 23/30
+----------------------------------------
+  train Loss: 0.1846 Acc: 0.9175
+  val   Loss: 0.4480 Acc: 0.8506
+
+Epoch 24/30
+----------------------------------------
+  train Loss: 0.2267 Acc: 0.9015
+  val   Loss: 0.4452 Acc: 0.8506
+
+Epoch 25/30
+----------------------------------------
+  train Loss: 0.2108 Acc: 0.9089
+  val   Loss: 0.4443 Acc: 0.8506
+
+Epoch 26/30
+----------------------------------------
+  train Loss: 0.2183 Acc: 0.9126
+  val   Loss: 0.4329 Acc: 0.8506
+
+Epoch 27/30
+----------------------------------------
+  train Loss: 0.2040 Acc: 0.9076
+  val   Loss: 0.4413 Acc: 0.8506
+
+Epoch 28/30
+----------------------------------------
+  train Loss: 0.2018 Acc: 0.9163
+  val   Loss: 0.4457 Acc: 0.8506
+
+Epoch 29/30
+----------------------------------------
+  train Loss: 0.2190 Acc: 0.9076
+  val   Loss: 0.4532 Acc: 0.8448
+
+Epoch 30/30
+----------------------------------------
+  train Loss: 0.2178 Acc: 0.9039
+  val   Loss: 0.4394 Acc: 0.8506
+
+[SELESAI] Ablasi-Seragam 70% seed=2024 - Best Val Acc: 0.8621
+[INFO] Checkpoint disimpan: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\ablasi_seragam_70pct_seed2024.pth
+[INFO] Inferensi: median=12.93 ms (rata-rata=13.04 +/- 0.49 ms, 300 runs, 30 warmup, 1 thread)
+
+============================================================
+HASIL EVALUASI
+============================================================
+  Akurasi      : 0.8621 (86.21%)
+  Precision    : 0.8696
+  Recall       : 0.8621
+  F1-Score     : 0.8620
+  Parameter    : 971,395
+  Ukuran (MB)  : 3.76
+  FLOPs        : 131.081 M
+  Inferensi    : 12.93 ms (median, std=0.49, n=300)
+============================================================
+
+Classification Report:
+                     precision    recall  f1-score   support
+
+    Brown_Spot_Rice     0.8125    0.6500    0.7222        20
+   Common_Rust_Corn     0.9474    0.9474    0.9474        19
+Gray_Leaf_Spot_Corn     1.0000    0.8000    0.8889        20
+       Healthy_Corn     0.8636    1.0000    0.9268        19
+       Healthy_Rice     0.9474    0.9474    0.9474        19
+  Healthy_Sugarcane     0.9444    0.8947    0.9189        19
+    Leaf_Blast_Rice     0.6667    0.8000    0.7273        20
+   Mosaic_Sugarcane     0.8421    0.8421    0.8421        19
+     Rust_Sugarcane     0.8095    0.8947    0.8500        19
+
+           accuracy                         0.8621       174
+          macro avg     0.8704    0.8640    0.8634       174
+       weighted avg     0.8696    0.8621    0.8620       174
+
+D:\S2 UMAYAH\TESIS\Pra Penelitian 2\venv\Lib\site-packages\torch\utils\data\dataloader.py:1102: UserWarning: 'pin_memory' argument is set as true but no accelerator is found, then device pinned memory won't be used.
+  super().__init__(loader)
+[INFO] Inferensi: median=13.28 ms (rata-rata=13.38 +/- 0.38 ms, 300 runs, 30 warmup, 1 thread)
+
+============================================================
+HASIL EVALUASI
+============================================================
+  Akurasi      : 0.8629 (86.29%)
+  Precision    : 0.8789
+  Recall       : 0.8629
+  F1-Score     : 0.8643
+  Parameter    : 971,395
+  Ukuran (MB)  : 3.76
+  FLOPs        : 131.081 M
+  Inferensi    : 13.28 ms (median, std=0.38, n=300)
+============================================================
+
+Classification Report:
+                     precision    recall  f1-score   support
+
+    Brown_Spot_Rice     0.6522    0.7895    0.7143        19
+   Common_Rust_Corn     1.0000    1.0000    1.0000        19
+Gray_Leaf_Spot_Corn     1.0000    0.8947    0.9444        19
+       Healthy_Corn     0.9091    1.0000    0.9524        20
+       Healthy_Rice     1.0000    0.9000    0.9474        20
+  Healthy_Sugarcane     0.7308    0.9500    0.8261        20
+    Leaf_Blast_Rice     0.7222    0.6842    0.7027        19
+   Mosaic_Sugarcane     1.0000    0.6842    0.8125        19
+     Rust_Sugarcane     0.8947    0.8500    0.8718        20
+
+           accuracy                         0.8629       175
+          macro avg     0.8788    0.8614    0.8635       175
+       weighted avg     0.8789    0.8629    0.8643       175
+
+[HASIL] rasio=70% seed=2024: val=86.21%  test=86.29%  (34.9 menit)
+[INFO] Hasil sementara disimpan: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\outputs\ablasi_bobot_seragam.json
+
+>>> Run 7/18 | rasio=60% seed=42 | Waktu berjalan: 264.7 menit
+[TRAIN] 812 gambar, 9 kelas, batch_size=32
+[VAL] 174 gambar, 9 kelas, batch_size=32
+[TEST] 175 gambar, 9 kelas, batch_size=32
+
+============================================================
+ABLASI-SERAGAM 60% seed=42 (bobot 1/3-1/3-1/3, mask identik di ketiga seed)
+============================================================
+[INFO] Training Ablasi-Seragam 60% seed=42 pada cpu, 30 epoch, lr=0.0001
+
+Epoch 1/30
+----------------------------------------
+D:\S2 UMAYAH\TESIS\Pra Penelitian 2\venv\Lib\site-packages\torch\utils\data\dataloader.py:1102: UserWarning: 'pin_memory' argument is set as true but no accelerator is found, then device pinned memory won't be used.
+  super().__init__(loader)
+  train Loss: 0.7446 Acc: 0.7488
+  val   Loss: 0.9036 Acc: 0.6667
+  >> Model terbaik diperbarui! Val Acc: 0.6667
+
+Epoch 2/30
+----------------------------------------
+  train Loss: 0.4128 Acc: 0.8325
+  val   Loss: 0.4764 Acc: 0.8218
+  >> Model terbaik diperbarui! Val Acc: 0.8218
+
+Epoch 3/30
+----------------------------------------
+  train Loss: 0.2994 Acc: 0.8719
+  val   Loss: 0.4378 Acc: 0.8103
+
+Epoch 4/30
+----------------------------------------
+  train Loss: 0.2673 Acc: 0.8719
+  val   Loss: 0.3889 Acc: 0.8333
+  >> Model terbaik diperbarui! Val Acc: 0.8333
+
+Epoch 5/30
+----------------------------------------
+  train Loss: 0.2913 Acc: 0.8805
+  val   Loss: 0.4169 Acc: 0.8333
+
+Epoch 6/30
+----------------------------------------
+  train Loss: 0.2314 Acc: 0.8978
+  val   Loss: 0.3911 Acc: 0.8333
+
+Epoch 7/30
+----------------------------------------
+  train Loss: 0.2228 Acc: 0.9015
+  val   Loss: 0.4130 Acc: 0.8506
+  >> Model terbaik diperbarui! Val Acc: 0.8506
+
+Epoch 8/30
+----------------------------------------
+  train Loss: 0.2004 Acc: 0.9064
+  val   Loss: 0.4068 Acc: 0.8391
+
+Epoch 9/30
+----------------------------------------
+  train Loss: 0.1656 Acc: 0.9187
+  val   Loss: 0.3734 Acc: 0.8678
+  >> Model terbaik diperbarui! Val Acc: 0.8678
+
+Epoch 10/30
+----------------------------------------
+  train Loss: 0.1575 Acc: 0.9224
+  val   Loss: 0.3965 Acc: 0.8563
+
+Epoch 11/30
+----------------------------------------
+  train Loss: 0.1544 Acc: 0.9286
+  val   Loss: 0.3926 Acc: 0.8621
+
+Epoch 12/30
+----------------------------------------
+  train Loss: 0.1238 Acc: 0.9532
+  val   Loss: 0.3898 Acc: 0.8621
+
+Epoch 13/30
+----------------------------------------
+  train Loss: 0.1364 Acc: 0.9384
+  val   Loss: 0.3747 Acc: 0.8678
+
+Epoch 14/30
+----------------------------------------
+  train Loss: 0.1127 Acc: 0.9458
+  val   Loss: 0.3692 Acc: 0.8621
+
+Epoch 15/30
+----------------------------------------
+  train Loss: 0.1312 Acc: 0.9360
+  val   Loss: 0.3730 Acc: 0.8563
+
+Epoch 16/30
+----------------------------------------
+  train Loss: 0.1349 Acc: 0.9421
+  val   Loss: 0.3724 Acc: 0.8621
+
+Epoch 17/30
+----------------------------------------
+  train Loss: 0.1182 Acc: 0.9433
+  val   Loss: 0.3630 Acc: 0.8621
+
+Epoch 18/30
+----------------------------------------
+  train Loss: 0.1112 Acc: 0.9421
+  val   Loss: 0.3730 Acc: 0.8563
+
+Epoch 19/30
+----------------------------------------
+  train Loss: 0.1048 Acc: 0.9532
+  val   Loss: 0.3712 Acc: 0.8621
+
+Epoch 20/30
+----------------------------------------
+  train Loss: 0.1031 Acc: 0.9557
+  val   Loss: 0.3613 Acc: 0.8563
+
+Epoch 21/30
+----------------------------------------
+  train Loss: 0.1250 Acc: 0.9421
+  val   Loss: 0.3568 Acc: 0.8678
+
+Epoch 22/30
+----------------------------------------
+  train Loss: 0.1229 Acc: 0.9470
+  val   Loss: 0.3606 Acc: 0.8793
+  >> Model terbaik diperbarui! Val Acc: 0.8793
+
+Epoch 23/30
+----------------------------------------
+  train Loss: 0.1304 Acc: 0.9397
+  val   Loss: 0.3608 Acc: 0.8736
+
+Epoch 24/30
+----------------------------------------
+  train Loss: 0.1280 Acc: 0.9446
+  val   Loss: 0.3651 Acc: 0.8621
+
+Epoch 25/30
+----------------------------------------
+  train Loss: 0.1286 Acc: 0.9335
+  val   Loss: 0.3552 Acc: 0.8678
+
+Epoch 26/30
+----------------------------------------
+  train Loss: 0.1061 Acc: 0.9495
+  val   Loss: 0.3583 Acc: 0.8793
+
+Epoch 27/30
+----------------------------------------
+  train Loss: 0.1218 Acc: 0.9458
+  val   Loss: 0.3648 Acc: 0.8678
+
+Epoch 28/30
+----------------------------------------
+  train Loss: 0.1086 Acc: 0.9483
+  val   Loss: 0.3571 Acc: 0.8736
+
+Epoch 29/30
+----------------------------------------
+  train Loss: 0.1120 Acc: 0.9557
+  val   Loss: 0.3601 Acc: 0.8621
+
+Epoch 30/30
+----------------------------------------
+  train Loss: 0.1020 Acc: 0.9606
+  val   Loss: 0.3579 Acc: 0.8563
+
+[SELESAI] Ablasi-Seragam 60% seed=42 - Best Val Acc: 0.8793
+[INFO] Checkpoint disimpan: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\ablasi_seragam_60pct_seed42.pth
+[INFO] Inferensi: median=15.30 ms (rata-rata=15.92 +/- 1.94 ms, 300 runs, 30 warmup, 1 thread)
+
+============================================================
+HASIL EVALUASI
+============================================================
+  Akurasi      : 0.8793 (87.93%)
+  Precision    : 0.8833
+  Recall       : 0.8793
+  F1-Score     : 0.8797
+  Parameter    : 1,152,036
+  Ukuran (MB)  : 4.46
+  FLOPs        : 159.010 M
+  Inferensi    : 15.30 ms (median, std=1.94, n=300)
+============================================================
+
+Classification Report:
+                     precision    recall  f1-score   support
+
+    Brown_Spot_Rice     0.7778    0.7000    0.7368        20
+   Common_Rust_Corn     1.0000    0.9474    0.9730        19
+Gray_Leaf_Spot_Corn     0.9444    0.8500    0.8947        20
+       Healthy_Corn     0.9048    1.0000    0.9500        19
+       Healthy_Rice     0.9444    0.8947    0.9189        19
+  Healthy_Sugarcane     0.9000    0.9474    0.9231        19
+    Leaf_Blast_Rice     0.6957    0.8000    0.7442        20
+   Mosaic_Sugarcane     0.9444    0.8947    0.9189        19
+     Rust_Sugarcane     0.8500    0.8947    0.8718        19
+
+           accuracy                         0.8793       174
+          macro avg     0.8846    0.8810    0.8813       174
+       weighted avg     0.8833    0.8793    0.8797       174
+
+D:\S2 UMAYAH\TESIS\Pra Penelitian 2\venv\Lib\site-packages\torch\utils\data\dataloader.py:1102: UserWarning: 'pin_memory' argument is set as true but no accelerator is found, then device pinned memory won't be used.
+  super().__init__(loader)
+[INFO] Inferensi: median=15.21 ms (rata-rata=15.43 +/- 0.78 ms, 300 runs, 30 warmup, 1 thread)
+
+============================================================
+HASIL EVALUASI
+============================================================
+  Akurasi      : 0.9086 (90.86%)
+  Precision    : 0.9138
+  Recall       : 0.9086
+  F1-Score     : 0.9080
+  Parameter    : 1,152,036
+  Ukuran (MB)  : 4.46
+  FLOPs        : 159.010 M
+  Inferensi    : 15.21 ms (median, std=0.78, n=300)
+============================================================
+
+Classification Report:
+                     precision    recall  f1-score   support
+
+    Brown_Spot_Rice     0.8000    0.8421    0.8205        19
+   Common_Rust_Corn     1.0000    1.0000    1.0000        19
+Gray_Leaf_Spot_Corn     0.9000    0.9474    0.9231        19
+       Healthy_Corn     0.9048    0.9500    0.9268        20
+       Healthy_Rice     0.9048    0.9500    0.9268        20
+  Healthy_Sugarcane     0.8333    1.0000    0.9091        20
+    Leaf_Blast_Rice     0.9375    0.7895    0.8571        19
+   Mosaic_Sugarcane     1.0000    0.7895    0.8824        19
+     Rust_Sugarcane     0.9474    0.9000    0.9231        20
+
+           accuracy                         0.9086       175
+          macro avg     0.9142    0.9076    0.9077       175
+       weighted avg     0.9138    0.9086    0.9080       175
+
+[HASIL] rasio=60% seed=42: val=87.93%  test=90.86%  (36.2 menit)
+[INFO] Hasil sementara disimpan: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\outputs\ablasi_bobot_seragam.json
+
+>>> Run 8/18 | rasio=60% seed=123 | Waktu berjalan: 301.8 menit
+[TRAIN] 812 gambar, 9 kelas, batch_size=32
+[VAL] 174 gambar, 9 kelas, batch_size=32
+[TEST] 175 gambar, 9 kelas, batch_size=32
+
+============================================================
+ABLASI-SERAGAM 60% seed=123 (bobot 1/3-1/3-1/3, mask identik di ketiga seed)
+============================================================
+[INFO] Training Ablasi-Seragam 60% seed=123 pada cpu, 30 epoch, lr=0.0001
+
+Epoch 1/30
+----------------------------------------
+D:\S2 UMAYAH\TESIS\Pra Penelitian 2\venv\Lib\site-packages\torch\utils\data\dataloader.py:1102: UserWarning: 'pin_memory' argument is set as true but no accelerator is found, then device pinned memory won't be used.
+  super().__init__(loader)
+  train Loss: 0.7654 Acc: 0.7451
+  val   Loss: 0.9408 Acc: 0.6897
+  >> Model terbaik diperbarui! Val Acc: 0.6897
+
+Epoch 2/30
+----------------------------------------
+  train Loss: 0.4057 Acc: 0.8547
+  val   Loss: 0.4886 Acc: 0.8103
+  >> Model terbaik diperbarui! Val Acc: 0.8103
+
+Epoch 3/30
+----------------------------------------
+  train Loss: 0.3374 Acc: 0.8744
+  val   Loss: 0.4265 Acc: 0.8161
+  >> Model terbaik diperbarui! Val Acc: 0.8161
+
+Epoch 4/30
+----------------------------------------
+  train Loss: 0.2667 Acc: 0.8818
+  val   Loss: 0.4285 Acc: 0.8161
+
+Epoch 5/30
+----------------------------------------
+  train Loss: 0.2330 Acc: 0.8929
+  val   Loss: 0.3667 Acc: 0.8391
+  >> Model terbaik diperbarui! Val Acc: 0.8391
+
+Epoch 6/30
+----------------------------------------
+  train Loss: 0.1976 Acc: 0.9200
+  val   Loss: 0.3527 Acc: 0.8448
+  >> Model terbaik diperbarui! Val Acc: 0.8448
+
+Epoch 7/30
+----------------------------------------
+  train Loss: 0.2081 Acc: 0.9101
+  val   Loss: 0.3741 Acc: 0.8276
+
+Epoch 8/30
+----------------------------------------
+  train Loss: 0.1947 Acc: 0.9138
+  val   Loss: 0.3725 Acc: 0.8736
+  >> Model terbaik diperbarui! Val Acc: 0.8736
+
+Epoch 9/30
+----------------------------------------
+  train Loss: 0.1694 Acc: 0.9273
+  val   Loss: 0.3851 Acc: 0.8506
+
+Epoch 10/30
+----------------------------------------
+  train Loss: 0.1737 Acc: 0.9236
+  val   Loss: 0.3862 Acc: 0.8448
+
+Epoch 11/30
+----------------------------------------
+  train Loss: 0.1591 Acc: 0.9335
+  val   Loss: 0.3755 Acc: 0.8506
+
+Epoch 12/30
+----------------------------------------
+  train Loss: 0.1337 Acc: 0.9433
+  val   Loss: 0.3782 Acc: 0.8506
+
+Epoch 13/30
+----------------------------------------
+  train Loss: 0.1536 Acc: 0.9397
+  val   Loss: 0.3735 Acc: 0.8621
+
+Epoch 14/30
+----------------------------------------
+  train Loss: 0.1228 Acc: 0.9397
+  val   Loss: 0.3787 Acc: 0.8621
+
+Epoch 15/30
+----------------------------------------
+  train Loss: 0.1316 Acc: 0.9409
+  val   Loss: 0.3688 Acc: 0.8678
+
+Epoch 16/30
+----------------------------------------
+  train Loss: 0.1221 Acc: 0.9433
+  val   Loss: 0.3852 Acc: 0.8621
+
+Epoch 17/30
+----------------------------------------
+  train Loss: 0.1360 Acc: 0.9446
+  val   Loss: 0.3774 Acc: 0.8678
+
+Epoch 18/30
+----------------------------------------
+  train Loss: 0.1192 Acc: 0.9384
+  val   Loss: 0.3716 Acc: 0.8563
+
+Epoch 19/30
+----------------------------------------
+  train Loss: 0.1411 Acc: 0.9360
+  val   Loss: 0.3759 Acc: 0.8621
+
+Epoch 20/30
+----------------------------------------
+  train Loss: 0.1173 Acc: 0.9409
+  val   Loss: 0.3749 Acc: 0.8736
+
+Epoch 21/30
+----------------------------------------
+  train Loss: 0.1287 Acc: 0.9384
+  val   Loss: 0.3777 Acc: 0.8621
+
+Epoch 22/30
+----------------------------------------
+  train Loss: 0.1229 Acc: 0.9384
+  val   Loss: 0.3855 Acc: 0.8621
+
+Epoch 23/30
+----------------------------------------
+  train Loss: 0.1074 Acc: 0.9421
+  val   Loss: 0.3694 Acc: 0.8621
+
+Epoch 24/30
+----------------------------------------
+  train Loss: 0.1172 Acc: 0.9557
+  val   Loss: 0.3698 Acc: 0.8563
+
+Epoch 25/30
+----------------------------------------
+  train Loss: 0.1059 Acc: 0.9433
+  val   Loss: 0.3706 Acc: 0.8621
+
+Epoch 26/30
+----------------------------------------
+  train Loss: 0.1285 Acc: 0.9421
+  val   Loss: 0.3730 Acc: 0.8678
+
+Epoch 27/30
+----------------------------------------
+  train Loss: 0.1336 Acc: 0.9421
+  val   Loss: 0.3726 Acc: 0.8678
+
+Epoch 28/30
+----------------------------------------
+  train Loss: 0.1195 Acc: 0.9421
+  val   Loss: 0.3758 Acc: 0.8621
+
+Epoch 29/30
+----------------------------------------
+  train Loss: 0.1319 Acc: 0.9335
+  val   Loss: 0.3658 Acc: 0.8678
+
+Epoch 30/30
+----------------------------------------
+  train Loss: 0.1120 Acc: 0.9433
+  val   Loss: 0.3736 Acc: 0.8621
+
+[SELESAI] Ablasi-Seragam 60% seed=123 - Best Val Acc: 0.8736
+[INFO] Checkpoint disimpan: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\ablasi_seragam_60pct_seed123.pth
+[INFO] Inferensi: median=15.23 ms (rata-rata=15.69 +/- 1.87 ms, 300 runs, 30 warmup, 1 thread)
+
+============================================================
+HASIL EVALUASI
+============================================================
+  Akurasi      : 0.8736 (87.36%)
+  Precision    : 0.8803
+  Recall       : 0.8736
+  F1-Score     : 0.8746
+  Parameter    : 1,152,036
+  Ukuran (MB)  : 4.46
+  FLOPs        : 159.010 M
+  Inferensi    : 15.23 ms (median, std=1.87, n=300)
+============================================================
+
+Classification Report:
+                     precision    recall  f1-score   support
+
+    Brown_Spot_Rice     0.6800    0.8500    0.7556        20
+   Common_Rust_Corn     0.9474    0.9474    0.9474        19
+Gray_Leaf_Spot_Corn     0.9474    0.9000    0.9231        20
+       Healthy_Corn     0.9474    0.9474    0.9474        19
+       Healthy_Rice     1.0000    0.8947    0.9444        19
+  Healthy_Sugarcane     0.9444    0.8947    0.9189        19
+    Leaf_Blast_Rice     0.7647    0.6500    0.7027        20
+   Mosaic_Sugarcane     0.8095    0.8947    0.8500        19
+     Rust_Sugarcane     0.8947    0.8947    0.8947        19
+
+           accuracy                         0.8736       174
+          macro avg     0.8817    0.8749    0.8760       174
+       weighted avg     0.8803    0.8736    0.8746       174
+
+D:\S2 UMAYAH\TESIS\Pra Penelitian 2\venv\Lib\site-packages\torch\utils\data\dataloader.py:1102: UserWarning: 'pin_memory' argument is set as true but no accelerator is found, then device pinned memory won't be used.
+  super().__init__(loader)
+[INFO] Inferensi: median=14.77 ms (rata-rata=15.04 +/- 1.17 ms, 300 runs, 30 warmup, 1 thread)
+
+============================================================
+HASIL EVALUASI
+============================================================
+  Akurasi      : 0.8743 (87.43%)
+  Precision    : 0.8916
+  Recall       : 0.8743
+  F1-Score     : 0.8717
+  Parameter    : 1,152,036
+  Ukuran (MB)  : 4.46
+  FLOPs        : 159.010 M
+  Inferensi    : 14.77 ms (median, std=1.17, n=300)
+============================================================
+
+Classification Report:
+                     precision    recall  f1-score   support
+
+    Brown_Spot_Rice     0.6207    0.9474    0.7500        19
+   Common_Rust_Corn     1.0000    1.0000    1.0000        19
+Gray_Leaf_Spot_Corn     0.9000    0.9474    0.9231        19
+       Healthy_Corn     0.9474    0.9000    0.9231        20
+       Healthy_Rice     1.0000    0.9500    0.9744        20
+  Healthy_Sugarcane     0.8571    0.9000    0.8780        20
+    Leaf_Blast_Rice     0.9000    0.4737    0.6207        19
+   Mosaic_Sugarcane     0.8421    0.8421    0.8421        19
+     Rust_Sugarcane     0.9474    0.9000    0.9231        20
+
+           accuracy                         0.8743       175
+          macro avg     0.8905    0.8734    0.8705       175
+       weighted avg     0.8916    0.8743    0.8717       175
+
+[HASIL] rasio=60% seed=123: val=87.36%  test=87.43%  (36.1 menit)
+[INFO] Hasil sementara disimpan: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\outputs\ablasi_bobot_seragam.json
+
+>>> Run 9/18 | rasio=60% seed=2024 | Waktu berjalan: 338.7 menit
+[TRAIN] 812 gambar, 9 kelas, batch_size=32
+[VAL] 174 gambar, 9 kelas, batch_size=32
+[TEST] 175 gambar, 9 kelas, batch_size=32
+
+============================================================
+ABLASI-SERAGAM 60% seed=2024 (bobot 1/3-1/3-1/3, mask identik di ketiga seed)
+============================================================
+[INFO] Training Ablasi-Seragam 60% seed=2024 pada cpu, 30 epoch, lr=0.0001
+
+Epoch 1/30
+----------------------------------------
+D:\S2 UMAYAH\TESIS\Pra Penelitian 2\venv\Lib\site-packages\torch\utils\data\dataloader.py:1102: UserWarning: 'pin_memory' argument is set as true but no accelerator is found, then device pinned memory won't be used.
+  super().__init__(loader)
+  train Loss: 0.7774 Acc: 0.7623
+  val   Loss: 0.7890 Acc: 0.7241
+  >> Model terbaik diperbarui! Val Acc: 0.7241
+
+Epoch 2/30
+----------------------------------------
+  train Loss: 0.4213 Acc: 0.8239
+  val   Loss: 0.4679 Acc: 0.7816
+  >> Model terbaik diperbarui! Val Acc: 0.7816
+
+Epoch 3/30
+----------------------------------------
+  train Loss: 0.3330 Acc: 0.8633
+  val   Loss: 0.4579 Acc: 0.8046
+  >> Model terbaik diperbarui! Val Acc: 0.8046
+
+Epoch 4/30
+----------------------------------------
+  train Loss: 0.3115 Acc: 0.8707
+  val   Loss: 0.4402 Acc: 0.8218
+  >> Model terbaik diperbarui! Val Acc: 0.8218
+
+Epoch 5/30
+----------------------------------------
+  train Loss: 0.2503 Acc: 0.8929
+  val   Loss: 0.3825 Acc: 0.8448
+  >> Model terbaik diperbarui! Val Acc: 0.8448
+
+Epoch 6/30
+----------------------------------------
+  train Loss: 0.2332 Acc: 0.8904
+  val   Loss: 0.3571 Acc: 0.8506
+  >> Model terbaik diperbarui! Val Acc: 0.8506
+
+Epoch 7/30
+----------------------------------------
+  train Loss: 0.2035 Acc: 0.9101
+  val   Loss: 0.4510 Acc: 0.8333
+
+Epoch 8/30
+----------------------------------------
+  train Loss: 0.2160 Acc: 0.8929
+  val   Loss: 0.3506 Acc: 0.8563
+  >> Model terbaik diperbarui! Val Acc: 0.8563
+
+Epoch 9/30
+----------------------------------------
+  train Loss: 0.1558 Acc: 0.9384
+  val   Loss: 0.3864 Acc: 0.8563
+
+Epoch 10/30
+----------------------------------------
+  train Loss: 0.1675 Acc: 0.9261
+  val   Loss: 0.4017 Acc: 0.8391
+
+Epoch 11/30
+----------------------------------------
+  train Loss: 0.1545 Acc: 0.9224
+  val   Loss: 0.3931 Acc: 0.8333
+
+Epoch 12/30
+----------------------------------------
+  train Loss: 0.1330 Acc: 0.9298
+  val   Loss: 0.3738 Acc: 0.8563
+
+Epoch 13/30
+----------------------------------------
+  train Loss: 0.1234 Acc: 0.9458
+  val   Loss: 0.3678 Acc: 0.8563
+
+Epoch 14/30
+----------------------------------------
+  train Loss: 0.1218 Acc: 0.9446
+  val   Loss: 0.3749 Acc: 0.8506
+
+Epoch 15/30
+----------------------------------------
+  train Loss: 0.1390 Acc: 0.9323
+  val   Loss: 0.3624 Acc: 0.8621
+  >> Model terbaik diperbarui! Val Acc: 0.8621
+
+Epoch 16/30
+----------------------------------------
+  train Loss: 0.1314 Acc: 0.9335
+  val   Loss: 0.3439 Acc: 0.8678
+  >> Model terbaik diperbarui! Val Acc: 0.8678
+
+Epoch 17/30
+----------------------------------------
+  train Loss: 0.1076 Acc: 0.9544
+  val   Loss: 0.3420 Acc: 0.8621
+
+Epoch 18/30
+----------------------------------------
+  train Loss: 0.1117 Acc: 0.9520
+  val   Loss: 0.3543 Acc: 0.8621
+
+Epoch 19/30
+----------------------------------------
+  train Loss: 0.1404 Acc: 0.9310
+  val   Loss: 0.3476 Acc: 0.8793
+  >> Model terbaik diperbarui! Val Acc: 0.8793
+
+Epoch 20/30
+----------------------------------------
+  train Loss: 0.1048 Acc: 0.9495
+  val   Loss: 0.3557 Acc: 0.8736
+
+Epoch 21/30
+----------------------------------------
+  train Loss: 0.1188 Acc: 0.9433
+  val   Loss: 0.3519 Acc: 0.8678
+
+Epoch 22/30
+----------------------------------------
+  train Loss: 0.1061 Acc: 0.9470
+  val   Loss: 0.3448 Acc: 0.8678
+
+Epoch 23/30
+----------------------------------------
+  train Loss: 0.1168 Acc: 0.9397
+  val   Loss: 0.3473 Acc: 0.8678
+
+Epoch 24/30
+----------------------------------------
+  train Loss: 0.1151 Acc: 0.9495
+  val   Loss: 0.3601 Acc: 0.8563
+
+Epoch 25/30
+----------------------------------------
+  train Loss: 0.1005 Acc: 0.9520
+  val   Loss: 0.3584 Acc: 0.8678
+
+Epoch 26/30
+----------------------------------------
+  train Loss: 0.1175 Acc: 0.9446
+  val   Loss: 0.3536 Acc: 0.8678
+
+Epoch 27/30
+----------------------------------------
+  train Loss: 0.1385 Acc: 0.9347
+  val   Loss: 0.3528 Acc: 0.8678
+
+Epoch 28/30
+----------------------------------------
+  train Loss: 0.0896 Acc: 0.9569
+  val   Loss: 0.3525 Acc: 0.8621
+
+Epoch 29/30
+----------------------------------------
+  train Loss: 0.1150 Acc: 0.9433
+  val   Loss: 0.3600 Acc: 0.8678
+
+Epoch 30/30
+----------------------------------------
+  train Loss: 0.0961 Acc: 0.9532
+  val   Loss: 0.3561 Acc: 0.8563
+
+[SELESAI] Ablasi-Seragam 60% seed=2024 - Best Val Acc: 0.8793
+[INFO] Checkpoint disimpan: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\ablasi_seragam_60pct_seed2024.pth
+[INFO] Inferensi: median=14.87 ms (rata-rata=14.99 +/- 0.54 ms, 300 runs, 30 warmup, 1 thread)
+
+============================================================
+HASIL EVALUASI
+============================================================
+  Akurasi      : 0.8793 (87.93%)
+  Precision    : 0.8827
+  Recall       : 0.8793
+  F1-Score     : 0.8802
+  Parameter    : 1,152,036
+  Ukuran (MB)  : 4.46
+  FLOPs        : 159.010 M
+  Inferensi    : 14.87 ms (median, std=0.54, n=300)
+============================================================
+
+Classification Report:
+                     precision    recall  f1-score   support
+
+    Brown_Spot_Rice     0.7222    0.6500    0.6842        20
+   Common_Rust_Corn     1.0000    0.9474    0.9730        19
+Gray_Leaf_Spot_Corn     0.9000    0.9000    0.9000        20
+       Healthy_Corn     0.9474    0.9474    0.9474        19
+       Healthy_Rice     1.0000    0.9474    0.9730        19
+  Healthy_Sugarcane     0.9000    0.9474    0.9231        19
+    Leaf_Blast_Rice     0.6522    0.7500    0.6977        20
+   Mosaic_Sugarcane     0.9474    0.9474    0.9474        19
+     Rust_Sugarcane     0.8947    0.8947    0.8947        19
+
+           accuracy                         0.8793       174
+          macro avg     0.8849    0.8813    0.8823       174
+       weighted avg     0.8827    0.8793    0.8802       174
+
+D:\S2 UMAYAH\TESIS\Pra Penelitian 2\venv\Lib\site-packages\torch\utils\data\dataloader.py:1102: UserWarning: 'pin_memory' argument is set as true but no accelerator is found, then device pinned memory won't be used.
+  super().__init__(loader)
+[INFO] Inferensi: median=14.83 ms (rata-rata=14.94 +/- 0.39 ms, 300 runs, 30 warmup, 1 thread)
+
+============================================================
+HASIL EVALUASI
+============================================================
+  Akurasi      : 0.8857 (88.57%)
+  Precision    : 0.8873
+  Recall       : 0.8857
+  F1-Score     : 0.8846
+  Parameter    : 1,152,036
+  Ukuran (MB)  : 4.46
+  FLOPs        : 159.010 M
+  Inferensi    : 14.83 ms (median, std=0.39, n=300)
+============================================================
+
+Classification Report:
+                     precision    recall  f1-score   support
+
+    Brown_Spot_Rice     0.8333    0.7895    0.8108        19
+   Common_Rust_Corn     1.0000    0.9474    0.9730        19
+Gray_Leaf_Spot_Corn     0.8571    0.9474    0.9000        19
+       Healthy_Corn     0.9444    0.8500    0.8947        20
+       Healthy_Rice     0.9091    1.0000    0.9524        20
+  Healthy_Sugarcane     0.8182    0.9000    0.8571        20
+    Leaf_Blast_Rice     0.8421    0.8421    0.8421        19
+   Mosaic_Sugarcane     0.8750    0.7368    0.8000        19
+     Rust_Sugarcane     0.9048    0.9500    0.9268        20
+
+           accuracy                         0.8857       175
+          macro avg     0.8871    0.8848    0.8841       175
+       weighted avg     0.8873    0.8857    0.8846       175
+
+[HASIL] rasio=60% seed=2024: val=87.93%  test=88.57%  (36.3 menit)
+[INFO] Hasil sementara disimpan: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\outputs\ablasi_bobot_seragam.json
+
+>>> Run 10/18 | rasio=50% seed=42 | Waktu berjalan: 375.7 menit
+[TRAIN] 812 gambar, 9 kelas, batch_size=32
+[VAL] 174 gambar, 9 kelas, batch_size=32
+[TEST] 175 gambar, 9 kelas, batch_size=32
+
+============================================================
+ABLASI-SERAGAM 50% seed=42 (bobot 1/3-1/3-1/3, mask identik di ketiga seed)
+============================================================
+[INFO] Training Ablasi-Seragam 50% seed=42 pada cpu, 30 epoch, lr=0.0001
+
+Epoch 1/30
+----------------------------------------
+D:\S2 UMAYAH\TESIS\Pra Penelitian 2\venv\Lib\site-packages\torch\utils\data\dataloader.py:1102: UserWarning: 'pin_memory' argument is set as true but no accelerator is found, then device pinned memory won't be used.
+  super().__init__(loader)
+  train Loss: 0.3936 Acc: 0.8411
+  val   Loss: 0.5295 Acc: 0.8448
+  >> Model terbaik diperbarui! Val Acc: 0.8448
+
+Epoch 2/30
+----------------------------------------
+  train Loss: 0.2473 Acc: 0.8855
+  val   Loss: 0.4082 Acc: 0.8563
+  >> Model terbaik diperbarui! Val Acc: 0.8563
+
+Epoch 3/30
+----------------------------------------
+  train Loss: 0.1718 Acc: 0.9150
+  val   Loss: 0.3805 Acc: 0.8678
+  >> Model terbaik diperbarui! Val Acc: 0.8678
+
+Epoch 4/30
+----------------------------------------
+  train Loss: 0.1871 Acc: 0.9224
+  val   Loss: 0.3492 Acc: 0.8621
+
+Epoch 5/30
+----------------------------------------
+  train Loss: 0.1189 Acc: 0.9397
+  val   Loss: 0.3734 Acc: 0.8563
+
+Epoch 6/30
+----------------------------------------
+  train Loss: 0.1264 Acc: 0.9433
+  val   Loss: 0.3513 Acc: 0.8563
+
+Epoch 7/30
+----------------------------------------
+  train Loss: 0.1105 Acc: 0.9458
+  val   Loss: 0.3575 Acc: 0.8736
+  >> Model terbaik diperbarui! Val Acc: 0.8736
+
+Epoch 8/30
+----------------------------------------
+  train Loss: 0.1033 Acc: 0.9446
+  val   Loss: 0.3187 Acc: 0.8736
+
+Epoch 9/30
+----------------------------------------
+  train Loss: 0.0958 Acc: 0.9520
+  val   Loss: 0.3235 Acc: 0.8966
+  >> Model terbaik diperbarui! Val Acc: 0.8966
+
+Epoch 10/30
+----------------------------------------
+  train Loss: 0.0887 Acc: 0.9483
+  val   Loss: 0.3325 Acc: 0.9195
+  >> Model terbaik diperbarui! Val Acc: 0.9195
+
+Epoch 11/30
+----------------------------------------
+  train Loss: 0.0870 Acc: 0.9557
+  val   Loss: 0.3161 Acc: 0.9195
+
+Epoch 12/30
+----------------------------------------
+  train Loss: 0.0665 Acc: 0.9643
+  val   Loss: 0.3192 Acc: 0.9138
+
+Epoch 13/30
+----------------------------------------
+  train Loss: 0.0595 Acc: 0.9643
+  val   Loss: 0.3177 Acc: 0.9080
+
+Epoch 14/30
+----------------------------------------
+  train Loss: 0.0850 Acc: 0.9569
+  val   Loss: 0.3206 Acc: 0.9080
+
+Epoch 15/30
+----------------------------------------
+  train Loss: 0.0800 Acc: 0.9569
+  val   Loss: 0.3299 Acc: 0.9138
+
+Epoch 16/30
+----------------------------------------
+  train Loss: 0.0696 Acc: 0.9606
+  val   Loss: 0.3225 Acc: 0.9138
+
+Epoch 17/30
+----------------------------------------
+  train Loss: 0.0918 Acc: 0.9569
+  val   Loss: 0.3215 Acc: 0.9080
+
+Epoch 18/30
+----------------------------------------
+  train Loss: 0.0860 Acc: 0.9618
+  val   Loss: 0.3294 Acc: 0.9080
+
+Epoch 19/30
+----------------------------------------
+  train Loss: 0.0651 Acc: 0.9643
+  val   Loss: 0.3277 Acc: 0.9080
+
+Epoch 20/30
+----------------------------------------
+  train Loss: 0.0740 Acc: 0.9594
+  val   Loss: 0.3248 Acc: 0.9138
+
+Epoch 21/30
+----------------------------------------
+  train Loss: 0.0705 Acc: 0.9606
+  val   Loss: 0.3219 Acc: 0.9138
+
+Epoch 22/30
+----------------------------------------
+  train Loss: 0.0720 Acc: 0.9606
+  val   Loss: 0.3262 Acc: 0.9023
+
+Epoch 23/30
+----------------------------------------
+  train Loss: 0.0827 Acc: 0.9618
+  val   Loss: 0.3320 Acc: 0.9080
+
+Epoch 24/30
+----------------------------------------
+  train Loss: 0.0563 Acc: 0.9643
+  val   Loss: 0.3278 Acc: 0.9023
+
+Epoch 25/30
+----------------------------------------
+  train Loss: 0.0676 Acc: 0.9680
+  val   Loss: 0.3208 Acc: 0.9138
+
+Epoch 26/30
+----------------------------------------
+  train Loss: 0.0596 Acc: 0.9643
+  val   Loss: 0.3247 Acc: 0.9080
+
+Epoch 27/30
+----------------------------------------
+  train Loss: 0.0708 Acc: 0.9581
+  val   Loss: 0.3223 Acc: 0.9138
+
+Epoch 28/30
+----------------------------------------
+  train Loss: 0.0831 Acc: 0.9569
+  val   Loss: 0.3211 Acc: 0.9138
+
+Epoch 29/30
+----------------------------------------
+  train Loss: 0.0775 Acc: 0.9594
+  val   Loss: 0.3240 Acc: 0.9195
+
+Epoch 30/30
+----------------------------------------
+  train Loss: 0.0602 Acc: 0.9581
+  val   Loss: 0.3212 Acc: 0.9138
+
+[SELESAI] Ablasi-Seragam 50% seed=42 - Best Val Acc: 0.9195
+[INFO] Checkpoint disimpan: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\ablasi_seragam_50pct_seed42.pth
+[INFO] Inferensi: median=16.78 ms (rata-rata=17.01 +/- 0.99 ms, 300 runs, 30 warmup, 1 thread)
+
+============================================================
+HASIL EVALUASI
+============================================================
+  Akurasi      : 0.9195 (91.95%)
+  Precision    : 0.9215
+  Recall       : 0.9195
+  F1-Score     : 0.9197
+  Parameter    : 1,331,945
+  Ukuran (MB)  : 5.16
+  FLOPs        : 186.462 M
+  Inferensi    : 16.78 ms (median, std=0.99, n=300)
+============================================================
+
+Classification Report:
+                     precision    recall  f1-score   support
+
+    Brown_Spot_Rice     0.8182    0.9000    0.8571        20
+   Common_Rust_Corn     1.0000    0.9474    0.9730        19
+Gray_Leaf_Spot_Corn     0.9500    0.9500    0.9500        20
+       Healthy_Corn     0.9474    0.9474    0.9474        19
+       Healthy_Rice     1.0000    1.0000    1.0000        19
+  Healthy_Sugarcane     0.9444    0.8947    0.9189        19
+    Leaf_Blast_Rice     0.8889    0.8000    0.8421        20
+   Mosaic_Sugarcane     0.8500    0.8947    0.8718        19
+     Rust_Sugarcane     0.9000    0.9474    0.9231        19
+
+           accuracy                         0.9195       174
+          macro avg     0.9221    0.9202    0.9204       174
+       weighted avg     0.9215    0.9195    0.9197       174
+
+D:\S2 UMAYAH\TESIS\Pra Penelitian 2\venv\Lib\site-packages\torch\utils\data\dataloader.py:1102: UserWarning: 'pin_memory' argument is set as true but no accelerator is found, then device pinned memory won't be used.
+  super().__init__(loader)
+[INFO] Inferensi: median=16.59 ms (rata-rata=16.88 +/- 0.99 ms, 300 runs, 30 warmup, 1 thread)
+
+============================================================
+HASIL EVALUASI
+============================================================
+  Akurasi      : 0.9371 (93.71%)
+  Precision    : 0.9442
+  Recall       : 0.9371
+  F1-Score     : 0.9370
+  Parameter    : 1,331,945
+  Ukuran (MB)  : 5.16
+  FLOPs        : 186.462 M
+  Inferensi    : 16.59 ms (median, std=0.99, n=300)
+============================================================
+
+Classification Report:
+                     precision    recall  f1-score   support
+
+    Brown_Spot_Rice     0.7826    0.9474    0.8571        19
+   Common_Rust_Corn     1.0000    1.0000    1.0000        19
+Gray_Leaf_Spot_Corn     1.0000    0.8947    0.9444        19
+       Healthy_Corn     0.9091    1.0000    0.9524        20
+       Healthy_Rice     0.9048    0.9500    0.9268        20
+  Healthy_Sugarcane     0.9524    1.0000    0.9756        20
+    Leaf_Blast_Rice     1.0000    0.7895    0.8824        19
+   Mosaic_Sugarcane     1.0000    0.8421    0.9143        19
+     Rust_Sugarcane     0.9524    1.0000    0.9756        20
+
+           accuracy                         0.9371       175
+          macro avg     0.9446    0.9360    0.9365       175
+       weighted avg     0.9442    0.9371    0.9370       175
+
+[HASIL] rasio=50% seed=42: val=91.95%  test=93.71%  (38.4 menit)
+[INFO] Hasil sementara disimpan: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\outputs\ablasi_bobot_seragam.json
+
+>>> Run 11/18 | rasio=50% seed=123 | Waktu berjalan: 414.9 menit
+[TRAIN] 812 gambar, 9 kelas, batch_size=32
+[VAL] 174 gambar, 9 kelas, batch_size=32
+[TEST] 175 gambar, 9 kelas, batch_size=32
+
+============================================================
+ABLASI-SERAGAM 50% seed=123 (bobot 1/3-1/3-1/3, mask identik di ketiga seed)
+============================================================
+[INFO] Training Ablasi-Seragam 50% seed=123 pada cpu, 30 epoch, lr=0.0001
+
+Epoch 1/30
+----------------------------------------
+D:\S2 UMAYAH\TESIS\Pra Penelitian 2\venv\Lib\site-packages\torch\utils\data\dataloader.py:1102: UserWarning: 'pin_memory' argument is set as true but no accelerator is found, then device pinned memory won't be used.
+  super().__init__(loader)
+  train Loss: 0.3855 Acc: 0.8559
+  val   Loss: 0.4947 Acc: 0.8333
+  >> Model terbaik diperbarui! Val Acc: 0.8333
+
+Epoch 2/30
+----------------------------------------
+  train Loss: 0.2487 Acc: 0.8990
+  val   Loss: 0.3200 Acc: 0.9023
+  >> Model terbaik diperbarui! Val Acc: 0.9023
+
+Epoch 3/30
+----------------------------------------
+  train Loss: 0.2010 Acc: 0.9175
+  val   Loss: 0.3317 Acc: 0.8966
+
+Epoch 4/30
+----------------------------------------
+  train Loss: 0.1472 Acc: 0.9298
+  val   Loss: 0.3089 Acc: 0.8908
+
+Epoch 5/30
+----------------------------------------
+  train Loss: 0.1326 Acc: 0.9433
+  val   Loss: 0.2971 Acc: 0.9023
+
+Epoch 6/30
+----------------------------------------
+  train Loss: 0.1015 Acc: 0.9544
+  val   Loss: 0.2989 Acc: 0.9080
+  >> Model terbaik diperbarui! Val Acc: 0.9080
+
+Epoch 7/30
+----------------------------------------
+  train Loss: 0.1167 Acc: 0.9409
+  val   Loss: 0.3308 Acc: 0.8908
+
+Epoch 8/30
+----------------------------------------
+  train Loss: 0.1103 Acc: 0.9470
+  val   Loss: 0.4102 Acc: 0.8736
+
+Epoch 9/30
+----------------------------------------
+  train Loss: 0.0877 Acc: 0.9594
+  val   Loss: 0.3926 Acc: 0.8736
+
+Epoch 10/30
+----------------------------------------
+  train Loss: 0.1001 Acc: 0.9532
+  val   Loss: 0.3346 Acc: 0.8908
+
+Epoch 11/30
+----------------------------------------
+  train Loss: 0.0876 Acc: 0.9507
+  val   Loss: 0.3201 Acc: 0.8966
+
+Epoch 12/30
+----------------------------------------
+  train Loss: 0.0813 Acc: 0.9507
+  val   Loss: 0.3375 Acc: 0.8908
+
+Epoch 13/30
+----------------------------------------
+  train Loss: 0.0823 Acc: 0.9581
+  val   Loss: 0.3245 Acc: 0.8908
+
+Epoch 14/30
+----------------------------------------
+  train Loss: 0.0756 Acc: 0.9631
+  val   Loss: 0.3245 Acc: 0.8966
+
+Epoch 15/30
+----------------------------------------
+  train Loss: 0.0780 Acc: 0.9594
+  val   Loss: 0.3261 Acc: 0.8966
+
+Epoch 16/30
+----------------------------------------
+  train Loss: 0.0794 Acc: 0.9581
+  val   Loss: 0.3252 Acc: 0.9138
+  >> Model terbaik diperbarui! Val Acc: 0.9138
+
+Epoch 17/30
+----------------------------------------
+  train Loss: 0.0837 Acc: 0.9544
+  val   Loss: 0.3239 Acc: 0.9023
+
+Epoch 18/30
+----------------------------------------
+  train Loss: 0.0455 Acc: 0.9754
+  val   Loss: 0.3292 Acc: 0.9023
+
+Epoch 19/30
+----------------------------------------
+  train Loss: 0.0769 Acc: 0.9594
+  val   Loss: 0.3339 Acc: 0.8908
+
+Epoch 20/30
+----------------------------------------
+  train Loss: 0.0682 Acc: 0.9606
+  val   Loss: 0.3316 Acc: 0.9023
+
+Epoch 21/30
+----------------------------------------
+  train Loss: 0.0623 Acc: 0.9606
+  val   Loss: 0.3258 Acc: 0.9080
+
+Epoch 22/30
+----------------------------------------
+  train Loss: 0.0511 Acc: 0.9704
+  val   Loss: 0.3293 Acc: 0.9080
+
+Epoch 23/30
+----------------------------------------
+  train Loss: 0.0493 Acc: 0.9704
+  val   Loss: 0.3258 Acc: 0.9023
+
+Epoch 24/30
+----------------------------------------
+  train Loss: 0.0894 Acc: 0.9557
+  val   Loss: 0.3303 Acc: 0.9023
+
+Epoch 25/30
+----------------------------------------
+  train Loss: 0.0724 Acc: 0.9569
+  val   Loss: 0.3297 Acc: 0.9023
+
+Epoch 26/30
+----------------------------------------
+  train Loss: 0.0581 Acc: 0.9704
+  val   Loss: 0.3294 Acc: 0.9023
+
+Epoch 27/30
+----------------------------------------
+  train Loss: 0.0526 Acc: 0.9692
+  val   Loss: 0.3292 Acc: 0.8966
+
+Epoch 28/30
+----------------------------------------
+  train Loss: 0.0537 Acc: 0.9667
+  val   Loss: 0.3340 Acc: 0.9023
+
+Epoch 29/30
+----------------------------------------
+  train Loss: 0.0636 Acc: 0.9631
+  val   Loss: 0.3333 Acc: 0.9023
+
+Epoch 30/30
+----------------------------------------
+  train Loss: 0.0726 Acc: 0.9631
+  val   Loss: 0.3357 Acc: 0.9080
+
+[SELESAI] Ablasi-Seragam 50% seed=123 - Best Val Acc: 0.9138
+[INFO] Checkpoint disimpan: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\ablasi_seragam_50pct_seed123.pth
+[INFO] Inferensi: median=16.52 ms (rata-rata=16.96 +/- 2.18 ms, 300 runs, 30 warmup, 1 thread)
+
+============================================================
+HASIL EVALUASI
+============================================================
+  Akurasi      : 0.9138 (91.38%)
+  Precision    : 0.9163
+  Recall       : 0.9138
+  F1-Score     : 0.9135
+  Parameter    : 1,331,945
+  Ukuran (MB)  : 5.16
+  FLOPs        : 186.462 M
+  Inferensi    : 16.52 ms (median, std=2.18, n=300)
+============================================================
+
+Classification Report:
+                     precision    recall  f1-score   support
+
+    Brown_Spot_Rice     0.8235    0.7000    0.7568        20
+   Common_Rust_Corn     1.0000    0.9474    0.9730        19
+Gray_Leaf_Spot_Corn     1.0000    0.9500    0.9744        20
+       Healthy_Corn     0.9500    1.0000    0.9744        19
+       Healthy_Rice     1.0000    1.0000    1.0000        19
+  Healthy_Sugarcane     0.9048    1.0000    0.9500        19
+    Leaf_Blast_Rice     0.7391    0.8500    0.7907        20
+   Mosaic_Sugarcane     0.9444    0.8947    0.9189        19
+     Rust_Sugarcane     0.8947    0.8947    0.8947        19
+
+           accuracy                         0.9138       174
+          macro avg     0.9174    0.9152    0.9148       174
+       weighted avg     0.9163    0.9138    0.9135       174
+
+D:\S2 UMAYAH\TESIS\Pra Penelitian 2\venv\Lib\site-packages\torch\utils\data\dataloader.py:1102: UserWarning: 'pin_memory' argument is set as true but no accelerator is found, then device pinned memory won't be used.
+  super().__init__(loader)
+[INFO] Inferensi: median=16.52 ms (rata-rata=16.92 +/- 1.45 ms, 300 runs, 30 warmup, 1 thread)
+
+============================================================
+HASIL EVALUASI
+============================================================
+  Akurasi      : 0.9371 (93.71%)
+  Precision    : 0.9408
+  Recall       : 0.9371
+  F1-Score     : 0.9360
+  Parameter    : 1,331,945
+  Ukuran (MB)  : 5.16
+  FLOPs        : 186.462 M
+  Inferensi    : 16.52 ms (median, std=1.45, n=300)
+============================================================
+
+Classification Report:
+                     precision    recall  f1-score   support
+
+    Brown_Spot_Rice     0.8500    0.8947    0.8718        19
+   Common_Rust_Corn     1.0000    1.0000    1.0000        19
+Gray_Leaf_Spot_Corn     1.0000    0.9474    0.9730        19
+       Healthy_Corn     0.9524    1.0000    0.9756        20
+       Healthy_Rice     0.9500    0.9500    0.9500        20
+  Healthy_Sugarcane     0.8696    1.0000    0.9302        20
+    Leaf_Blast_Rice     0.8947    0.8947    0.8947        19
+   Mosaic_Sugarcane     1.0000    0.7368    0.8485        19
+     Rust_Sugarcane     0.9524    1.0000    0.9756        20
+
+           accuracy                         0.9371       175
+          macro avg     0.9410    0.9360    0.9355       175
+       weighted avg     0.9408    0.9371    0.9360       175
+
+[HASIL] rasio=50% seed=123: val=91.38%  test=93.71%  (37.9 menit)
+[INFO] Hasil sementara disimpan: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\outputs\ablasi_bobot_seragam.json
+
+>>> Run 12/18 | rasio=50% seed=2024 | Waktu berjalan: 453.7 menit
+[TRAIN] 812 gambar, 9 kelas, batch_size=32
+[VAL] 174 gambar, 9 kelas, batch_size=32
+[TEST] 175 gambar, 9 kelas, batch_size=32
+
+============================================================
+ABLASI-SERAGAM 50% seed=2024 (bobot 1/3-1/3-1/3, mask identik di ketiga seed)
+============================================================
+[INFO] Training Ablasi-Seragam 50% seed=2024 pada cpu, 30 epoch, lr=0.0001
+
+Epoch 1/30
+----------------------------------------
+D:\S2 UMAYAH\TESIS\Pra Penelitian 2\venv\Lib\site-packages\torch\utils\data\dataloader.py:1102: UserWarning: 'pin_memory' argument is set as true but no accelerator is found, then device pinned memory won't be used.
+  super().__init__(loader)
+  train Loss: 0.4108 Acc: 0.8448
+  val   Loss: 0.5152 Acc: 0.8276
+  >> Model terbaik diperbarui! Val Acc: 0.8276
+
+Epoch 2/30
+----------------------------------------
+  train Loss: 0.2069 Acc: 0.9076
+  val   Loss: 0.3797 Acc: 0.8736
+  >> Model terbaik diperbarui! Val Acc: 0.8736
+
+Epoch 3/30
+----------------------------------------
+  train Loss: 0.1797 Acc: 0.9076
+  val   Loss: 0.3471 Acc: 0.8908
+  >> Model terbaik diperbarui! Val Acc: 0.8908
+
+Epoch 4/30
+----------------------------------------
+  train Loss: 0.1473 Acc: 0.9372
+  val   Loss: 0.3492 Acc: 0.8563
+
+Epoch 5/30
+----------------------------------------
+  train Loss: 0.1453 Acc: 0.9360
+  val   Loss: 0.3581 Acc: 0.8851
+
+Epoch 6/30
+----------------------------------------
+  train Loss: 0.1208 Acc: 0.9458
+  val   Loss: 0.3814 Acc: 0.8908
+
+Epoch 7/30
+----------------------------------------
+  train Loss: 0.1137 Acc: 0.9421
+  val   Loss: 0.3321 Acc: 0.9138
+  >> Model terbaik diperbarui! Val Acc: 0.9138
+
+Epoch 8/30
+----------------------------------------
+  train Loss: 0.1297 Acc: 0.9347
+  val   Loss: 0.3524 Acc: 0.8736
+
+Epoch 9/30
+----------------------------------------
+  train Loss: 0.1046 Acc: 0.9483
+  val   Loss: 0.3724 Acc: 0.8851
+
+Epoch 10/30
+----------------------------------------
+  train Loss: 0.1033 Acc: 0.9470
+  val   Loss: 0.3880 Acc: 0.8851
+
+Epoch 11/30
+----------------------------------------
+  train Loss: 0.0880 Acc: 0.9507
+  val   Loss: 0.3720 Acc: 0.9023
+
+Epoch 12/30
+----------------------------------------
+  train Loss: 0.0780 Acc: 0.9569
+  val   Loss: 0.3621 Acc: 0.9138
+
+Epoch 13/30
+----------------------------------------
+  train Loss: 0.0605 Acc: 0.9631
+  val   Loss: 0.3607 Acc: 0.9023
+
+Epoch 14/30
+----------------------------------------
+  train Loss: 0.0756 Acc: 0.9495
+  val   Loss: 0.3569 Acc: 0.9023
+
+Epoch 15/30
+----------------------------------------
+  train Loss: 0.0800 Acc: 0.9606
+  val   Loss: 0.3571 Acc: 0.9023
+
+Epoch 16/30
+----------------------------------------
+  train Loss: 0.0544 Acc: 0.9704
+  val   Loss: 0.3560 Acc: 0.9023
+
+Epoch 17/30
+----------------------------------------
+  train Loss: 0.0724 Acc: 0.9631
+  val   Loss: 0.3587 Acc: 0.9023
+
+Epoch 18/30
+----------------------------------------
+  train Loss: 0.0638 Acc: 0.9631
+  val   Loss: 0.3542 Acc: 0.9080
+
+Epoch 19/30
+----------------------------------------
+  train Loss: 0.0702 Acc: 0.9618
+  val   Loss: 0.3570 Acc: 0.9138
+
+Epoch 20/30
+----------------------------------------
+  train Loss: 0.0718 Acc: 0.9557
+  val   Loss: 0.3507 Acc: 0.9080
+
+Epoch 21/30
+----------------------------------------
+  train Loss: 0.0609 Acc: 0.9692
+  val   Loss: 0.3587 Acc: 0.9080
+
+Epoch 22/30
+----------------------------------------
+  train Loss: 0.0601 Acc: 0.9667
+  val   Loss: 0.3548 Acc: 0.9080
+
+Epoch 23/30
+----------------------------------------
+  train Loss: 0.0632 Acc: 0.9667
+  val   Loss: 0.3539 Acc: 0.9138
+
+Epoch 24/30
+----------------------------------------
+  train Loss: 0.0637 Acc: 0.9631
+  val   Loss: 0.3580 Acc: 0.9195
+  >> Model terbaik diperbarui! Val Acc: 0.9195
+
+Epoch 25/30
+----------------------------------------
+  train Loss: 0.0866 Acc: 0.9557
+  val   Loss: 0.3527 Acc: 0.9080
+
+Epoch 26/30
+----------------------------------------
+  train Loss: 0.0582 Acc: 0.9680
+  val   Loss: 0.3606 Acc: 0.9195
+
+Epoch 27/30
+----------------------------------------
+  train Loss: 0.0810 Acc: 0.9557
+  val   Loss: 0.3550 Acc: 0.9195
+
+Epoch 28/30
+----------------------------------------
+  train Loss: 0.0576 Acc: 0.9680
+  val   Loss: 0.3552 Acc: 0.9195
+
+Epoch 29/30
+----------------------------------------
+  train Loss: 0.0613 Acc: 0.9606
+  val   Loss: 0.3554 Acc: 0.9253
+  >> Model terbaik diperbarui! Val Acc: 0.9253
+
+Epoch 30/30
+----------------------------------------
+  train Loss: 0.0644 Acc: 0.9667
+  val   Loss: 0.3591 Acc: 0.9195
+
+[SELESAI] Ablasi-Seragam 50% seed=2024 - Best Val Acc: 0.9253
+[INFO] Checkpoint disimpan: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\ablasi_seragam_50pct_seed2024.pth
+[INFO] Inferensi: median=16.62 ms (rata-rata=17.14 +/- 1.33 ms, 300 runs, 30 warmup, 1 thread)
+
+============================================================
+HASIL EVALUASI
+============================================================
+  Akurasi      : 0.9253 (92.53%)
+  Precision    : 0.9267
+  Recall       : 0.9253
+  F1-Score     : 0.9256
+  Parameter    : 1,331,945
+  Ukuran (MB)  : 5.16
+  FLOPs        : 186.462 M
+  Inferensi    : 16.62 ms (median, std=1.33, n=300)
+============================================================
+
+Classification Report:
+                     precision    recall  f1-score   support
+
+    Brown_Spot_Rice     0.8500    0.8500    0.8500        20
+   Common_Rust_Corn     1.0000    0.9474    0.9730        19
+Gray_Leaf_Spot_Corn     1.0000    0.9500    0.9744        20
+       Healthy_Corn     0.9500    1.0000    0.9744        19
+       Healthy_Rice     1.0000    1.0000    1.0000        19
+  Healthy_Sugarcane     0.9444    0.8947    0.9189        19
+    Leaf_Blast_Rice     0.8500    0.8500    0.8500        20
+   Mosaic_Sugarcane     0.8500    0.8947    0.8718        19
+     Rust_Sugarcane     0.9000    0.9474    0.9231        19
+
+           accuracy                         0.9253       174
+          macro avg     0.9272    0.9260    0.9262       174
+       weighted avg     0.9267    0.9253    0.9256       174
+
+D:\S2 UMAYAH\TESIS\Pra Penelitian 2\venv\Lib\site-packages\torch\utils\data\dataloader.py:1102: UserWarning: 'pin_memory' argument is set as true but no accelerator is found, then device pinned memory won't be used.
+  super().__init__(loader)
+[INFO] Inferensi: median=16.71 ms (rata-rata=16.98 +/- 1.79 ms, 300 runs, 30 warmup, 1 thread)
+
+============================================================
+HASIL EVALUASI
+============================================================
+  Akurasi      : 0.9543 (95.43%)
+  Precision    : 0.9578
+  Recall       : 0.9543
+  F1-Score     : 0.9538
+  Parameter    : 1,331,945
+  Ukuran (MB)  : 5.16
+  FLOPs        : 186.462 M
+  Inferensi    : 16.71 ms (median, std=1.79, n=300)
+============================================================
+
+Classification Report:
+                     precision    recall  f1-score   support
+
+    Brown_Spot_Rice     0.8571    0.9474    0.9000        19
+   Common_Rust_Corn     1.0000    1.0000    1.0000        19
+Gray_Leaf_Spot_Corn     1.0000    0.9474    0.9730        19
+       Healthy_Corn     0.9524    1.0000    0.9756        20
+       Healthy_Rice     0.9091    1.0000    0.9524        20
+  Healthy_Sugarcane     0.9524    1.0000    0.9756        20
+    Leaf_Blast_Rice     1.0000    0.8421    0.9143        19
+   Mosaic_Sugarcane     1.0000    0.8421    0.9143        19
+     Rust_Sugarcane     0.9524    1.0000    0.9756        20
+
+           accuracy                         0.9543       175
+          macro avg     0.9582    0.9532    0.9534       175
+       weighted avg     0.9578    0.9543    0.9538       175
+
+[HASIL] rasio=50% seed=2024: val=92.53%  test=95.43%  (38.0 menit)
+[INFO] Hasil sementara disimpan: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\outputs\ablasi_bobot_seragam.json
+
+>>> Run 13/18 | rasio=30% seed=42 | Waktu berjalan: 492.5 menit
+[TRAIN] 812 gambar, 9 kelas, batch_size=32
+[VAL] 174 gambar, 9 kelas, batch_size=32
+[TEST] 175 gambar, 9 kelas, batch_size=32
+
+============================================================
+ABLASI-SERAGAM 30% seed=42 (bobot 1/3-1/3-1/3, mask identik di ketiga seed)
+============================================================
+[INFO] Training Ablasi-Seragam 30% seed=42 pada cpu, 30 epoch, lr=0.0001
+
+Epoch 1/30
+----------------------------------------
+D:\S2 UMAYAH\TESIS\Pra Penelitian 2\venv\Lib\site-packages\torch\utils\data\dataloader.py:1102: UserWarning: 'pin_memory' argument is set as true but no accelerator is found, then device pinned memory won't be used.
+  super().__init__(loader)
+  train Loss: 0.1512 Acc: 0.9298
+  val   Loss: 0.3724 Acc: 0.8736
+  >> Model terbaik diperbarui! Val Acc: 0.8736
+
+Epoch 2/30
+----------------------------------------
+  train Loss: 0.1159 Acc: 0.9360
+  val   Loss: 0.3183 Acc: 0.8908
+  >> Model terbaik diperbarui! Val Acc: 0.8908
+
+Epoch 3/30
+----------------------------------------
+  train Loss: 0.1097 Acc: 0.9446
+  val   Loss: 0.2847 Acc: 0.9195
+  >> Model terbaik diperbarui! Val Acc: 0.9195
+
+Epoch 4/30
+----------------------------------------
+  train Loss: 0.0934 Acc: 0.9557
+  val   Loss: 0.3032 Acc: 0.9138
+
+Epoch 5/30
+----------------------------------------
+  train Loss: 0.0840 Acc: 0.9544
+  val   Loss: 0.2600 Acc: 0.9368
+  >> Model terbaik diperbarui! Val Acc: 0.9368
+
+Epoch 6/30
+----------------------------------------
+  train Loss: 0.0624 Acc: 0.9631
+  val   Loss: 0.3043 Acc: 0.9253
+
+Epoch 7/30
+----------------------------------------
+  train Loss: 0.0616 Acc: 0.9680
+  val   Loss: 0.2985 Acc: 0.9195
+
+Epoch 8/30
+----------------------------------------
+  train Loss: 0.0471 Acc: 0.9729
+  val   Loss: 0.2999 Acc: 0.9138
+
+Epoch 9/30
+----------------------------------------
+  train Loss: 0.0648 Acc: 0.9618
+  val   Loss: 0.2668 Acc: 0.9310
+
+Epoch 10/30
+----------------------------------------
+  train Loss: 0.0585 Acc: 0.9692
+  val   Loss: 0.2574 Acc: 0.9368
+
+Epoch 11/30
+----------------------------------------
+  train Loss: 0.0451 Acc: 0.9717
+  val   Loss: 0.2524 Acc: 0.9310
+
+Epoch 12/30
+----------------------------------------
+  train Loss: 0.0393 Acc: 0.9778
+  val   Loss: 0.2481 Acc: 0.9310
+
+Epoch 13/30
+----------------------------------------
+  train Loss: 0.0283 Acc: 0.9766
+  val   Loss: 0.2566 Acc: 0.9253
+
+Epoch 14/30
+----------------------------------------
+  train Loss: 0.0551 Acc: 0.9667
+  val   Loss: 0.2568 Acc: 0.9253
+
+Epoch 15/30
+----------------------------------------
+  train Loss: 0.0439 Acc: 0.9717
+  val   Loss: 0.2514 Acc: 0.9368
+
+Epoch 16/30
+----------------------------------------
+  train Loss: 0.0436 Acc: 0.9704
+  val   Loss: 0.2611 Acc: 0.9253
+
+Epoch 17/30
+----------------------------------------
+  train Loss: 0.0239 Acc: 0.9791
+  val   Loss: 0.2584 Acc: 0.9368
+
+Epoch 18/30
+----------------------------------------
+  train Loss: 0.0490 Acc: 0.9667
+  val   Loss: 0.2611 Acc: 0.9368
+
+Epoch 19/30
+----------------------------------------
+  train Loss: 0.0350 Acc: 0.9741
+  val   Loss: 0.2635 Acc: 0.9253
+
+Epoch 20/30
+----------------------------------------
+  train Loss: 0.0399 Acc: 0.9704
+  val   Loss: 0.2721 Acc: 0.9195
+
+Epoch 21/30
+----------------------------------------
+  train Loss: 0.0345 Acc: 0.9754
+  val   Loss: 0.2756 Acc: 0.9310
+
+Epoch 22/30
+----------------------------------------
+  train Loss: 0.0323 Acc: 0.9754
+  val   Loss: 0.2680 Acc: 0.9310
+
+Epoch 23/30
+----------------------------------------
+  train Loss: 0.0344 Acc: 0.9741
+  val   Loss: 0.2697 Acc: 0.9310
+
+Epoch 24/30
+----------------------------------------
+  train Loss: 0.0247 Acc: 0.9778
+  val   Loss: 0.2758 Acc: 0.9253
+
+Epoch 25/30
+----------------------------------------
+  train Loss: 0.0316 Acc: 0.9778
+  val   Loss: 0.2686 Acc: 0.9310
+
+Epoch 26/30
+----------------------------------------
+  train Loss: 0.0341 Acc: 0.9754
+  val   Loss: 0.2663 Acc: 0.9310
+
+Epoch 27/30
+----------------------------------------
+  train Loss: 0.0361 Acc: 0.9778
+  val   Loss: 0.2641 Acc: 0.9310
+
+Epoch 28/30
+----------------------------------------
+  train Loss: 0.0292 Acc: 0.9766
+  val   Loss: 0.2686 Acc: 0.9368
+
+Epoch 29/30
+----------------------------------------
+  train Loss: 0.0434 Acc: 0.9717
+  val   Loss: 0.2687 Acc: 0.9310
+
+Epoch 30/30
+----------------------------------------
+  train Loss: 0.0326 Acc: 0.9754
+  val   Loss: 0.2670 Acc: 0.9195
+
+[SELESAI] Ablasi-Seragam 30% seed=42 - Best Val Acc: 0.9368
+[INFO] Checkpoint disimpan: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\ablasi_seragam_30pct_seed42.pth
+[INFO] Inferensi: median=21.30 ms (rata-rata=21.73 +/- 1.03 ms, 300 runs, 30 warmup, 1 thread)
+
+============================================================
+HASIL EVALUASI
+============================================================
+  Akurasi      : 0.9368 (93.68%)
+  Precision    : 0.9404
+  Recall       : 0.9368
+  F1-Score     : 0.9364
+  Parameter    : 1,694,216
+  Ukuran (MB)  : 6.56
+  FLOPs        : 242.938 M
+  Inferensi    : 21.30 ms (median, std=1.03, n=300)
+============================================================
+
+Classification Report:
+                     precision    recall  f1-score   support
+
+    Brown_Spot_Rice     0.7917    0.9500    0.8636        20
+   Common_Rust_Corn     0.9000    0.9474    0.9231        19
+Gray_Leaf_Spot_Corn     0.9474    0.9000    0.9231        20
+       Healthy_Corn     1.0000    1.0000    1.0000        19
+       Healthy_Rice     1.0000    1.0000    1.0000        19
+  Healthy_Sugarcane     0.9474    0.9474    0.9474        19
+    Leaf_Blast_Rice     0.9375    0.7500    0.8333        20
+   Mosaic_Sugarcane     0.9474    0.9474    0.9474        19
+     Rust_Sugarcane     1.0000    1.0000    1.0000        19
+
+           accuracy                         0.9368       174
+          macro avg     0.9413    0.9380    0.9375       174
+       weighted avg     0.9404    0.9368    0.9364       174
+
+D:\S2 UMAYAH\TESIS\Pra Penelitian 2\venv\Lib\site-packages\torch\utils\data\dataloader.py:1102: UserWarning: 'pin_memory' argument is set as true but no accelerator is found, then device pinned memory won't be used.
+  super().__init__(loader)
+[INFO] Inferensi: median=21.13 ms (rata-rata=21.94 +/- 2.54 ms, 300 runs, 30 warmup, 1 thread)
+
+============================================================
+HASIL EVALUASI
+============================================================
+  Akurasi      : 0.9314 (93.14%)
+  Precision    : 0.9386
+  Recall       : 0.9314
+  F1-Score     : 0.9317
+  Parameter    : 1,694,216
+  Ukuran (MB)  : 6.56
+  FLOPs        : 242.938 M
+  Inferensi    : 21.13 ms (median, std=2.54, n=300)
+============================================================
+
+Classification Report:
+                     precision    recall  f1-score   support
+
+    Brown_Spot_Rice     0.7826    0.9474    0.8571        19
+   Common_Rust_Corn     1.0000    1.0000    1.0000        19
+Gray_Leaf_Spot_Corn     0.9048    1.0000    0.9500        19
+       Healthy_Corn     1.0000    0.8500    0.9189        20
+       Healthy_Rice     0.9048    0.9500    0.9268        20
+  Healthy_Sugarcane     0.9048    0.9500    0.9268        20
+    Leaf_Blast_Rice     1.0000    0.7895    0.8824        19
+   Mosaic_Sugarcane     0.9474    0.9474    0.9474        19
+     Rust_Sugarcane     1.0000    0.9500    0.9744        20
+
+           accuracy                         0.9314       175
+          macro avg     0.9383    0.9316    0.9315       175
+       weighted avg     0.9386    0.9314    0.9317       175
+
+[HASIL] rasio=30% seed=42: val=93.68%  test=93.14%  (43.9 menit)
+[INFO] Hasil sementara disimpan: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\outputs\ablasi_bobot_seragam.json
+
+>>> Run 14/18 | rasio=30% seed=123 | Waktu berjalan: 537.3 menit
+[TRAIN] 812 gambar, 9 kelas, batch_size=32
+[VAL] 174 gambar, 9 kelas, batch_size=32
+[TEST] 175 gambar, 9 kelas, batch_size=32
+
+============================================================
+ABLASI-SERAGAM 30% seed=123 (bobot 1/3-1/3-1/3, mask identik di ketiga seed)
+============================================================
+[INFO] Training Ablasi-Seragam 30% seed=123 pada cpu, 30 epoch, lr=0.0001
+
+Epoch 1/30
+----------------------------------------
+D:\S2 UMAYAH\TESIS\Pra Penelitian 2\venv\Lib\site-packages\torch\utils\data\dataloader.py:1102: UserWarning: 'pin_memory' argument is set as true but no accelerator is found, then device pinned memory won't be used.
+  super().__init__(loader)
+  train Loss: 0.1417 Acc: 0.9397
+  val   Loss: 0.3710 Acc: 0.8563
+  >> Model terbaik diperbarui! Val Acc: 0.8563
+
+Epoch 2/30
+----------------------------------------
+  train Loss: 0.0727 Acc: 0.9631
+  val   Loss: 0.3265 Acc: 0.8908
+  >> Model terbaik diperbarui! Val Acc: 0.8908
+
+Epoch 3/30
+----------------------------------------
+  train Loss: 0.0828 Acc: 0.9532
+  val   Loss: 0.3147 Acc: 0.9195
+  >> Model terbaik diperbarui! Val Acc: 0.9195
+
+Epoch 4/30
+----------------------------------------
+  train Loss: 0.0789 Acc: 0.9569
+  val   Loss: 0.3205 Acc: 0.8966
+
+Epoch 5/30
+----------------------------------------
+  train Loss: 0.0652 Acc: 0.9581
+  val   Loss: 0.2955 Acc: 0.9368
+  >> Model terbaik diperbarui! Val Acc: 0.9368
+
+Epoch 6/30
+----------------------------------------
+  train Loss: 0.0706 Acc: 0.9594
+  val   Loss: 0.2955 Acc: 0.9080
+
+Epoch 7/30
+----------------------------------------
+  train Loss: 0.0839 Acc: 0.9532
+  val   Loss: 0.2906 Acc: 0.9253
+
+Epoch 8/30
+----------------------------------------
+  train Loss: 0.0627 Acc: 0.9655
+  val   Loss: 0.3506 Acc: 0.9138
+
+Epoch 9/30
+----------------------------------------
+  train Loss: 0.0537 Acc: 0.9667
+  val   Loss: 0.3099 Acc: 0.9138
+
+Epoch 10/30
+----------------------------------------
+  train Loss: 0.0514 Acc: 0.9729
+  val   Loss: 0.2829 Acc: 0.9310
+
+Epoch 11/30
+----------------------------------------
+  train Loss: 0.0440 Acc: 0.9717
+  val   Loss: 0.2868 Acc: 0.9310
+
+Epoch 12/30
+----------------------------------------
+  train Loss: 0.0315 Acc: 0.9778
+  val   Loss: 0.2876 Acc: 0.9310
+
+Epoch 13/30
+----------------------------------------
+  train Loss: 0.0534 Acc: 0.9704
+  val   Loss: 0.3014 Acc: 0.9368
+
+Epoch 14/30
+----------------------------------------
+  train Loss: 0.0398 Acc: 0.9680
+  val   Loss: 0.2907 Acc: 0.9368
+
+Epoch 15/30
+----------------------------------------
+  train Loss: 0.0319 Acc: 0.9754
+  val   Loss: 0.2816 Acc: 0.9368
+
+Epoch 16/30
+----------------------------------------
+  train Loss: 0.0348 Acc: 0.9729
+  val   Loss: 0.2846 Acc: 0.9368
+
+Epoch 17/30
+----------------------------------------
+  train Loss: 0.0311 Acc: 0.9766
+  val   Loss: 0.2803 Acc: 0.9310
+
+Epoch 18/30
+----------------------------------------
+  train Loss: 0.0324 Acc: 0.9778
+  val   Loss: 0.2803 Acc: 0.9368
+
+Epoch 19/30
+----------------------------------------
+  train Loss: 0.0229 Acc: 0.9791
+  val   Loss: 0.2748 Acc: 0.9310
+
+Epoch 20/30
+----------------------------------------
+  train Loss: 0.0385 Acc: 0.9729
+  val   Loss: 0.2928 Acc: 0.9483
+  >> Model terbaik diperbarui! Val Acc: 0.9483
+
+Epoch 21/30
+----------------------------------------
+  train Loss: 0.0423 Acc: 0.9754
+  val   Loss: 0.2954 Acc: 0.9425
+
+Epoch 22/30
+----------------------------------------
+  train Loss: 0.0263 Acc: 0.9791
+  val   Loss: 0.2844 Acc: 0.9310
+
+Epoch 23/30
+----------------------------------------
+  train Loss: 0.0325 Acc: 0.9754
+  val   Loss: 0.2863 Acc: 0.9310
+
+Epoch 24/30
+----------------------------------------
+  train Loss: 0.0212 Acc: 0.9803
+  val   Loss: 0.2879 Acc: 0.9368
+
+Epoch 25/30
+----------------------------------------
+  train Loss: 0.0205 Acc: 0.9803
+  val   Loss: 0.2896 Acc: 0.9310
+
+Epoch 26/30
+----------------------------------------
+  train Loss: 0.0268 Acc: 0.9778
+  val   Loss: 0.2841 Acc: 0.9253
+
+Epoch 27/30
+----------------------------------------
+  train Loss: 0.0284 Acc: 0.9741
+  val   Loss: 0.2911 Acc: 0.9425
+
+Epoch 28/30
+----------------------------------------
+  train Loss: 0.0244 Acc: 0.9815
+  val   Loss: 0.2930 Acc: 0.9310
+
+Epoch 29/30
+----------------------------------------
+  train Loss: 0.0312 Acc: 0.9717
+  val   Loss: 0.2861 Acc: 0.9368
+
+Epoch 30/30
+----------------------------------------
+  train Loss: 0.0204 Acc: 0.9791
+  val   Loss: 0.2932 Acc: 0.9483
+
+[SELESAI] Ablasi-Seragam 30% seed=123 - Best Val Acc: 0.9483
+[INFO] Checkpoint disimpan: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\ablasi_seragam_30pct_seed123.pth
+[INFO] Inferensi: median=21.34 ms (rata-rata=21.65 +/- 2.33 ms, 300 runs, 30 warmup, 1 thread)
+
+============================================================
+HASIL EVALUASI
+============================================================
+  Akurasi      : 0.9483 (94.83%)
+  Precision    : 0.9504
+  Recall       : 0.9483
+  F1-Score     : 0.9474
+  Parameter    : 1,694,216
+  Ukuran (MB)  : 6.56
+  FLOPs        : 242.938 M
+  Inferensi    : 21.34 ms (median, std=2.33, n=300)
+============================================================
+
+Classification Report:
+                     precision    recall  f1-score   support
+
+    Brown_Spot_Rice     0.8261    0.9500    0.8837        20
+   Common_Rust_Corn     1.0000    0.9474    0.9730        19
+Gray_Leaf_Spot_Corn     1.0000    1.0000    1.0000        20
+       Healthy_Corn     1.0000    1.0000    1.0000        19
+       Healthy_Rice     0.9500    1.0000    0.9744        19
+  Healthy_Sugarcane     0.9474    0.9474    0.9474        19
+    Leaf_Blast_Rice     0.9375    0.7500    0.8333        20
+   Mosaic_Sugarcane     0.9474    0.9474    0.9474        19
+     Rust_Sugarcane     0.9500    1.0000    0.9744        19
+
+           accuracy                         0.9483       174
+          macro avg     0.9509    0.9491    0.9482       174
+       weighted avg     0.9504    0.9483    0.9474       174
+
+D:\S2 UMAYAH\TESIS\Pra Penelitian 2\venv\Lib\site-packages\torch\utils\data\dataloader.py:1102: UserWarning: 'pin_memory' argument is set as true but no accelerator is found, then device pinned memory won't be used.
+  super().__init__(loader)
+[INFO] Inferensi: median=21.30 ms (rata-rata=21.92 +/- 1.79 ms, 300 runs, 30 warmup, 1 thread)
+
+============================================================
+HASIL EVALUASI
+============================================================
+  Akurasi      : 0.9657 (96.57%)
+  Precision    : 0.9691
+  Recall       : 0.9657
+  F1-Score     : 0.9660
+  Parameter    : 1,694,216
+  Ukuran (MB)  : 6.56
+  FLOPs        : 242.938 M
+  Inferensi    : 21.30 ms (median, std=1.79, n=300)
+============================================================
+
+Classification Report:
+                     precision    recall  f1-score   support
+
+    Brown_Spot_Rice     0.8182    0.9474    0.8780        19
+   Common_Rust_Corn     1.0000    1.0000    1.0000        19
+Gray_Leaf_Spot_Corn     1.0000    1.0000    1.0000        19
+       Healthy_Corn     1.0000    1.0000    1.0000        20
+       Healthy_Rice     0.9500    0.9500    0.9500        20
+  Healthy_Sugarcane     0.9524    1.0000    0.9756        20
+    Leaf_Blast_Rice     1.0000    0.8421    0.9143        19
+   Mosaic_Sugarcane     1.0000    0.9474    0.9730        19
+     Rust_Sugarcane     1.0000    1.0000    1.0000        20
+
+           accuracy                         0.9657       175
+          macro avg     0.9690    0.9652    0.9657       175
+       weighted avg     0.9691    0.9657    0.9660       175
+
+[HASIL] rasio=30% seed=123: val=94.83%  test=96.57%  (44.0 menit)
+[INFO] Hasil sementara disimpan: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\outputs\ablasi_bobot_seragam.json
+
+>>> Run 15/18 | rasio=30% seed=2024 | Waktu berjalan: 582.3 menit
+[TRAIN] 812 gambar, 9 kelas, batch_size=32
+[VAL] 174 gambar, 9 kelas, batch_size=32
+[TEST] 175 gambar, 9 kelas, batch_size=32
+
+============================================================
+ABLASI-SERAGAM 30% seed=2024 (bobot 1/3-1/3-1/3, mask identik di ketiga seed)
+============================================================
+[INFO] Training Ablasi-Seragam 30% seed=2024 pada cpu, 30 epoch, lr=0.0001
+
+Epoch 1/30
+----------------------------------------
+D:\S2 UMAYAH\TESIS\Pra Penelitian 2\venv\Lib\site-packages\torch\utils\data\dataloader.py:1102: UserWarning: 'pin_memory' argument is set as true but no accelerator is found, then device pinned memory won't be used.
+  super().__init__(loader)
+  train Loss: 0.1682 Acc: 0.9261
+  val   Loss: 0.4096 Acc: 0.8736
+  >> Model terbaik diperbarui! Val Acc: 0.8736
+
+Epoch 2/30
+----------------------------------------
+  train Loss: 0.1049 Acc: 0.9507
+  val   Loss: 0.2950 Acc: 0.8966
+  >> Model terbaik diperbarui! Val Acc: 0.8966
+
+Epoch 3/30
+----------------------------------------
+  train Loss: 0.1030 Acc: 0.9470
+  val   Loss: 0.3017 Acc: 0.9138
+  >> Model terbaik diperbarui! Val Acc: 0.9138
+
+Epoch 4/30
+----------------------------------------
+  train Loss: 0.0907 Acc: 0.9532
+  val   Loss: 0.3119 Acc: 0.9080
+
+Epoch 5/30
+----------------------------------------
+  train Loss: 0.0838 Acc: 0.9557
+  val   Loss: 0.3602 Acc: 0.9195
+  >> Model terbaik diperbarui! Val Acc: 0.9195
+
+Epoch 6/30
+----------------------------------------
+  train Loss: 0.0479 Acc: 0.9754
+  val   Loss: 0.3055 Acc: 0.9138
+
+Epoch 7/30
+----------------------------------------
+  train Loss: 0.0782 Acc: 0.9569
+  val   Loss: 0.3118 Acc: 0.9310
+  >> Model terbaik diperbarui! Val Acc: 0.9310
+
+Epoch 8/30
+----------------------------------------
+  train Loss: 0.0616 Acc: 0.9618
+  val   Loss: 0.3404 Acc: 0.9310
+
+Epoch 9/30
+----------------------------------------
+  train Loss: 0.0471 Acc: 0.9655
+  val   Loss: 0.2953 Acc: 0.9483
+  >> Model terbaik diperbarui! Val Acc: 0.9483
+
+Epoch 10/30
+----------------------------------------
+  train Loss: 0.0467 Acc: 0.9717
+  val   Loss: 0.3219 Acc: 0.9368
+
+Epoch 11/30
+----------------------------------------
+  train Loss: 0.0455 Acc: 0.9754
+  val   Loss: 0.3204 Acc: 0.9368
+
+Epoch 12/30
+----------------------------------------
+  train Loss: 0.0518 Acc: 0.9717
+  val   Loss: 0.3109 Acc: 0.9483
+
+Epoch 13/30
+----------------------------------------
+  train Loss: 0.0306 Acc: 0.9766
+  val   Loss: 0.3103 Acc: 0.9425
+
+Epoch 14/30
+----------------------------------------
+  train Loss: 0.0473 Acc: 0.9717
+  val   Loss: 0.3083 Acc: 0.9253
+
+Epoch 15/30
+----------------------------------------
+  train Loss: 0.0377 Acc: 0.9741
+  val   Loss: 0.3185 Acc: 0.9368
+
+Epoch 16/30
+----------------------------------------
+  train Loss: 0.0412 Acc: 0.9692
+  val   Loss: 0.3070 Acc: 0.9425
+
+Epoch 17/30
+----------------------------------------
+  train Loss: 0.0312 Acc: 0.9778
+  val   Loss: 0.3086 Acc: 0.9425
+
+Epoch 18/30
+----------------------------------------
+  train Loss: 0.0447 Acc: 0.9717
+  val   Loss: 0.3089 Acc: 0.9368
+
+Epoch 19/30
+----------------------------------------
+  train Loss: 0.0404 Acc: 0.9766
+  val   Loss: 0.2992 Acc: 0.9425
+
+Epoch 20/30
+----------------------------------------
+  train Loss: 0.0364 Acc: 0.9754
+  val   Loss: 0.3027 Acc: 0.9425
+
+Epoch 21/30
+----------------------------------------
+  train Loss: 0.0361 Acc: 0.9729
+  val   Loss: 0.2974 Acc: 0.9310
+
+Epoch 22/30
+----------------------------------------
+  train Loss: 0.0234 Acc: 0.9803
+  val   Loss: 0.3050 Acc: 0.9425
+
+Epoch 23/30
+----------------------------------------
+  train Loss: 0.0311 Acc: 0.9729
+  val   Loss: 0.2997 Acc: 0.9310
+
+Epoch 24/30
+----------------------------------------
+  train Loss: 0.0278 Acc: 0.9766
+  val   Loss: 0.2996 Acc: 0.9310
+
+Epoch 25/30
+----------------------------------------
+  train Loss: 0.0398 Acc: 0.9754
+  val   Loss: 0.3014 Acc: 0.9425
+
+Epoch 26/30
+----------------------------------------
+  train Loss: 0.0393 Acc: 0.9717
+  val   Loss: 0.3007 Acc: 0.9425
+
+Epoch 27/30
+----------------------------------------
+  train Loss: 0.0434 Acc: 0.9680
+  val   Loss: 0.3039 Acc: 0.9425
+
+Epoch 28/30
+----------------------------------------
+  train Loss: 0.0323 Acc: 0.9741
+  val   Loss: 0.3004 Acc: 0.9425
+
+Epoch 29/30
+----------------------------------------
+  train Loss: 0.0326 Acc: 0.9741
+  val   Loss: 0.3035 Acc: 0.9368
+
+Epoch 30/30
+----------------------------------------
+  train Loss: 0.0436 Acc: 0.9692
+  val   Loss: 0.2931 Acc: 0.9425
+
+[SELESAI] Ablasi-Seragam 30% seed=2024 - Best Val Acc: 0.9483
+[INFO] Checkpoint disimpan: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\ablasi_seragam_30pct_seed2024.pth
+[INFO] Inferensi: median=21.52 ms (rata-rata=22.30 +/- 3.82 ms, 300 runs, 30 warmup, 1 thread)
+
+============================================================
+HASIL EVALUASI
+============================================================
+  Akurasi      : 0.9483 (94.83%)
+  Precision    : 0.9494
+  Recall       : 0.9483
+  F1-Score     : 0.9477
+  Parameter    : 1,694,216
+  Ukuran (MB)  : 6.56
+  FLOPs        : 242.938 M
+  Inferensi    : 21.52 ms (median, std=3.82, n=300)
+============================================================
+
+Classification Report:
+                     precision    recall  f1-score   support
+
+    Brown_Spot_Rice     0.8636    0.9500    0.9048        20
+   Common_Rust_Corn     0.9474    0.9474    0.9474        19
+Gray_Leaf_Spot_Corn     1.0000    0.9500    0.9744        20
+       Healthy_Corn     1.0000    1.0000    1.0000        19
+       Healthy_Rice     0.9500    1.0000    0.9744        19
+  Healthy_Sugarcane     0.9474    0.9474    0.9474        19
+    Leaf_Blast_Rice     0.9412    0.8000    0.8649        20
+   Mosaic_Sugarcane     0.9474    0.9474    0.9474        19
+     Rust_Sugarcane     0.9500    1.0000    0.9744        19
+
+           accuracy                         0.9483       174
+          macro avg     0.9497    0.9491    0.9483       174
+       weighted avg     0.9494    0.9483    0.9477       174
+
+D:\S2 UMAYAH\TESIS\Pra Penelitian 2\venv\Lib\site-packages\torch\utils\data\dataloader.py:1102: UserWarning: 'pin_memory' argument is set as true but no accelerator is found, then device pinned memory won't be used.
+  super().__init__(loader)
+[INFO] Inferensi: median=21.27 ms (rata-rata=21.38 +/- 0.49 ms, 300 runs, 30 warmup, 1 thread)
+
+============================================================
+HASIL EVALUASI
+============================================================
+  Akurasi      : 0.9657 (96.57%)
+  Precision    : 0.9691
+  Recall       : 0.9657
+  F1-Score     : 0.9660
+  Parameter    : 1,694,216
+  Ukuran (MB)  : 6.56
+  FLOPs        : 242.938 M
+  Inferensi    : 21.27 ms (median, std=0.49, n=300)
+============================================================
+
+Classification Report:
+                     precision    recall  f1-score   support
+
+    Brown_Spot_Rice     0.8182    0.9474    0.8780        19
+   Common_Rust_Corn     1.0000    1.0000    1.0000        19
+Gray_Leaf_Spot_Corn     1.0000    1.0000    1.0000        19
+       Healthy_Corn     1.0000    1.0000    1.0000        20
+       Healthy_Rice     0.9500    0.9500    0.9500        20
+  Healthy_Sugarcane     0.9524    1.0000    0.9756        20
+    Leaf_Blast_Rice     1.0000    0.8421    0.9143        19
+   Mosaic_Sugarcane     1.0000    0.9474    0.9730        19
+     Rust_Sugarcane     1.0000    1.0000    1.0000        20
+
+           accuracy                         0.9657       175
+          macro avg     0.9690    0.9652    0.9657       175
+       weighted avg     0.9691    0.9657    0.9660       175
+
+[HASIL] rasio=30% seed=2024: val=94.83%  test=96.57%  (44.0 menit)
+[INFO] Hasil sementara disimpan: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\outputs\ablasi_bobot_seragam.json
+
+>>> Run 16/18 | rasio=20% seed=42 | Waktu berjalan: 627.2 menit
+[TRAIN] 812 gambar, 9 kelas, batch_size=32
+[VAL] 174 gambar, 9 kelas, batch_size=32
+[TEST] 175 gambar, 9 kelas, batch_size=32
+
+============================================================
+ABLASI-SERAGAM 20% seed=42 (bobot 1/3-1/3-1/3, mask identik di ketiga seed)
+============================================================
+[INFO] Training Ablasi-Seragam 20% seed=42 pada cpu, 30 epoch, lr=0.0001
+
+Epoch 1/30
+----------------------------------------
+D:\S2 UMAYAH\TESIS\Pra Penelitian 2\venv\Lib\site-packages\torch\utils\data\dataloader.py:1102: UserWarning: 'pin_memory' argument is set as true but no accelerator is found, then device pinned memory won't be used.
+  super().__init__(loader)
+  train Loss: 0.0939 Acc: 0.9495
+  val   Loss: 0.3121 Acc: 0.9023
+  >> Model terbaik diperbarui! Val Acc: 0.9023
+
+Epoch 2/30
+----------------------------------------
+  train Loss: 0.0947 Acc: 0.9470
+  val   Loss: 0.3072 Acc: 0.9253
+  >> Model terbaik diperbarui! Val Acc: 0.9253
+
+Epoch 3/30
+----------------------------------------
+  train Loss: 0.0760 Acc: 0.9643
+  val   Loss: 0.3162 Acc: 0.9253
+
+Epoch 4/30
+----------------------------------------
+  train Loss: 0.0607 Acc: 0.9680
+  val   Loss: 0.3162 Acc: 0.9253
+
+Epoch 5/30
+----------------------------------------
+  train Loss: 0.0632 Acc: 0.9631
+  val   Loss: 0.3216 Acc: 0.9483
+  >> Model terbaik diperbarui! Val Acc: 0.9483
+
+Epoch 6/30
+----------------------------------------
+  train Loss: 0.0500 Acc: 0.9692
+  val   Loss: 0.3534 Acc: 0.9023
+
+Epoch 7/30
+----------------------------------------
+  train Loss: 0.0412 Acc: 0.9704
+  val   Loss: 0.3024 Acc: 0.9253
+
+Epoch 8/30
+----------------------------------------
+  train Loss: 0.0386 Acc: 0.9741
+  val   Loss: 0.2868 Acc: 0.9310
+
+Epoch 9/30
+----------------------------------------
+  train Loss: 0.0346 Acc: 0.9754
+  val   Loss: 0.2850 Acc: 0.9368
+
+Epoch 10/30
+----------------------------------------
+  train Loss: 0.0336 Acc: 0.9741
+  val   Loss: 0.2890 Acc: 0.9425
+
+Epoch 11/30
+----------------------------------------
+  train Loss: 0.0416 Acc: 0.9729
+  val   Loss: 0.2904 Acc: 0.9483
+
+Epoch 12/30
+----------------------------------------
+  train Loss: 0.0268 Acc: 0.9766
+  val   Loss: 0.2968 Acc: 0.9425
+
+Epoch 13/30
+----------------------------------------
+  train Loss: 0.0380 Acc: 0.9692
+  val   Loss: 0.2968 Acc: 0.9425
+
+Epoch 14/30
+----------------------------------------
+  train Loss: 0.0304 Acc: 0.9766
+  val   Loss: 0.2987 Acc: 0.9483
+
+Epoch 15/30
+----------------------------------------
+  train Loss: 0.0195 Acc: 0.9815
+  val   Loss: 0.3091 Acc: 0.9368
+
+Epoch 16/30
+----------------------------------------
+  train Loss: 0.0191 Acc: 0.9803
+  val   Loss: 0.3093 Acc: 0.9425
+
+Epoch 17/30
+----------------------------------------
+  train Loss: 0.0273 Acc: 0.9754
+  val   Loss: 0.3063 Acc: 0.9368
+
+Epoch 18/30
+----------------------------------------
+  train Loss: 0.0188 Acc: 0.9803
+  val   Loss: 0.3012 Acc: 0.9368
+
+Epoch 19/30
+----------------------------------------
+  train Loss: 0.0246 Acc: 0.9766
+  val   Loss: 0.3015 Acc: 0.9425
+
+Epoch 20/30
+----------------------------------------
+  train Loss: 0.0167 Acc: 0.9791
+  val   Loss: 0.3007 Acc: 0.9425
+
+Epoch 21/30
+----------------------------------------
+  train Loss: 0.0206 Acc: 0.9803
+  val   Loss: 0.3041 Acc: 0.9425
+
+Epoch 22/30
+----------------------------------------
+  train Loss: 0.0196 Acc: 0.9803
+  val   Loss: 0.2972 Acc: 0.9483
+
+Epoch 23/30
+----------------------------------------
+  train Loss: 0.0133 Acc: 0.9840
+  val   Loss: 0.2956 Acc: 0.9483
+
+Epoch 24/30
+----------------------------------------
+  train Loss: 0.0213 Acc: 0.9815
+  val   Loss: 0.3063 Acc: 0.9425
+
+Epoch 25/30
+----------------------------------------
+  train Loss: 0.0310 Acc: 0.9766
+  val   Loss: 0.2992 Acc: 0.9483
+
+Epoch 26/30
+----------------------------------------
+  train Loss: 0.0194 Acc: 0.9815
+  val   Loss: 0.2999 Acc: 0.9425
+
+Epoch 27/30
+----------------------------------------
+  train Loss: 0.0376 Acc: 0.9766
+  val   Loss: 0.3001 Acc: 0.9425
+
+Epoch 28/30
+----------------------------------------
+  train Loss: 0.0244 Acc: 0.9791
+  val   Loss: 0.3038 Acc: 0.9425
+
+Epoch 29/30
+----------------------------------------
+  train Loss: 0.0365 Acc: 0.9729
+  val   Loss: 0.2970 Acc: 0.9483
+
+Epoch 30/30
+----------------------------------------
+  train Loss: 0.0234 Acc: 0.9803
+  val   Loss: 0.2992 Acc: 0.9483
+
+[SELESAI] Ablasi-Seragam 20% seed=42 - Best Val Acc: 0.9483
+[INFO] Checkpoint disimpan: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\ablasi_seragam_20pct_seed42.pth
+[INFO] Inferensi: median=22.92 ms (rata-rata=23.25 +/- 1.42 ms, 300 runs, 30 warmup, 1 thread)
+
+============================================================
+HASIL EVALUASI
+============================================================
+  Akurasi      : 0.9483 (94.83%)
+  Precision    : 0.9487
+  Recall       : 0.9483
+  F1-Score     : 0.9480
+  Parameter    : 1,874,851
+  Ukuran (MB)  : 7.26
+  FLOPs        : 270.837 M
+  Inferensi    : 22.92 ms (median, std=1.42, n=300)
+============================================================
+
+Classification Report:
+                     precision    recall  f1-score   support
+
+    Brown_Spot_Rice     0.9000    0.9000    0.9000        20
+   Common_Rust_Corn     1.0000    1.0000    1.0000        19
+Gray_Leaf_Spot_Corn     1.0000    1.0000    1.0000        20
+       Healthy_Corn     1.0000    1.0000    1.0000        19
+       Healthy_Rice     0.9048    1.0000    0.9500        19
+  Healthy_Sugarcane     0.8947    0.8947    0.8947        19
+    Leaf_Blast_Rice     0.9444    0.8500    0.8947        20
+   Mosaic_Sugarcane     0.8947    0.8947    0.8947        19
+     Rust_Sugarcane     1.0000    1.0000    1.0000        19
+
+           accuracy                         0.9483       174
+          macro avg     0.9487    0.9488    0.9482       174
+       weighted avg     0.9487    0.9483    0.9480       174
+
+D:\S2 UMAYAH\TESIS\Pra Penelitian 2\venv\Lib\site-packages\torch\utils\data\dataloader.py:1102: UserWarning: 'pin_memory' argument is set as true but no accelerator is found, then device pinned memory won't be used.
+  super().__init__(loader)
+[INFO] Inferensi: median=23.09 ms (rata-rata=23.23 +/- 0.51 ms, 300 runs, 30 warmup, 1 thread)
+
+============================================================
+HASIL EVALUASI
+============================================================
+  Akurasi      : 0.9371 (93.71%)
+  Precision    : 0.9449
+  Recall       : 0.9371
+  F1-Score     : 0.9377
+  Parameter    : 1,874,851
+  Ukuran (MB)  : 7.26
+  FLOPs        : 270.837 M
+  Inferensi    : 23.09 ms (median, std=0.51, n=300)
+============================================================
+
+Classification Report:
+                     precision    recall  f1-score   support
+
+    Brown_Spot_Rice     0.8182    0.9474    0.8780        19
+   Common_Rust_Corn     1.0000    1.0000    1.0000        19
+Gray_Leaf_Spot_Corn     0.9500    1.0000    0.9744        19
+       Healthy_Corn     1.0000    0.9000    0.9474        20
+       Healthy_Rice     0.9048    0.9500    0.9268        20
+  Healthy_Sugarcane     0.8333    1.0000    0.9091        20
+    Leaf_Blast_Rice     1.0000    0.8421    0.9143        19
+   Mosaic_Sugarcane     1.0000    0.8421    0.9143        19
+     Rust_Sugarcane     1.0000    0.9500    0.9744        20
+
+           accuracy                         0.9371       175
+          macro avg     0.9451    0.9368    0.9376       175
+       weighted avg     0.9449    0.9371    0.9377       175
+
+[HASIL] rasio=20% seed=42: val=94.83%  test=93.71%  (47.0 menit)
+[INFO] Hasil sementara disimpan: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\outputs\ablasi_bobot_seragam.json
+
+>>> Run 17/18 | rasio=20% seed=123 | Waktu berjalan: 675.1 menit
+[TRAIN] 812 gambar, 9 kelas, batch_size=32
+[VAL] 174 gambar, 9 kelas, batch_size=32
+[TEST] 175 gambar, 9 kelas, batch_size=32
+
+============================================================
+ABLASI-SERAGAM 20% seed=123 (bobot 1/3-1/3-1/3, mask identik di ketiga seed)
+============================================================
+[INFO] Training Ablasi-Seragam 20% seed=123 pada cpu, 30 epoch, lr=0.0001
+
+Epoch 1/30
+----------------------------------------
+D:\S2 UMAYAH\TESIS\Pra Penelitian 2\venv\Lib\site-packages\torch\utils\data\dataloader.py:1102: UserWarning: 'pin_memory' argument is set as true but no accelerator is found, then device pinned memory won't be used.
+  super().__init__(loader)
+  train Loss: 0.1139 Acc: 0.9433
+  val   Loss: 0.2995 Acc: 0.9195
+  >> Model terbaik diperbarui! Val Acc: 0.9195
+
+Epoch 2/30
+----------------------------------------
+  train Loss: 0.0800 Acc: 0.9643
+  val   Loss: 0.2721 Acc: 0.9368
+  >> Model terbaik diperbarui! Val Acc: 0.9368
+
+Epoch 3/30
+----------------------------------------
+  train Loss: 0.0655 Acc: 0.9692
+  val   Loss: 0.2570 Acc: 0.9425
+  >> Model terbaik diperbarui! Val Acc: 0.9425
+
+Epoch 4/30
+----------------------------------------
+  train Loss: 0.0552 Acc: 0.9667
+  val   Loss: 0.2583 Acc: 0.9425
+
+Epoch 5/30
+----------------------------------------
+  train Loss: 0.0509 Acc: 0.9704
+  val   Loss: 0.2911 Acc: 0.9368
+
+Epoch 6/30
+----------------------------------------
+  train Loss: 0.0542 Acc: 0.9680
+  val   Loss: 0.2777 Acc: 0.9138
+
+Epoch 7/30
+----------------------------------------
+  train Loss: 0.0403 Acc: 0.9741
+  val   Loss: 0.2826 Acc: 0.9310
+
+Epoch 8/30
+----------------------------------------
+  train Loss: 0.0409 Acc: 0.9692
+  val   Loss: 0.3557 Acc: 0.9195
+
+Epoch 9/30
+----------------------------------------
+  train Loss: 0.0450 Acc: 0.9704
+  val   Loss: 0.3274 Acc: 0.9253
+
+Epoch 10/30
+----------------------------------------
+  train Loss: 0.0474 Acc: 0.9680
+  val   Loss: 0.3590 Acc: 0.9310
+
+Epoch 11/30
+----------------------------------------
+  train Loss: 0.0474 Acc: 0.9704
+  val   Loss: 0.3526 Acc: 0.9310
+
+Epoch 12/30
+----------------------------------------
+  train Loss: 0.0326 Acc: 0.9766
+  val   Loss: 0.3519 Acc: 0.9310
+
+Epoch 13/30
+----------------------------------------
+  train Loss: 0.0233 Acc: 0.9803
+  val   Loss: 0.3405 Acc: 0.9310
+
+Epoch 14/30
+----------------------------------------
+  train Loss: 0.0352 Acc: 0.9717
+  val   Loss: 0.3339 Acc: 0.9253
+
+Epoch 15/30
+----------------------------------------
+  train Loss: 0.0264 Acc: 0.9766
+  val   Loss: 0.3444 Acc: 0.9310
+
+Epoch 16/30
+----------------------------------------
+  train Loss: 0.0417 Acc: 0.9741
+  val   Loss: 0.3329 Acc: 0.9368
+
+Epoch 17/30
+----------------------------------------
+  train Loss: 0.0187 Acc: 0.9803
+  val   Loss: 0.3391 Acc: 0.9368
+
+Epoch 18/30
+----------------------------------------
+  train Loss: 0.0217 Acc: 0.9803
+  val   Loss: 0.3316 Acc: 0.9425
+
+Epoch 19/30
+----------------------------------------
+  train Loss: 0.0174 Acc: 0.9815
+  val   Loss: 0.3312 Acc: 0.9310
+
+Epoch 20/30
+----------------------------------------
+  train Loss: 0.0339 Acc: 0.9729
+  val   Loss: 0.3467 Acc: 0.9310
+
+Epoch 21/30
+----------------------------------------
+  train Loss: 0.0220 Acc: 0.9803
+  val   Loss: 0.3374 Acc: 0.9310
+
+Epoch 22/30
+----------------------------------------
+  train Loss: 0.0370 Acc: 0.9766
+  val   Loss: 0.3371 Acc: 0.9425
+
+Epoch 23/30
+----------------------------------------
+  train Loss: 0.0269 Acc: 0.9766
+  val   Loss: 0.3377 Acc: 0.9310
+
+Epoch 24/30
+----------------------------------------
+  train Loss: 0.0346 Acc: 0.9741
+  val   Loss: 0.3293 Acc: 0.9425
+
+Epoch 25/30
+----------------------------------------
+  train Loss: 0.0245 Acc: 0.9791
+  val   Loss: 0.3274 Acc: 0.9425
+
+Epoch 26/30
+----------------------------------------
+  train Loss: 0.0264 Acc: 0.9791
+  val   Loss: 0.3419 Acc: 0.9310
+
+Epoch 27/30
+----------------------------------------
+  train Loss: 0.0233 Acc: 0.9778
+  val   Loss: 0.3277 Acc: 0.9310
+
+Epoch 28/30
+----------------------------------------
+  train Loss: 0.0195 Acc: 0.9828
+  val   Loss: 0.3263 Acc: 0.9425
+
+Epoch 29/30
+----------------------------------------
+  train Loss: 0.0241 Acc: 0.9803
+  val   Loss: 0.3300 Acc: 0.9253
+
+Epoch 30/30
+----------------------------------------
+  train Loss: 0.0266 Acc: 0.9791
+  val   Loss: 0.3360 Acc: 0.9310
+
+[SELESAI] Ablasi-Seragam 20% seed=123 - Best Val Acc: 0.9425
+[INFO] Checkpoint disimpan: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\ablasi_seragam_20pct_seed123.pth
+[INFO] Inferensi: median=23.58 ms (rata-rata=23.92 +/- 1.95 ms, 300 runs, 30 warmup, 1 thread)
+
+============================================================
+HASIL EVALUASI
+============================================================
+  Akurasi      : 0.9425 (94.25%)
+  Precision    : 0.9432
+  Recall       : 0.9425
+  F1-Score     : 0.9418
+  Parameter    : 1,874,851
+  Ukuran (MB)  : 7.26
+  FLOPs        : 270.837 M
+  Inferensi    : 23.58 ms (median, std=1.95, n=300)
+============================================================
+
+Classification Report:
+                     precision    recall  f1-score   support
+
+    Brown_Spot_Rice     0.8182    0.9000    0.8571        20
+   Common_Rust_Corn     1.0000    1.0000    1.0000        19
+Gray_Leaf_Spot_Corn     1.0000    0.9500    0.9744        20
+       Healthy_Corn     1.0000    1.0000    1.0000        19
+       Healthy_Rice     0.9500    1.0000    0.9744        19
+  Healthy_Sugarcane     0.9474    0.9474    0.9474        19
+    Leaf_Blast_Rice     0.8824    0.7500    0.8108        20
+   Mosaic_Sugarcane     0.9474    0.9474    0.9474        19
+     Rust_Sugarcane     0.9500    1.0000    0.9744        19
+
+           accuracy                         0.9425       174
+          macro avg     0.9439    0.9439    0.9429       174
+       weighted avg     0.9432    0.9425    0.9418       174
+
+D:\S2 UMAYAH\TESIS\Pra Penelitian 2\venv\Lib\site-packages\torch\utils\data\dataloader.py:1102: UserWarning: 'pin_memory' argument is set as true but no accelerator is found, then device pinned memory won't be used.
+  super().__init__(loader)
+[INFO] Inferensi: median=23.45 ms (rata-rata=23.88 +/- 1.63 ms, 300 runs, 30 warmup, 1 thread)
+
+============================================================
+HASIL EVALUASI
+============================================================
+  Akurasi      : 0.9371 (93.71%)
+  Precision    : 0.9407
+  Recall       : 0.9371
+  F1-Score     : 0.9372
+  Parameter    : 1,874,851
+  Ukuran (MB)  : 7.26
+  FLOPs        : 270.837 M
+  Inferensi    : 23.45 ms (median, std=1.63, n=300)
+============================================================
+
+Classification Report:
+                     precision    recall  f1-score   support
+
+    Brown_Spot_Rice     0.7619    0.8421    0.8000        19
+   Common_Rust_Corn     0.9500    1.0000    0.9744        19
+Gray_Leaf_Spot_Corn     1.0000    1.0000    1.0000        19
+       Healthy_Corn     1.0000    1.0000    1.0000        20
+       Healthy_Rice     0.9048    0.9500    0.9268        20
+  Healthy_Sugarcane     0.9091    1.0000    0.9524        20
+    Leaf_Blast_Rice     0.9375    0.7895    0.8571        19
+   Mosaic_Sugarcane     1.0000    0.8947    0.9444        19
+     Rust_Sugarcane     1.0000    0.9500    0.9744        20
+
+           accuracy                         0.9371       175
+          macro avg     0.9404    0.9363    0.9366       175
+       weighted avg     0.9407    0.9371    0.9372       175
+
+[HASIL] rasio=20% seed=123: val=94.25%  test=93.71%  (47.3 menit)
+[INFO] Hasil sementara disimpan: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\outputs\ablasi_bobot_seragam.json
+
+>>> Run 18/18 | rasio=20% seed=2024 | Waktu berjalan: 723.3 menit
+[TRAIN] 812 gambar, 9 kelas, batch_size=32
+[VAL] 174 gambar, 9 kelas, batch_size=32
+[TEST] 175 gambar, 9 kelas, batch_size=32
+
+============================================================
+ABLASI-SERAGAM 20% seed=2024 (bobot 1/3-1/3-1/3, mask identik di ketiga seed)
+============================================================
+[INFO] Training Ablasi-Seragam 20% seed=2024 pada cpu, 30 epoch, lr=0.0001
+
+Epoch 1/30
+----------------------------------------
+D:\S2 UMAYAH\TESIS\Pra Penelitian 2\venv\Lib\site-packages\torch\utils\data\dataloader.py:1102: UserWarning: 'pin_memory' argument is set as true but no accelerator is found, then device pinned memory won't be used.
+  super().__init__(loader)
+  train Loss: 0.1096 Acc: 0.9495
+  val   Loss: 0.2875 Acc: 0.9253
+  >> Model terbaik diperbarui! Val Acc: 0.9253
+
+Epoch 2/30
+----------------------------------------
+  train Loss: 0.0508 Acc: 0.9643
+  val   Loss: 0.2861 Acc: 0.9138
+
+Epoch 3/30
+----------------------------------------
+  train Loss: 0.0660 Acc: 0.9631
+  val   Loss: 0.3209 Acc: 0.9195
+
+Epoch 4/30
+----------------------------------------
+  train Loss: 0.0752 Acc: 0.9643
+  val   Loss: 0.3015 Acc: 0.9310
+  >> Model terbaik diperbarui! Val Acc: 0.9310
+
+Epoch 5/30
+----------------------------------------
+  train Loss: 0.0612 Acc: 0.9606
+  val   Loss: 0.3387 Acc: 0.9195
+
+Epoch 6/30
+----------------------------------------
+  train Loss: 0.0582 Acc: 0.9631
+  val   Loss: 0.3023 Acc: 0.9368
+  >> Model terbaik diperbarui! Val Acc: 0.9368
+
+Epoch 7/30
+----------------------------------------
+  train Loss: 0.0486 Acc: 0.9729
+  val   Loss: 0.2651 Acc: 0.9310
+
+Epoch 8/30
+----------------------------------------
+  train Loss: 0.0544 Acc: 0.9655
+  val   Loss: 0.2700 Acc: 0.9253
+
+Epoch 9/30
+----------------------------------------
+  train Loss: 0.0473 Acc: 0.9655
+  val   Loss: 0.3227 Acc: 0.9253
+
+Epoch 10/30
+----------------------------------------
+  train Loss: 0.0304 Acc: 0.9766
+  val   Loss: 0.3412 Acc: 0.9253
+
+Epoch 11/30
+----------------------------------------
+  train Loss: 0.0276 Acc: 0.9791
+  val   Loss: 0.3425 Acc: 0.9195
+
+Epoch 12/30
+----------------------------------------
+  train Loss: 0.0373 Acc: 0.9717
+  val   Loss: 0.3273 Acc: 0.9253
+
+Epoch 13/30
+----------------------------------------
+  train Loss: 0.0373 Acc: 0.9717
+  val   Loss: 0.3411 Acc: 0.9253
+
+Epoch 14/30
+----------------------------------------
+  train Loss: 0.0304 Acc: 0.9754
+  val   Loss: 0.3433 Acc: 0.9253
+
+Epoch 15/30
+----------------------------------------
+  train Loss: 0.0242 Acc: 0.9803
+  val   Loss: 0.3200 Acc: 0.9310
+
+Epoch 16/30
+----------------------------------------
+  train Loss: 0.0192 Acc: 0.9828
+  val   Loss: 0.3196 Acc: 0.9253
+
+Epoch 17/30
+----------------------------------------
+  train Loss: 0.0272 Acc: 0.9791
+  val   Loss: 0.3161 Acc: 0.9253
+
+Epoch 18/30
+----------------------------------------
+  train Loss: 0.0358 Acc: 0.9766
+  val   Loss: 0.3078 Acc: 0.9253
+
+Epoch 19/30
+----------------------------------------
+  train Loss: 0.0209 Acc: 0.9815
+  val   Loss: 0.3196 Acc: 0.9253
+
+Epoch 20/30
+----------------------------------------
+  train Loss: 0.0277 Acc: 0.9791
+  val   Loss: 0.3258 Acc: 0.9253
+
+Epoch 21/30
+----------------------------------------
+  train Loss: 0.0172 Acc: 0.9815
+  val   Loss: 0.3387 Acc: 0.9253
+
+Epoch 22/30
+----------------------------------------
+  train Loss: 0.0253 Acc: 0.9778
+  val   Loss: 0.3434 Acc: 0.9253
+
+Epoch 23/30
+----------------------------------------
+  train Loss: 0.0238 Acc: 0.9791
+  val   Loss: 0.3319 Acc: 0.9195
+
+Epoch 24/30
+----------------------------------------
+  train Loss: 0.0195 Acc: 0.9828
+  val   Loss: 0.3260 Acc: 0.9253
+
+Epoch 25/30
+----------------------------------------
+  train Loss: 0.0262 Acc: 0.9791
+  val   Loss: 0.3400 Acc: 0.9253
+
+Epoch 26/30
+----------------------------------------
+  train Loss: 0.0291 Acc: 0.9766
+  val   Loss: 0.3360 Acc: 0.9253
+
+Epoch 27/30
+----------------------------------------
+  train Loss: 0.0208 Acc: 0.9803
+  val   Loss: 0.3378 Acc: 0.9195
+
+Epoch 28/30
+----------------------------------------
+  train Loss: 0.0278 Acc: 0.9754
+  val   Loss: 0.3285 Acc: 0.9253
+
+Epoch 29/30
+----------------------------------------
+  train Loss: 0.0241 Acc: 0.9803
+  val   Loss: 0.3266 Acc: 0.9253
+
+Epoch 30/30
+----------------------------------------
+  train Loss: 0.0230 Acc: 0.9803
+  val   Loss: 0.3219 Acc: 0.9253
+
+[SELESAI] Ablasi-Seragam 20% seed=2024 - Best Val Acc: 0.9368
+[INFO] Checkpoint disimpan: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\ablasi_seragam_20pct_seed2024.pth
+[INFO] Inferensi: median=23.23 ms (rata-rata=23.39 +/- 0.60 ms, 300 runs, 30 warmup, 1 thread)
+
+============================================================
+HASIL EVALUASI
+============================================================
+  Akurasi      : 0.9368 (93.68%)
+  Precision    : 0.9417
+  Recall       : 0.9368
+  F1-Score     : 0.9360
+  Parameter    : 1,874,851
+  Ukuran (MB)  : 7.26
+  FLOPs        : 270.837 M
+  Inferensi    : 23.23 ms (median, std=0.60, n=300)
+============================================================
+
+Classification Report:
+                     precision    recall  f1-score   support
+
+    Brown_Spot_Rice     0.7600    0.9500    0.8444        20
+   Common_Rust_Corn     1.0000    1.0000    1.0000        19
+Gray_Leaf_Spot_Corn     1.0000    1.0000    1.0000        20
+       Healthy_Corn     1.0000    1.0000    1.0000        19
+       Healthy_Rice     0.9500    1.0000    0.9744        19
+  Healthy_Sugarcane     0.9444    0.8947    0.9189        19
+    Leaf_Blast_Rice     0.9333    0.7000    0.8000        20
+   Mosaic_Sugarcane     0.8947    0.8947    0.8947        19
+     Rust_Sugarcane     1.0000    1.0000    1.0000        19
+
+           accuracy                         0.9368       174
+          macro avg     0.9425    0.9377    0.9369       174
+       weighted avg     0.9417    0.9368    0.9360       174
+
+D:\S2 UMAYAH\TESIS\Pra Penelitian 2\venv\Lib\site-packages\torch\utils\data\dataloader.py:1102: UserWarning: 'pin_memory' argument is set as true but no accelerator is found, then device pinned memory won't be used.
+  super().__init__(loader)
+[INFO] Inferensi: median=23.26 ms (rata-rata=23.57 +/- 1.25 ms, 300 runs, 30 warmup, 1 thread)
+
+============================================================
+HASIL EVALUASI
+============================================================
+  Akurasi      : 0.9543 (95.43%)
+  Precision    : 0.9598
+  Recall       : 0.9543
+  F1-Score     : 0.9546
+  Parameter    : 1,874,851
+  Ukuran (MB)  : 7.26
+  FLOPs        : 270.837 M
+  Inferensi    : 23.26 ms (median, std=1.25, n=300)
+============================================================
+
+Classification Report:
+                     precision    recall  f1-score   support
+
+    Brown_Spot_Rice     0.7826    0.9474    0.8571        19
+   Common_Rust_Corn     1.0000    1.0000    1.0000        19
+Gray_Leaf_Spot_Corn     1.0000    0.9474    0.9730        19
+       Healthy_Corn     0.9524    1.0000    0.9756        20
+       Healthy_Rice     0.9500    0.9500    0.9500        20
+  Healthy_Sugarcane     0.9524    1.0000    0.9756        20
+    Leaf_Blast_Rice     1.0000    0.7895    0.8824        19
+   Mosaic_Sugarcane     1.0000    0.9474    0.9730        19
+     Rust_Sugarcane     1.0000    1.0000    1.0000        20
+
+           accuracy                         0.9543       175
+          macro avg     0.9597    0.9535    0.9541       175
+       weighted avg     0.9598    0.9543    0.9546       175
+
+[HASIL] rasio=20% seed=2024: val=93.68%  test=95.43%  (47.1 menit)
+[INFO] Hasil sementara disimpan: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\outputs\ablasi_bobot_seragam.json
+
+==============================================================================
+RINGKASAN ABLASI BOBOT SERAGAM
+==============================================================================
+
+40%:
+  seed=42     val=93.10%  test=96.57%
+  seed=123    val=93.68%  test=94.86%
+  seed=2024   val=93.10%  test=96.00%
+  Test: mean=95.81%  std(ddof=1)=0.87%  (n=3)
+
+70%:
+  seed=42     val=83.33%  test=87.43%
+  seed=123    val=85.63%  test=84.57%
+  seed=2024   val=86.21%  test=86.29%
+  Test: mean=86.10%  std(ddof=1)=1.44%  (n=3)
+
+60%:
+  seed=42     val=87.93%  test=90.86%
+  seed=123    val=87.36%  test=87.43%
+  seed=2024   val=87.93%  test=88.57%
+  Test: mean=88.95%  std(ddof=1)=1.75%  (n=3)
+
+50%:
+  seed=42     val=91.95%  test=93.71%
+  seed=123    val=91.38%  test=93.71%
+  seed=2024   val=92.53%  test=95.43%
+  Test: mean=94.29%  std(ddof=1)=0.99%  (n=3)
+
+30%:
+  seed=42     val=93.68%  test=93.14%
+  seed=123    val=94.83%  test=96.57%
+  seed=2024   val=94.83%  test=96.57%
+  Test: mean=95.43%  std(ddof=1)=1.98%  (n=3)
+
+20%:
+  seed=42     val=94.83%  test=93.71%
+  seed=123    val=94.25%  test=93.71%
+  seed=2024   val=93.68%  test=95.43%
+  Test: mean=94.29%  std(ddof=1)=0.99%  (n=3)
+==============================================================================
+
+[SELESAI] Hasil: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\outputs\ablasi_bobot_seragam.json
