@@ -1,0 +1,30 @@
+============================================================================================
+UJI HIPOTESIS VERSI TABEL 11 PROPOSAL, HOLD-OUT 5 SEED (definisi poin 13-15, seed menggantikan fold)
+============================================================================================
+
+H1: |mean Per-rasio - mean kriteria tunggal terbaik| <= batas, diterima bila >= 5 dari 7 rasio
+  rasio terbaik                     PR  terbaik  selisih  batas gab  dalam  batas pas  dalam
+    10% L1+GM-Ekspansi           95.09    95.09    +0.00       0.92   True       0.99   True
+        seri terbaik: L1 batas gab 1.16 pas 1.34; GM-Ekspansi batas gab 0.92 pas 0.99 -> dipakai GM-Ekspansi
+    20% Entropi                  96.34    95.66    +0.69       1.63   True       1.59   True
+    30% L1                       95.77    95.31    +0.46       1.94   True       1.95   True
+    40% L1                       95.54    94.63    +0.91       1.40   True       1.11   True
+    50% L1                       92.91    93.60    -0.69       1.51   True       1.78   True
+    60% Entropi                  89.14    91.89    -2.74       1.24  False       1.10  False
+    70% Entropi                  88.23    85.26    +2.97       1.46  False       0.94  False
+  Di dalam batas gabungan (UTAMA)       : 5/7 rasio -> H1 DITERIMA
+  Di dalam batas berpasangan (PELENGKAP): 5/7 rasio -> H1 DITERIMA
+
+H2: (a) std ketujuh titik kurva Per-rasio paling kecil, (b) titik terendah tidak lebih rendah dari setiap kriteria tunggal
+  L1           std kurva 5.6243 | titik terendah 80.46 (rasio 70%)
+  GM-Ekspansi  std kurva 4.5132 | titik terendah 83.66 (rasio 70%)
+  Entropi      std kurva 3.4824 | titik terendah 85.26 (rasio 70%)
+  Per-rasio    std kurva 3.3351 | titik terendah 88.23 (rasio 70%)
+  (a) std Per-rasio paling kecil: True
+  (b) titik terendah Per-rasio >= setiap kriteria tunggal: True
+  H2 DITERIMA
+
+TAMBAHAN: Per-rasio terburuk (seri dihitung terburuk) di 1 dari 35 sel (5 seed x 7 rasio)
+  seed 7 rasio 10%: benar /175 L1 168, GM 166, Entropi 168, Per-rasio 165
+
+[SELESAI] D:\S2 UMAYAH\TESIS\Pra Penelitian 2\outputs\uji_hipotesis_tabel11_holdout.json

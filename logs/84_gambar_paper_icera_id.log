@@ -1,0 +1,9 @@
+eq1: $s_{L1}(c)=\Vert \mathbf{K}_c \Vert_1\ .$
+eq2: $s_{GM}(c)=\sum_{j=1}^{C}\Vert \mathbf{F}_c-\mathbf{F}_j \Vert_2$
+eq3: $s_{H}(c)=-\sum_{b=1}^{256} p_b \log_2 p_b\ .$
+eq4: $I_r(c)=\sum_{k=1}^{3} w_k(r)\,\tilde{s}_k(c),\quad\quad \sum_{k=1}^{3} w_k(r)=1\ .$
+eq5: $d_k(r)=A_k(r)-\min_{j} A_j(r)+\varepsilon\ ,$
+eq6: $w_k(r)=\dfrac{d_k(r)}{\sum_{j=1}^{3} d_j(r)}\ .$
+fig_icera_method_id.png ditulis
+fig_icera_cv_accuracy_id.png ditulis (kontrol 93,66 +/- 1,69)
+[SELESAI] 6 persamaan, 2 gambar

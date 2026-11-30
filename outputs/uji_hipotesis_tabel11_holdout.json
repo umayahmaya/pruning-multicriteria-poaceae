@@ -1,0 +1,280 @@
+{
+  "deskripsi": "Uji H1/H2 versi Tabel 11 proposal pada hold-out 5 seed. Definisi CLAUDE.md poin 13-15, seed menggantikan fold.",
+  "dihitung": "2026-11-22T20:02:23",
+  "sumber": "outputs/agregat_lima_seed.json",
+  "H1": {
+    "per_rasio": {
+      "10%": {
+        "terbaik": [
+          "l1",
+          "gm"
+        ],
+        "kriteria_dipakai": "gm",
+        "mean_per_rasio": 95.08571428571429,
+        "mean_terbaik": 95.08571428571429,
+        "selisih_pp": 0.0,
+        "arah": "sama",
+        "batas_gabungan_pp": 0.9214008855198371,
+        "di_dalam_batas_gabungan": true,
+        "batas_berpasangan_pp": 0.9897433186107917,
+        "di_dalam_batas_berpasangan": true,
+        "kandidat_seri": [
+          {
+            "kriteria": "l1",
+            "std_terbaik": 0.9561828874675115,
+            "std_per_rasio": 0.6515288143423665,
+            "batas_gabungan": 1.1570546703609461,
+            "batas_berpasangan": 1.3401187885209795,
+            "selisih_per_seed": [
+              -1.1428571428571388,
+              0.5714285714285694,
+              1.1428571428571388,
+              -1.7142857142857224,
+              1.1428571428571388
+            ]
+          },
+          {
+            "kriteria": "gm",
+            "std_terbaik": 0.6515288143423666,
+            "std_per_rasio": 0.6515288143423665,
+            "batas_gabungan": 0.9214008855198371,
+            "batas_berpasangan": 0.9897433186107917,
+            "selisih_per_seed": [
+              -0.5714285714285694,
+              -0.5714285714285694,
+              1.7142857142857224,
+              -0.5714285714285836,
+              0.0
+            ]
+          }
+        ]
+      },
+      "20%": {
+        "terbaik": [
+          "entropy"
+        ],
+        "kriteria_dipakai": "entropy",
+        "mean_per_rasio": 96.34285714285713,
+        "mean_terbaik": 95.65714285714286,
+        "selisih_pp": 0.6857142857142691,
+        "arah": "lebih tinggi",
+        "batas_gabungan_pp": 1.6263142252294465,
+        "di_dalam_batas_gabungan": true,
+        "batas_berpasangan_pp": 1.5856499343441781,
+        "di_dalam_batas_berpasangan": true,
+        "kandidat_seri": [
+          {
+            "kriteria": "entropy",
+            "std_terbaik": 1.3155273637967198,
+            "std_per_rasio": 0.9561828874675116,
+            "batas_gabungan": 1.6263142252294465,
+            "batas_berpasangan": 1.5856499343441781,
+            "selisih_per_seed": [
+              0.5714285714285694,
+              -0.5714285714285694,
+              0.0,
+              0.0,
+              3.4285714285714164
+            ]
+          }
+        ]
+      },
+      "30%": {
+        "terbaik": [
+          "l1"
+        ],
+        "kriteria_dipakai": "l1",
+        "mean_per_rasio": 95.77142857142856,
+        "mean_terbaik": 95.31428571428572,
+        "selisih_pp": 0.4571428571428413,
+        "arah": "lebih tinggi",
+        "batas_gabungan_pp": 1.9378085666072176,
+        "di_dalam_batas_gabungan": true,
+        "batas_berpasangan_pp": 1.9545864430270918,
+        "di_dalam_batas_berpasangan": true,
+        "kandidat_seri": [
+          {
+            "kriteria": "l1",
+            "std_terbaik": 1.2388276222102128,
+            "std_per_rasio": 1.4901034069034635,
+            "batas_gabungan": 1.9378085666072176,
+            "batas_berpasangan": 1.9545864430270918,
+            "selisih_per_seed": [
+              2.857142857142847,
+              -0.5714285714285694,
+              1.1428571428571388,
+              1.1428571428571388,
+              -2.285714285714292
+            ]
+          }
+        ]
+      },
+      "40%": {
+        "terbaik": [
+          "l1"
+        ],
+        "kriteria_dipakai": "l1",
+        "mean_per_rasio": 95.54285714285714,
+        "mean_terbaik": 94.62857142857142,
+        "selisih_pp": 0.9142857142857252,
+        "arah": "lebih tinggi",
+        "batas_gabungan_pp": 1.399708424447527,
+        "di_dalam_batas_gabungan": true,
+        "batas_berpasangan_pp": 1.113919353692447,
+        "di_dalam_batas_berpasangan": true,
+        "kandidat_seri": [
+          {
+            "kriteria": "l1",
+            "std_terbaik": 0.866614336463034,
+            "std_per_rasio": 1.0991648035240729,
+            "batas_gabungan": 1.399708424447527,
+            "batas_berpasangan": 1.113919353692447,
+            "selisih_per_seed": [
+              0.0,
+              1.7142857142857224,
+              1.7142857142857082,
+              -0.5714285714285552,
+              1.7142857142857082
+            ]
+          }
+        ]
+      },
+      "50%": {
+        "terbaik": [
+          "l1"
+        ],
+        "kriteria_dipakai": "l1",
+        "mean_per_rasio": 92.91428571428571,
+        "mean_terbaik": 93.6,
+        "selisih_pp": -0.6857142857142833,
+        "arah": "lebih rendah",
+        "batas_gabungan_pp": 1.5118578920369057,
+        "di_dalam_batas_gabungan": true,
+        "batas_berpasangan_pp": 1.779704171702566,
+        "di_dalam_batas_berpasangan": true,
+        "kandidat_seri": [
+          {
+            "kriteria": "l1",
+            "std_terbaik": 0.7450517034517292,
+            "std_per_rasio": 1.315527363796722,
+            "batas_gabungan": 1.5118578920369057,
+            "batas_berpasangan": 1.779704171702566,
+            "selisih_per_seed": [
+              -2.857142857142861,
+              -1.1428571428571388,
+              1.1428571428571388,
+              1.142857142857153,
+              -1.7142857142857082
+            ]
+          }
+        ]
+      },
+      "60%": {
+        "terbaik": [
+          "entropy"
+        ],
+        "kriteria_dipakai": "entropy",
+        "mean_per_rasio": 89.14285714285714,
+        "mean_terbaik": 91.88571428571429,
+        "selisih_pp": -2.7428571428571473,
+        "arah": "lebih rendah",
+        "batas_gabungan_pp": 1.238827622210218,
+        "di_dalam_batas_gabungan": false,
+        "batas_berpasangan_pp": 1.0991648035240769,
+        "di_dalam_batas_berpasangan": false,
+        "kandidat_seri": [
+          {
+            "kriteria": "entropy",
+            "std_terbaik": 1.0991648035240789,
+            "std_per_rasio": 0.5714285714285694,
+            "batas_gabungan": 1.238827622210218,
+            "batas_berpasangan": 1.0991648035240769,
+            "selisih_per_seed": [
+              -3.4285714285714306,
+              -2.857142857142861,
+              -4.000000000000014,
+              -1.142857142857153,
+              -2.285714285714292
+            ]
+          }
+        ]
+      },
+      "70%": {
+        "terbaik": [
+          "entropy"
+        ],
+        "kriteria_dipakai": "entropy",
+        "mean_per_rasio": 88.22857142857143,
+        "mean_terbaik": 85.25714285714284,
+        "selisih_pp": 2.9714285714285893,
+        "arah": "lebih tinggi",
+        "batas_gabungan_pp": 1.4568627181693683,
+        "di_dalam_batas_gabungan": false,
+        "batas_berpasangan_pp": 0.9389529557231437,
+        "di_dalam_batas_berpasangan": false,
+        "kandidat_seri": [
+          {
+            "kriteria": "entropy",
+            "std_terbaik": 1.2388276222102201,
+            "std_per_rasio": 0.7666518779999252,
+            "batas_gabungan": 1.4568627181693683,
+            "batas_berpasangan": 0.9389529557231437,
+            "selisih_per_seed": [
+              2.2857142857142776,
+              4.571428571428569,
+              2.2857142857142776,
+              2.857142857142861,
+              2.857142857142861
+            ]
+          }
+        ]
+      }
+    },
+    "n_dalam_batas_gabungan": 5,
+    "n_dalam_batas_berpasangan": 5,
+    "diterima_batas_gabungan_utama": true,
+    "diterima_batas_berpasangan_pelengkap": true,
+    "syarat": ">= 5 dari 7 rasio"
+  },
+  "H2": {
+    "std_kurva_ddof1": {
+      "l1": 5.62432589633139,
+      "gm": 4.513166140338872,
+      "entropy": 3.4823894034470158,
+      "per_rasio": 3.335051063727154
+    },
+    "titik_terendah": {
+      "l1": 80.45714285714284,
+      "gm": 83.65714285714286,
+      "entropy": 85.25714285714284,
+      "per_rasio": 88.22857142857143
+    },
+    "rasio_titik_terendah": {
+      "l1": 70,
+      "gm": 70,
+      "entropy": 70,
+      "per_rasio": 70
+    },
+    "a_std_per_rasio_terkecil": true,
+    "a_seri_4_desimal": false,
+    "b_terendah_tidak_lebih_rendah": true,
+    "diterima": true
+  },
+  "sel_per_rasio_terburuk": {
+    "jumlah": 1,
+    "dari": 35,
+    "daftar": [
+      {
+        "seed": "7",
+        "rasio": 10,
+        "benar_per_metode": {
+          "l1": 168,
+          "gm": 166,
+          "entropy": 168,
+          "per_rasio": 165
+        },
+        "seri_dengan": []
+      }
+    ]
+  }
+}

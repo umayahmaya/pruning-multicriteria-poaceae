@@ -1,0 +1,31 @@
+============================================================================================
+UJI HIPOTESIS VERSI TABEL 11 PROPOSAL, CV 5 FOLD (definisi CLAUDE.md poin 12-15, commit dc84ef8)
+============================================================================================
+
+H1: |mean Per-rasio - mean kriteria tunggal terbaik| <= batas, diterima bila >= 5 dari 7 rasio
+  rasio terbaik             PR  terbaik  selisih  batas gab  dalam  batas pas  dalam
+    10% GM-Ekspansi      94.45    93.57    +0.88       2.74   True       0.88   True
+    20% GM-Ekspansi      94.01    93.92    +0.09       3.19   True       1.66   True
+    30% GM-Ekspansi      94.19    94.36    -0.18       2.28   True       1.48   True
+    40% GM-Ekspansi      92.95    93.66    -0.70       2.71   True       0.97   True
+    50% GM-Ekspansi      90.66    91.54    -0.88       3.16   True       0.99   True
+    60% GM-Ekspansi      86.87    88.37    -1.50       3.30   True       2.22   True
+    70% Entropi          85.20    84.49    +0.70       3.40   True       3.41   True
+  Di dalam batas gabungan (UTAMA)    : 7/7 rasio -> H1 DITERIMA
+  Di dalam batas berpasangan (PELENGKAP): 7/7 rasio -> H1 DITERIMA
+
+H2: (a) std ketujuh titik kurva Per-rasio paling kecil, (b) titik terendah tidak lebih rendah dari setiap kriteria tunggal
+  L1           std kurva 4.2756 | titik terendah 81.67 (rasio 70%)
+  GM-Ekspansi  std kurva 4.7620 | titik terendah 81.23 (rasio 70%)
+  Entropi      std kurva 3.3520 | titik terendah 84.49 (rasio 70%)
+  Per-rasio    std kurva 3.7742 | titik terendah 85.20 (rasio 70%)
+  (a) std Per-rasio paling kecil: False
+  (b) titik terendah Per-rasio >= setiap kriteria tunggal: True
+  H2 TIDAK DITERIMA
+
+TAMBAHAN: Per-rasio terburuk (seri dihitung terburuk) di 3 dari 35 sel (5 fold x 7 rasio)
+  fold 1 rasio 40%: benar /227 L1 209, GM 209, Entropi 207, Per-rasio 206
+  fold 2 rasio 50%: benar /227 L1 201, GM 201, Entropi 206, Per-rasio 199
+  fold 5 rasio 60%: benar /227 L1 197, GM 200, Entropi 193, Per-rasio 191
+
+[SELESAI] D:\S2 UMAYAH\TESIS\Pra Penelitian 2\outputs\cv\uji_hipotesis_tabel11_cv.json

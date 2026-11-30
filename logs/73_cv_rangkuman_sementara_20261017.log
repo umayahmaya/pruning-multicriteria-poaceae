@@ -1,0 +1,58 @@
+Unit selesai: 89/150 | fold lengkap: [1, 2]
+
+=== FOLD 1 (n_uji=227) baseline 93.83 kontrol 94.27
+rasio          L1        GM   Entropi Per-rasio   Val-sel   per-rasio terburuk di 4 kriteria?
+  10%       93.39     93.39     92.51     93.39     93.39   False
+  20%       91.63     93.83     91.63     92.07     93.83   False
+  30%       90.75     94.27     92.51     91.63     93.39   False
+  40%       92.07     92.07     91.19     90.75     92.07   True
+  50%       88.99     91.19     90.31     90.75     88.99   False
+  60%       89.87     88.99     86.34     88.11     88.11   False
+  70%       81.50     80.62     81.94     84.14     81.94   False
+   L1         slope -0.1463  mean10-70  89.74  worst-drop 12.78
+   GM         slope -0.1825  mean10-70  90.62  worst-drop 13.66
+   Entropi    slope -0.1589  mean10-70  89.49  worst-drop 12.33
+   Per-rasio  slope -0.1306  mean10-70  90.12  worst-drop 10.13
+   Val-sel    slope -0.1794  mean10-70  90.25  worst-drop 12.33
+
+=== FOLD 2 (n_uji=227) baseline 92.95 kontrol 93.83
+rasio          L1        GM   Entropi Per-rasio   Val-sel   per-rasio terburuk di 4 kriteria?
+  10%       93.39     95.15     93.39     95.59     93.39   False
+  20%       93.39     95.59     93.39     96.04     95.59   False
+  30%       92.07     95.59     91.19     95.59     91.19   False
+  40%       92.95     94.71     88.99     93.39     94.71   False
+  50%       88.55     88.55     90.75     87.67     88.55   True
+  60%       85.02     86.34     82.82     83.26     82.82   False
+  70%       81.06     81.94     86.78     82.82     86.78   False
+   L1         slope -0.2045  mean10-70  89.49  worst-drop 12.78
+   GM         slope -0.2329  mean10-70  91.13  worst-drop 11.89
+   Entropi    slope -0.1479  mean10-70  89.62  worst-drop 11.01
+   Per-rasio  slope -0.2565  mean10-70  90.62  worst-drop 11.01
+   Val-sel    slope -0.1715  mean10-70  90.43  worst-drop 11.01
+
+=== FOLD 3 (n_uji=227) baseline 95.15 kontrol 94.27
+rasio          L1        GM   Entropi Per-rasio   Val-sel   per-rasio terburuk di 4 kriteria?
+  10%       94.27     94.27     93.83     95.59     94.05   False
+  20%       94.27     95.15     93.83     95.15     94.27   False
+  30%       94.71     94.71     93.83     95.15     94.71   False
+  40%       91.63     93.39     92.07     92.95     91.85   False
+  50%       95.15     93.39     90.75     92.07     95.15   False
+  60%       88.11     89.87     89.87     88.55     88.11   False
+  70%       80.62     80.62     87.22         -     83.92   None
+
+=== RATA-RATA FOLD LENGKAP [1, 2]
+L1          93.39  92.51  91.41  92.51  88.77  87.44  81.28
+GM          94.27  94.71  94.93  93.39  89.87  87.67  81.28
+Entropi     92.95  92.51  91.85  90.09  90.53  84.58  84.36
+Per-rasio   94.49  94.05  93.61  92.07  89.21  85.68  83.48
+Val-sel     93.39  94.71  92.29  93.39  88.77  85.46  84.36
+Kontrol     94.05
+
+=== BOBOT PER FOLD (w_L1/w_GM/w_Ent) vs hold-out
+ 10% hold-out 0.33/0.33/0.33 | f1 0.44/0.28/0.28 | f2 0.24/0.24/0.52 | f3 0.38/0.24/0.38
+ 20% hold-out 0.28/0.28/0.44 | f1 0.31/0.55/0.14 | f2 0.30/0.51/0.19 | f3 0.51/0.19/0.30
+ 30% hold-out 0.45/0.33/0.21 | f1 0.19/0.41/0.41 | f2 0.16/0.33/0.51 | f3 0.46/0.37/0.17
+ 40% hold-out 0.54/0.33/0.12 | f1 0.21/0.58/0.21 | f2 0.16/0.60/0.24 | f3 0.42/0.16/0.42
+ 50% hold-out 0.47/0.47/0.07 | f1 0.55/0.31/0.14 | f2 0.19/0.62/0.19 | f3 0.45/0.33/0.21
+ 60% hold-out 0.17/0.56/0.27 | f1 0.44/0.11/0.44 | f2 0.08/0.39/0.53 | f3 0.45/0.33/0.21
+ 70% hold-out 0.09/0.38/0.53 | f1 0.14/0.39/0.47 | f2 0.33/0.09/0.58 | f3 0.07/0.46/0.46

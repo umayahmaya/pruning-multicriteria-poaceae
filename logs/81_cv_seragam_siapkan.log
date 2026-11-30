@@ -1,0 +1,491 @@
+[HOLD-OUT AWAL] 1468 berkas | hilang 0 | baru 0 | berubah 0 -> UTUH
+[CV LAMA] 156 berkas dicatat SHA-256 (manifest lama dan checkpoints/cv)
+[INFO] MobileNetV2 tanpa pretrained dimuat.
+[INFO] Classifier head diganti: 1280 -> 9 kelas
+[INFO] Checkpoint dimuat: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\cv\fold1\baseline_fold1.pth
+  Best Acc: 0.9655172413793104
+[TRAIN] 734 gambar, 9 kelas, batch_size=32
+[VAL] 174 gambar, 9 kelas, batch_size=32
+[TEST] 227 gambar, 9 kelas, batch_size=32
+[L1-Norm] Dihitung untuk 16 lapisan depthwise (skip t=1)
+[GM-Ekspansi] Dihitung untuk 16 lapisan (skip t=1)
+[Entropi] Dihitung untuk 16 lapisan menggunakan 180 gambar kalibrasi (20 per kelas x 9 kelas, seed=42)
+[WSM] Bobot: w1(L1)=0.3333, w2(kriteria 2: GM-Ekspansi, atau BN di formula lama)=0.3333, w3(H)=0.3333
+[WSM] Verifikasi: w1+w2+w3 = 1.0000
+[WSM] Skor gabungan dihitung untuk 16 lapisan
+[WSM] Bobot: w1(L1)=0.4405, w2(kriteria 2: GM-Ekspansi, atau BN di formula lama)=0.2797, w3(H)=0.2797
+[WSM] Verifikasi: w1+w2+w3 = 1.0000
+[WSM] Skor gabungan dihitung untuk 16 lapisan
+[Pruning] Rasio: 10%
+  Channel total  : 7104
+  Channel dipangkas: 705
+  Channel tersisa  : 6399
+[Pruning] Rasio: 10%
+  Channel total  : 7104
+  Channel dipangkas: 705
+  Channel tersisa  : 6399
+[REGRESI] fold1 10%: mask Per-rasio = CV lama: True | unik dan urut naik: True (margin informasi 5.3) | seragam vs Per-rasio: 83 channel ditukar
+[WSM] Bobot: w1(L1)=0.3061, w2(kriteria 2: GM-Ekspansi, atau BN di formula lama)=0.5516, w3(H)=0.1424
+[WSM] Verifikasi: w1+w2+w3 = 1.0000
+[WSM] Skor gabungan dihitung untuk 16 lapisan
+[Pruning] Rasio: 20%
+  Channel total  : 7104
+  Channel dipangkas: 1414
+  Channel tersisa  : 5690
+[Pruning] Rasio: 20%
+  Channel total  : 7104
+  Channel dipangkas: 1414
+  Channel tersisa  : 5690
+[REGRESI] fold1 20%: mask Per-rasio = CV lama: True | unik dan urut naik: True (margin informasi 57.1) | seragam vs Per-rasio: 476 channel ditukar
+[WSM] Bobot: w1(L1)=0.1887, w2(kriteria 2: GM-Ekspansi, atau BN di formula lama)=0.4056, w3(H)=0.4056
+[WSM] Verifikasi: w1+w2+w3 = 1.0000
+[WSM] Skor gabungan dihitung untuk 16 lapisan
+[Pruning] Rasio: 30%
+  Channel total  : 7104
+  Channel dipangkas: 2125
+  Channel tersisa  : 4979
+[Pruning] Rasio: 30%
+  Channel total  : 7104
+  Channel dipangkas: 2125
+  Channel tersisa  : 4979
+[REGRESI] fold1 30%: mask Per-rasio = CV lama: True | unik dan urut naik: True (margin informasi 14.5) | seragam vs Per-rasio: 194 channel ditukar
+[WSM] Bobot: w1(L1)=0.2117, w2(kriteria 2: GM-Ekspansi, atau BN di formula lama)=0.5766, w3(H)=0.2117
+[WSM] Verifikasi: w1+w2+w3 = 1.0000
+[WSM] Skor gabungan dihitung untuk 16 lapisan
+[Pruning] Rasio: 40%
+  Channel total  : 7104
+  Channel dipangkas: 2834
+  Channel tersisa  : 4270
+[Pruning] Rasio: 40%
+  Channel total  : 7104
+  Channel dipangkas: 2834
+  Channel tersisa  : 4270
+[REGRESI] fold1 40%: mask Per-rasio = CV lama: True | unik dan urut naik: True (margin informasi 27.4) | seragam vs Per-rasio: 530 channel ditukar
+[WSM] Bobot: w1(L1)=0.5516, w2(kriteria 2: GM-Ekspansi, atau BN di formula lama)=0.3061, w3(H)=0.1424
+[WSM] Verifikasi: w1+w2+w3 = 1.0000
+[WSM] Skor gabungan dihitung untuk 16 lapisan
+[Pruning] Rasio: 50%
+  Channel total  : 7104
+  Channel dipangkas: 3552
+  Channel tersisa  : 3552
+[Pruning] Rasio: 50%
+  Channel total  : 7104
+  Channel dipangkas: 3552
+  Channel tersisa  : 3552
+[REGRESI] fold1 50%: mask Per-rasio = CV lama: True | unik dan urut naik: True (margin informasi 23.2) | seragam vs Per-rasio: 781 channel ditukar
+[WSM] Bobot: w1(L1)=0.4428, w2(kriteria 2: GM-Ekspansi, atau BN di formula lama)=0.1143, w3(H)=0.4428
+[WSM] Verifikasi: w1+w2+w3 = 1.0000
+[WSM] Skor gabungan dihitung untuk 16 lapisan
+[Pruning] Rasio: 60%
+  Channel total  : 7104
+  Channel dipangkas: 4257
+  Channel tersisa  : 2847
+[Pruning] Rasio: 60%
+  Channel total  : 7104
+  Channel dipangkas: 4257
+  Channel tersisa  : 2847
+[REGRESI] fold1 60%: mask Per-rasio = CV lama: True | unik dan urut naik: True (margin informasi 16.5) | seragam vs Per-rasio: 294 channel ditukar
+[WSM] Bobot: w1(L1)=0.1424, w2(kriteria 2: GM-Ekspansi, atau BN di formula lama)=0.3879, w3(H)=0.4697
+[WSM] Verifikasi: w1+w2+w3 = 1.0000
+[WSM] Skor gabungan dihitung untuk 16 lapisan
+[Pruning] Rasio: 70%
+  Channel total  : 7104
+  Channel dipangkas: 4966
+  Channel tersisa  : 2138
+[Pruning] Rasio: 70%
+  Channel total  : 7104
+  Channel dipangkas: 4966
+  Channel tersisa  : 2138
+[REGRESI] fold1 70%: mask Per-rasio = CV lama: True | unik dan urut naik: True (margin informasi 16.5) | seragam vs Per-rasio: 303 channel ditukar
+[INFO] MobileNetV2 tanpa pretrained dimuat.
+[INFO] Classifier head diganti: 1280 -> 9 kelas
+[INFO] Checkpoint dimuat: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\cv\fold2\baseline_fold2.pth
+  Best Acc: 0.9425287356321839
+[TRAIN] 734 gambar, 9 kelas, batch_size=32
+[VAL] 174 gambar, 9 kelas, batch_size=32
+[TEST] 227 gambar, 9 kelas, batch_size=32
+[L1-Norm] Dihitung untuk 16 lapisan depthwise (skip t=1)
+[GM-Ekspansi] Dihitung untuk 16 lapisan (skip t=1)
+[Entropi] Dihitung untuk 16 lapisan menggunakan 180 gambar kalibrasi (20 per kelas x 9 kelas, seed=42)
+[WSM] Bobot: w1(L1)=0.3333, w2(kriteria 2: GM-Ekspansi, atau BN di formula lama)=0.3333, w3(H)=0.3333
+[WSM] Verifikasi: w1+w2+w3 = 1.0000
+[WSM] Skor gabungan dihitung untuk 16 lapisan
+[WSM] Bobot: w1(L1)=0.2410, w2(kriteria 2: GM-Ekspansi, atau BN di formula lama)=0.2410, w3(H)=0.5180
+[WSM] Verifikasi: w1+w2+w3 = 1.0000
+[WSM] Skor gabungan dihitung untuk 16 lapisan
+[Pruning] Rasio: 10%
+  Channel total  : 7104
+  Channel dipangkas: 705
+  Channel tersisa  : 6399
+[Pruning] Rasio: 10%
+  Channel total  : 7104
+  Channel dipangkas: 705
+  Channel tersisa  : 6399
+[REGRESI] fold2 10%: mask Per-rasio = CV lama: True | unik dan urut naik: True (margin informasi 23.3) | seragam vs Per-rasio: 109 channel ditukar
+[WSM] Bobot: w1(L1)=0.2972, w2(kriteria 2: GM-Ekspansi, atau BN di formula lama)=0.5141, w3(H)=0.1887
+[WSM] Verifikasi: w1+w2+w3 = 1.0000
+[WSM] Skor gabungan dihitung untuk 16 lapisan
+[Pruning] Rasio: 20%
+  Channel total  : 7104
+  Channel dipangkas: 1414
+  Channel tersisa  : 5690
+[Pruning] Rasio: 20%
+  Channel total  : 7104
+  Channel dipangkas: 1414
+  Channel tersisa  : 5690
+[REGRESI] fold2 20%: mask Per-rasio = CV lama: True | unik dan urut naik: True (margin informasi 2.6) | seragam vs Per-rasio: 366 channel ditukar
+[WSM] Bobot: w1(L1)=0.1551, w2(kriteria 2: GM-Ekspansi, atau BN di formula lama)=0.3333, w3(H)=0.5116
+[WSM] Verifikasi: w1+w2+w3 = 1.0000
+[WSM] Skor gabungan dihitung untuk 16 lapisan
+[Pruning] Rasio: 30%
+  Channel total  : 7104
+  Channel dipangkas: 2125
+  Channel tersisa  : 4979
+[Pruning] Rasio: 30%
+  Channel total  : 7104
+  Channel dipangkas: 2125
+  Channel tersisa  : 4979
+[REGRESI] fold2 30%: mask Per-rasio = CV lama: True | unik dan urut naik: True (margin informasi 20.9) | seragam vs Per-rasio: 262 channel ditukar
+[WSM] Bobot: w1(L1)=0.1551, w2(kriteria 2: GM-Ekspansi, atau BN di formula lama)=0.6007, w3(H)=0.2442
+[WSM] Verifikasi: w1+w2+w3 = 1.0000
+[WSM] Skor gabungan dihitung untuk 16 lapisan
+[Pruning] Rasio: 40%
+  Channel total  : 7104
+  Channel dipangkas: 2834
+  Channel tersisa  : 4270
+[Pruning] Rasio: 40%
+  Channel total  : 7104
+  Channel dipangkas: 2834
+  Channel tersisa  : 4270
+[REGRESI] fold2 40%: mask Per-rasio = CV lama: True | unik dan urut naik: True (margin informasi 11.9) | seragam vs Per-rasio: 534 channel ditukar
+[WSM] Bobot: w1(L1)=0.1887, w2(kriteria 2: GM-Ekspansi, atau BN di formula lama)=0.6226, w3(H)=0.1887
+[WSM] Verifikasi: w1+w2+w3 = 1.0000
+[WSM] Skor gabungan dihitung untuk 16 lapisan
+[Pruning] Rasio: 50%
+  Channel total  : 7104
+  Channel dipangkas: 3552
+  Channel tersisa  : 3552
+[Pruning] Rasio: 50%
+  Channel total  : 7104
+  Channel dipangkas: 3552
+  Channel tersisa  : 3552
+[REGRESI] fold2 50%: mask Per-rasio = CV lama: True | unik dan urut naik: True (margin informasi 15.3) | seragam vs Per-rasio: 716 channel ditukar
+[WSM] Bobot: w1(L1)=0.0783, w2(kriteria 2: GM-Ekspansi, atau BN di formula lama)=0.3933, w3(H)=0.5284
+[WSM] Verifikasi: w1+w2+w3 = 1.0000
+[WSM] Skor gabungan dihitung untuk 16 lapisan
+[Pruning] Rasio: 60%
+  Channel total  : 7104
+  Channel dipangkas: 4257
+  Channel tersisa  : 2847
+[Pruning] Rasio: 60%
+  Channel total  : 7104
+  Channel dipangkas: 4257
+  Channel tersisa  : 2847
+[REGRESI] fold2 60%: mask Per-rasio = CV lama: True | unik dan urut naik: True (margin informasi 23.2) | seragam vs Per-rasio: 372 channel ditukar
+[WSM] Bobot: w1(L1)=0.3333, w2(kriteria 2: GM-Ekspansi, atau BN di formula lama)=0.0861, w3(H)=0.5806
+[WSM] Verifikasi: w1+w2+w3 = 1.0000
+[WSM] Skor gabungan dihitung untuk 16 lapisan
+[Pruning] Rasio: 70%
+  Channel total  : 7104
+  Channel dipangkas: 4966
+  Channel tersisa  : 2138
+[Pruning] Rasio: 70%
+  Channel total  : 7104
+  Channel dipangkas: 4966
+  Channel tersisa  : 2138
+[REGRESI] fold2 70%: mask Per-rasio = CV lama: True | unik dan urut naik: True (margin informasi 17.3) | seragam vs Per-rasio: 359 channel ditukar
+[INFO] MobileNetV2 tanpa pretrained dimuat.
+[INFO] Classifier head diganti: 1280 -> 9 kelas
+[INFO] Checkpoint dimuat: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\cv\fold3\baseline_fold3.pth
+  Best Acc: 0.9597701149425287
+[TRAIN] 734 gambar, 9 kelas, batch_size=32
+[VAL] 174 gambar, 9 kelas, batch_size=32
+[TEST] 227 gambar, 9 kelas, batch_size=32
+[L1-Norm] Dihitung untuk 16 lapisan depthwise (skip t=1)
+[GM-Ekspansi] Dihitung untuk 16 lapisan (skip t=1)
+[Entropi] Dihitung untuk 16 lapisan menggunakan 180 gambar kalibrasi (20 per kelas x 9 kelas, seed=42)
+[WSM] Bobot: w1(L1)=0.3333, w2(kriteria 2: GM-Ekspansi, atau BN di formula lama)=0.3333, w3(H)=0.3333
+[WSM] Verifikasi: w1+w2+w3 = 1.0000
+[WSM] Skor gabungan dihitung untuk 16 lapisan
+[WSM] Bobot: w1(L1)=0.3795, w2(kriteria 2: GM-Ekspansi, atau BN di formula lama)=0.2410, w3(H)=0.3795
+[WSM] Verifikasi: w1+w2+w3 = 1.0000
+[WSM] Skor gabungan dihitung untuk 16 lapisan
+[Pruning] Rasio: 10%
+  Channel total  : 7104
+  Channel dipangkas: 705
+  Channel tersisa  : 6399
+[Pruning] Rasio: 10%
+  Channel total  : 7104
+  Channel dipangkas: 705
+  Channel tersisa  : 6399
+[REGRESI] fold3 10%: mask Per-rasio = CV lama: True | unik dan urut naik: True (margin informasi 4.8) | seragam vs Per-rasio: 69 channel ditukar
+[WSM] Bobot: w1(L1)=0.5141, w2(kriteria 2: GM-Ekspansi, atau BN di formula lama)=0.1887, w3(H)=0.2972
+[WSM] Verifikasi: w1+w2+w3 = 1.0000
+[WSM] Skor gabungan dihitung untuk 16 lapisan
+[Pruning] Rasio: 20%
+  Channel total  : 7104
+  Channel dipangkas: 1414
+  Channel tersisa  : 5690
+[Pruning] Rasio: 20%
+  Channel total  : 7104
+  Channel dipangkas: 1414
+  Channel tersisa  : 5690
+[REGRESI] fold3 20%: mask Per-rasio = CV lama: True | unik dan urut naik: True (margin informasi 8.1) | seragam vs Per-rasio: 254 channel ditukar
+[WSM] Bobot: w1(L1)=0.4638, w2(kriteria 2: GM-Ekspansi, atau BN di formula lama)=0.3659, w3(H)=0.1703
+[WSM] Verifikasi: w1+w2+w3 = 1.0000
+[WSM] Skor gabungan dihitung untuk 16 lapisan
+[Pruning] Rasio: 30%
+  Channel total  : 7104
+  Channel dipangkas: 2125
+  Channel tersisa  : 4979
+[Pruning] Rasio: 30%
+  Channel total  : 7104
+  Channel dipangkas: 2125
+  Channel tersisa  : 4979
+[REGRESI] fold3 30%: mask Per-rasio = CV lama: True | unik dan urut naik: True (margin informasi 17.7) | seragam vs Per-rasio: 383 channel ditukar
+[WSM] Bobot: w1(L1)=0.4225, w2(kriteria 2: GM-Ekspansi, atau BN di formula lama)=0.1551, w3(H)=0.4225
+[WSM] Verifikasi: w1+w2+w3 = 1.0000
+[WSM] Skor gabungan dihitung untuk 16 lapisan
+[Pruning] Rasio: 40%
+  Channel total  : 7104
+  Channel dipangkas: 2834
+  Channel tersisa  : 4270
+[Pruning] Rasio: 40%
+  Channel total  : 7104
+  Channel dipangkas: 2834
+  Channel tersisa  : 4270
+[REGRESI] fold3 40%: mask Per-rasio = CV lama: True | unik dan urut naik: True (margin informasi 16.4) | seragam vs Per-rasio: 288 channel ditukar
+[WSM] Bobot: w1(L1)=0.4550, w2(kriteria 2: GM-Ekspansi, atau BN di formula lama)=0.3333, w3(H)=0.2117
+[WSM] Verifikasi: w1+w2+w3 = 1.0000
+[WSM] Skor gabungan dihitung untuk 16 lapisan
+[Pruning] Rasio: 50%
+  Channel total  : 7104
+  Channel dipangkas: 3552
+  Channel tersisa  : 3552
+[Pruning] Rasio: 50%
+  Channel total  : 7104
+  Channel dipangkas: 3552
+  Channel tersisa  : 3552
+[REGRESI] fold3 50%: mask Per-rasio = CV lama: True | unik dan urut naik: True (margin informasi 25.0) | seragam vs Per-rasio: 398 channel ditukar
+[WSM] Bobot: w1(L1)=0.4550, w2(kriteria 2: GM-Ekspansi, atau BN di formula lama)=0.3333, w3(H)=0.2117
+[WSM] Verifikasi: w1+w2+w3 = 1.0000
+[WSM] Skor gabungan dihitung untuk 16 lapisan
+[Pruning] Rasio: 60%
+  Channel total  : 7104
+  Channel dipangkas: 4257
+  Channel tersisa  : 2847
+[Pruning] Rasio: 60%
+  Channel total  : 7104
+  Channel dipangkas: 4257
+  Channel tersisa  : 2847
+[REGRESI] fold3 60%: mask Per-rasio = CV lama: True | unik dan urut naik: True (margin informasi 28.6) | seragam vs Per-rasio: 444 channel ditukar
+[WSM] Bobot: w1(L1)=0.0749, w2(kriteria 2: GM-Ekspansi, atau BN di formula lama)=0.4625, w3(H)=0.4625
+[WSM] Verifikasi: w1+w2+w3 = 1.0000
+[WSM] Skor gabungan dihitung untuk 16 lapisan
+[Pruning] Rasio: 70%
+  Channel total  : 7104
+  Channel dipangkas: 4966
+  Channel tersisa  : 2138
+[Pruning] Rasio: 70%
+  Channel total  : 7104
+  Channel dipangkas: 4966
+  Channel tersisa  : 2138
+[REGRESI] fold3 70%: mask Per-rasio = CV lama: True | unik dan urut naik: True (margin informasi 19.6) | seragam vs Per-rasio: 322 channel ditukar
+[INFO] MobileNetV2 tanpa pretrained dimuat.
+[INFO] Classifier head diganti: 1280 -> 9 kelas
+[INFO] Checkpoint dimuat: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\cv\fold4\baseline_fold4.pth
+  Best Acc: 0.9540229885057471
+[TRAIN] 734 gambar, 9 kelas, batch_size=32
+[VAL] 174 gambar, 9 kelas, batch_size=32
+[TEST] 227 gambar, 9 kelas, batch_size=32
+[L1-Norm] Dihitung untuk 16 lapisan depthwise (skip t=1)
+[GM-Ekspansi] Dihitung untuk 16 lapisan (skip t=1)
+[Entropi] Dihitung untuk 16 lapisan menggunakan 180 gambar kalibrasi (20 per kelas x 9 kelas, seed=42)
+[WSM] Bobot: w1(L1)=0.3333, w2(kriteria 2: GM-Ekspansi, atau BN di formula lama)=0.3333, w3(H)=0.3333
+[WSM] Verifikasi: w1+w2+w3 = 1.0000
+[WSM] Skor gabungan dihitung untuk 16 lapisan
+[WSM] Bobot: w1(L1)=0.3333, w2(kriteria 2: GM-Ekspansi, atau BN di formula lama)=0.2117, w3(H)=0.4550
+[WSM] Verifikasi: w1+w2+w3 = 1.0000
+[WSM] Skor gabungan dihitung untuk 16 lapisan
+[Pruning] Rasio: 10%
+  Channel total  : 7104
+  Channel dipangkas: 705
+  Channel tersisa  : 6399
+[Pruning] Rasio: 10%
+  Channel total  : 7104
+  Channel dipangkas: 705
+  Channel tersisa  : 6399
+[REGRESI] fold4 10%: mask Per-rasio = CV lama: True | unik dan urut naik: True (margin informasi 4.2) | seragam vs Per-rasio: 97 channel ditukar
+[WSM] Bobot: w1(L1)=0.4550, w2(kriteria 2: GM-Ekspansi, atau BN di formula lama)=0.3333, w3(H)=0.2117
+[WSM] Verifikasi: w1+w2+w3 = 1.0000
+[WSM] Skor gabungan dihitung untuk 16 lapisan
+[Pruning] Rasio: 20%
+  Channel total  : 7104
+  Channel dipangkas: 1414
+  Channel tersisa  : 5690
+[Pruning] Rasio: 20%
+  Channel total  : 7104
+  Channel dipangkas: 1414
+  Channel tersisa  : 5690
+[REGRESI] fold4 20%: mask Per-rasio = CV lama: True | unik dan urut naik: True (margin informasi 17.4) | seragam vs Per-rasio: 210 channel ditukar
+[WSM] Bobot: w1(L1)=0.3795, w2(kriteria 2: GM-Ekspansi, atau BN di formula lama)=0.2410, w3(H)=0.3795
+[WSM] Verifikasi: w1+w2+w3 = 1.0000
+[WSM] Skor gabungan dihitung untuk 16 lapisan
+[Pruning] Rasio: 30%
+  Channel total  : 7104
+  Channel dipangkas: 2125
+  Channel tersisa  : 4979
+[Pruning] Rasio: 30%
+  Channel total  : 7104
+  Channel dipangkas: 2125
+  Channel tersisa  : 4979
+[REGRESI] fold4 30%: mask Per-rasio = CV lama: True | unik dan urut naik: True (margin informasi 18.3) | seragam vs Per-rasio: 157 channel ditukar
+[WSM] Bobot: w1(L1)=0.2797, w2(kriteria 2: GM-Ekspansi, atau BN di formula lama)=0.4405, w3(H)=0.2797
+[WSM] Verifikasi: w1+w2+w3 = 1.0000
+[WSM] Skor gabungan dihitung untuk 16 lapisan
+[Pruning] Rasio: 40%
+  Channel total  : 7104
+  Channel dipangkas: 2834
+  Channel tersisa  : 4270
+[Pruning] Rasio: 40%
+  Channel total  : 7104
+  Channel dipangkas: 2834
+  Channel tersisa  : 4270
+[REGRESI] fold4 40%: mask Per-rasio = CV lama: True | unik dan urut naik: True (margin informasi 16.8) | seragam vs Per-rasio: 232 channel ditukar
+[WSM] Bobot: w1(L1)=0.4405, w2(kriteria 2: GM-Ekspansi, atau BN di formula lama)=0.2797, w3(H)=0.2797
+[WSM] Verifikasi: w1+w2+w3 = 1.0000
+[WSM] Skor gabungan dihitung untuk 16 lapisan
+[Pruning] Rasio: 50%
+  Channel total  : 7104
+  Channel dipangkas: 3552
+  Channel tersisa  : 3552
+[Pruning] Rasio: 50%
+  Channel total  : 7104
+  Channel dipangkas: 3552
+  Channel tersisa  : 3552
+[REGRESI] fold4 50%: mask Per-rasio = CV lama: True | unik dan urut naik: True (margin informasi 22.5) | seragam vs Per-rasio: 219 channel ditukar
+[WSM] Bobot: w1(L1)=0.0955, w2(kriteria 2: GM-Ekspansi, atau BN di formula lama)=0.5346, w3(H)=0.3699
+[WSM] Verifikasi: w1+w2+w3 = 1.0000
+[WSM] Skor gabungan dihitung untuk 16 lapisan
+[Pruning] Rasio: 60%
+  Channel total  : 7104
+  Channel dipangkas: 4257
+  Channel tersisa  : 2847
+[Pruning] Rasio: 60%
+  Channel total  : 7104
+  Channel dipangkas: 4257
+  Channel tersisa  : 2847
+[REGRESI] fold4 60%: mask Per-rasio = CV lama: True | unik dan urut naik: True (margin informasi 17.1) | seragam vs Per-rasio: 330 channel ditukar
+[WSM] Bobot: w1(L1)=0.2630, w2(kriteria 2: GM-Ekspansi, atau BN di formula lama)=0.1224, w3(H)=0.6146
+[WSM] Verifikasi: w1+w2+w3 = 1.0000
+[WSM] Skor gabungan dihitung untuk 16 lapisan
+[Pruning] Rasio: 70%
+  Channel total  : 7104
+  Channel dipangkas: 4966
+  Channel tersisa  : 2138
+[Pruning] Rasio: 70%
+  Channel total  : 7104
+  Channel dipangkas: 4966
+  Channel tersisa  : 2138
+[REGRESI] fold4 70%: mask Per-rasio = CV lama: True | unik dan urut naik: True (margin informasi 15.5) | seragam vs Per-rasio: 396 channel ditukar
+[INFO] MobileNetV2 tanpa pretrained dimuat.
+[INFO] Classifier head diganti: 1280 -> 9 kelas
+[INFO] Checkpoint dimuat: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\cv\fold5\baseline_fold5.pth
+  Best Acc: 0.9655172413793104
+[TRAIN] 734 gambar, 9 kelas, batch_size=32
+[VAL] 174 gambar, 9 kelas, batch_size=32
+[TEST] 227 gambar, 9 kelas, batch_size=32
+[L1-Norm] Dihitung untuk 16 lapisan depthwise (skip t=1)
+[GM-Ekspansi] Dihitung untuk 16 lapisan (skip t=1)
+[Entropi] Dihitung untuk 16 lapisan menggunakan 180 gambar kalibrasi (20 per kelas x 9 kelas, seed=42)
+[WSM] Bobot: w1(L1)=0.3333, w2(kriteria 2: GM-Ekspansi, atau BN di formula lama)=0.3333, w3(H)=0.3333
+[WSM] Verifikasi: w1+w2+w3 = 1.0000
+[WSM] Skor gabungan dihitung untuk 16 lapisan
+[WSM] Bobot: w1(L1)=0.3795, w2(kriteria 2: GM-Ekspansi, atau BN di formula lama)=0.2410, w3(H)=0.3795
+[WSM] Verifikasi: w1+w2+w3 = 1.0000
+[WSM] Skor gabungan dihitung untuk 16 lapisan
+[Pruning] Rasio: 10%
+  Channel total  : 7104
+  Channel dipangkas: 705
+  Channel tersisa  : 6399
+[Pruning] Rasio: 10%
+  Channel total  : 7104
+  Channel dipangkas: 705
+  Channel tersisa  : 6399
+[REGRESI] fold5 10%: mask Per-rasio = CV lama: True | unik dan urut naik: True (margin informasi 4.8) | seragam vs Per-rasio: 81 channel ditukar
+[WSM] Bobot: w1(L1)=0.4056, w2(kriteria 2: GM-Ekspansi, atau BN di formula lama)=0.4056, w3(H)=0.1887
+[WSM] Verifikasi: w1+w2+w3 = 1.0000
+[WSM] Skor gabungan dihitung untuk 16 lapisan
+[Pruning] Rasio: 20%
+  Channel total  : 7104
+  Channel dipangkas: 1414
+  Channel tersisa  : 5690
+[Pruning] Rasio: 20%
+  Channel total  : 7104
+  Channel dipangkas: 1414
+  Channel tersisa  : 5690
+[REGRESI] fold5 20%: mask Per-rasio = CV lama: True | unik dan urut naik: True (margin informasi 16.0) | seragam vs Per-rasio: 258 channel ditukar
+[WSM] Bobot: w1(L1)=0.5141, w2(kriteria 2: GM-Ekspansi, atau BN di formula lama)=0.1887, w3(H)=0.2972
+[WSM] Verifikasi: w1+w2+w3 = 1.0000
+[WSM] Skor gabungan dihitung untuk 16 lapisan
+[Pruning] Rasio: 30%
+  Channel total  : 7104
+  Channel dipangkas: 2125
+  Channel tersisa  : 4979
+[Pruning] Rasio: 30%
+  Channel total  : 7104
+  Channel dipangkas: 2125
+  Channel tersisa  : 4979
+[REGRESI] fold5 30%: mask Per-rasio = CV lama: True | unik dan urut naik: True (margin informasi 18.3) | seragam vs Per-rasio: 336 channel ditukar
+[WSM] Bobot: w1(L1)=0.3795, w2(kriteria 2: GM-Ekspansi, atau BN di formula lama)=0.3795, w3(H)=0.2410
+[WSM] Verifikasi: w1+w2+w3 = 1.0000
+[WSM] Skor gabungan dihitung untuk 16 lapisan
+[Pruning] Rasio: 40%
+  Channel total  : 7104
+  Channel dipangkas: 2834
+  Channel tersisa  : 4270
+[Pruning] Rasio: 40%
+  Channel total  : 7104
+  Channel dipangkas: 2834
+  Channel tersisa  : 4270
+[REGRESI] fold5 40%: mask Per-rasio = CV lama: True | unik dan urut naik: True (margin informasi 17.6) | seragam vs Per-rasio: 223 channel ditukar
+[WSM] Bobot: w1(L1)=0.3795, w2(kriteria 2: GM-Ekspansi, atau BN di formula lama)=0.2410, w3(H)=0.3795
+[WSM] Verifikasi: w1+w2+w3 = 1.0000
+[WSM] Skor gabungan dihitung untuk 16 lapisan
+[Pruning] Rasio: 50%
+  Channel total  : 7104
+  Channel dipangkas: 3552
+  Channel tersisa  : 3552
+[Pruning] Rasio: 50%
+  Channel total  : 7104
+  Channel dipangkas: 3552
+  Channel tersisa  : 3552
+[REGRESI] fold5 50%: mask Per-rasio = CV lama: True | unik dan urut naik: True (margin informasi 14.5) | seragam vs Per-rasio: 156 channel ditukar
+[WSM] Bobot: w1(L1)=0.4833, w2(kriteria 2: GM-Ekspansi, atau BN di formula lama)=0.0783, w3(H)=0.4383
+[WSM] Verifikasi: w1+w2+w3 = 1.0000
+[WSM] Skor gabungan dihitung untuk 16 lapisan
+[Pruning] Rasio: 60%
+  Channel total  : 7104
+  Channel dipangkas: 4257
+  Channel tersisa  : 2847
+[Pruning] Rasio: 60%
+  Channel total  : 7104
+  Channel dipangkas: 4257
+  Channel tersisa  : 2847
+[REGRESI] fold5 60%: mask Per-rasio = CV lama: True | unik dan urut naik: True (margin informasi 16.4) | seragam vs Per-rasio: 347 channel ditukar
+[WSM] Bobot: w1(L1)=0.5061, w2(kriteria 2: GM-Ekspansi, atau BN di formula lama)=0.0820, w3(H)=0.4119
+[WSM] Verifikasi: w1+w2+w3 = 1.0000
+[WSM] Skor gabungan dihitung untuk 16 lapisan
+[Pruning] Rasio: 70%
+  Channel total  : 7104
+  Channel dipangkas: 4966
+  Channel tersisa  : 2138
+[Pruning] Rasio: 70%
+  Channel total  : 7104
+  Channel dipangkas: 4966
+  Channel tersisa  : 2138
+[REGRESI] fold5 70%: mask Per-rasio = CV lama: True | unik dan urut naik: True (margin informasi 15.7) | seragam vs Per-rasio: 282 channel ditukar
+
+[REGRESI] LOLOS semua: SHA, skor hitung ulang, bobot hitung ulang, mask Per-rasio = CV lama, jumlah channel seragam = Per-rasio (35 sel).
+[RENCANA] sel dilewati (mask identik): tidak ada | run dilatih: 35 | estimasi 1445 menit (24.1 jam, dari durasi Per-rasio CV lama)
+[HOLD-OUT AKHIR] 1468 berkas | hilang 0 | baru 0 | berubah 0 -> UTUH

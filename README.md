@@ -114,9 +114,47 @@ venv/Scripts/python.exe scripts/44_multicriteria_per_rasio.py  # I(c) final, bob
 
 **Validasi multi-seed formula aktif SUDAH dijalankan** (bukan lagi pekerjaan terbuka): `scripts/45_multiseed_per_rasio.py` dan `46_multiseed_remaining5.py` (3 seed, ketujuh rasio + baseline -- hasil `outputs/multiseed_per_rasio_results.json`), `scripts/48_multiseed_single_criteria.py` (3 seed x 3 kriteria tunggal x 7 rasio -- hasil `outputs/multiseed_single_criteria_results.json`). Lihat CLAUDE.md Bagian 8 butir 9-10 untuk temuan lengkap, termasuk pencabutan klaim "rasio 20% melampaui baseline".
 
-**Skrip 47, 49 sampai 54** adalah analisis pendukung tambahan untuk Bab IV (grafik kurva kompresi, tabel parameter/FLOPs per block, visualisasi peta fitur, daftar channel dipangkas, ablasi L1-ekspansi, sensitivitas bobot) -- tidak perlu dijalankan untuk mereproduksi I(c)/checkpoint hasil akhir, hanya untuk melengkapi laporan. Rincian tiap berkas keluarannya ada di `outputs/README_OUTPUTS.md`. (`scripts/47_kurva_kompresi_per_rasio.py` sengaja tidak di-commit ke git.)
+**Skrip 47, 49 sampai 54** adalah analisis pendukung tambahan untuk Bab IV (grafik kurva kompresi, tabel parameter/FLOPs per block, visualisasi peta fitur, daftar channel dipangkas, ablasi L1-ekspansi, sensitivitas bobot) -- tidak perlu dijalankan untuk mereproduksi I(c)/checkpoint hasil akhir, hanya untuk melengkapi laporan. Rincian tiap berkas keluarannya ada di `outputs/README_OUTPUTS.md`.
 
 Skrip 22-41 (aset demo Android, eksplorasi kriteria redundansi lain yang TIDAK diadopsi) tidak perlu dijalankan untuk mereproduksi hasil akhir.
+
+## Daftar Skrip
+
+Nomor skrip mengikuti **urutan waktu pembuatan**, bukan urutan pemakaian. Nomor yang tidak terlihat di `scripts/` ada di `scripts/archive/` (eksperimen yang tidak dipakai untuk hasil final). Nomor **09, 35, dan 39 tidak pernah ada** (tidak ada jejak di folder maupun riwayat git), dan **68 dipakai dua kali** (dua skrip yang tidak saling bergantung). Nomor sengaja tidak diganti karena sudah dirujuk di CLAUDE.md, log, dan field `sumber` di JSON hasil.
+
+Kolom "Final" menandai skrip yang angkanya dipakai di paper atau tesis.
+
+| Kelompok | Skrip | Isi | Final |
+|---|---|---|---|
+| Persiapan | 01, 02 | Split 70/15/15 seed 42, baseline MobileNetV2 30 epoch (`baseline_9class.pth`) | ya |
+| | 28 | Audit EXIF citra `dataset_split/` | |
+| | test_system | Uji otomatis 75 komponen sebelum eksperimen | |
+| Formula lama (S_BN, bobot konstan, CLAUDE.md 2a) | 03, 07, 11 | Ablasi L1 dan Entropi seed 42 dan evaluasi validasinya. **Masih prasyarat formula aktif**: akurasi validasi L1/Entropi di `ablation_val_results.json` adalah dasar bobot per rasio | ya (validasi) |
+| | 04, 05, 10, 12, 17 | Pruning, laporan, dan tabel formula lama | |
+| Formula aktif | 43 | Ablasi GM-Ekspansi seed 42, 7 rasio (validasi untuk bobot) | ya |
+| | 44 | I(c) dengan bobot per rasio dari validasi (`multicriteria_per_rasio.json`) | ya (bobot) |
+| Multi-seed 3 seed | 45, 46 | Formula aktif, seed 42/123/2024 | ya (seed 123/2024) |
+| | 48 | Kriteria tunggal L1/GM/Entropi, seed 123/2024 | ya (seed 123/2024) |
+| | 67 | Kontrol rasio 0% (fine-tune tanpa pruning) | ya |
+| | 68_ablasi_bobot_seragam | Bobot seragam 1/3 | ya |
+| | 66 | Pembanding Val-selected dan metrik kurva | |
+| Hold-out 5 seed (Tabel II paper) | 69 | Seed 7/99 semua metode, seed 42 di-reset | ya |
+| | 70 | Agregat 5 seed (`agregat_lima_seed.json`) | ya |
+| | 71, 68_confusion_kontrol_rasio0 | Confusion matrix (Tabel IV, kontrol) | ya |
+| | 72 | Dampak 6 citra uji duplikat pada hold-out | ya |
+| Cross validation 5 fold (tesis) | 73 | Training 150 run per fold (`outputs/cv/manifest_cv.json`) | ya |
+| | 74 | Agregat CV, H1/H2 sesuai rencana terkunci (`outputs/cv/agregat_cv.json`) | ya |
+| Analisis pendukung Bab IV | 47, 49-54, 56 | Kurva kompresi, parameter per blok, peta fitur, MACs/FLOPs, channel dipangkas, ablasi L1-ekspansi, sensitivitas bobot | ya |
+| | 65 | Waktu inferensi resmi, satu sesi terkendali (`inferensi_ulang_satu_sesi.json`) | ya |
+| Eksplorasi rasio adaptif (tidak diadopsi) | 57-61 | Rasio pemangkasan per layer, tanpa training | |
+| | 62, 63 | Inventarisasi akurasi test dan confusion matrix 3 seed | |
+| Paper | 64 | Gambar dan tabel LaTeX paper (`--lima-seed` untuk Fig. accuracy) | ya |
+| Deployment | 06 | Flask demo | |
+| | 18-27, 55 | Ekspor ExecuTorch, aset Android, citra demo sidang | |
+| Arsip (`scripts/archive/`) | 08, 13-16 | Analisis dan multi-seed formula lama | |
+| | 29-34 | Eksplorasi bobot dan alokasi kalibrasi entropi | |
+| | 36-38, 40-42 | Eksplorasi kriteria redundansi sebelum GM-Ekspansi dipilih | |
+| | 64_..._sebelum_* | Cadangan skrip 64 sebelum revisi label | |
 
 ## Opsi Command Line
 

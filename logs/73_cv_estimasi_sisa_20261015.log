@@ -1,0 +1,4 @@
+unit selesai: 34 | sisa unit: 116 (termasuk yang sedang berjalan, sisa 90% dari run itu)
+overhead nyata per unit (evaluasi, skor, cek): 0.8 menit
+rata-rata durasi nyata per fold (fold 1): 19.9 jam training
+SISA WAKTU KOMPUTASI: 77.7 jam

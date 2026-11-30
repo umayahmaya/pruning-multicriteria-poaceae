@@ -1,0 +1,286 @@
+{
+  "deskripsi": "Uji H1/H2 versi Tabel 11 proposal pada CV 5 fold. Definisi: CLAUDE.md poin 12-15 (commit dc84ef8).",
+  "dihitung": "2026-11-22T19:56:17",
+  "H1": {
+    "per_rasio": {
+      "10%": {
+        "terbaik": [
+          "gm"
+        ],
+        "kriteria_dipakai": "gm",
+        "mean_per_rasio": 94.44933920704845,
+        "mean_terbaik": 93.568281938326,
+        "selisih_pp": 0.8810572687224578,
+        "arah": "lebih tinggi",
+        "batas_gabungan_pp": 2.7369558708386044,
+        "di_dalam_batas_gabungan": true,
+        "batas_berpasangan_pp": 0.8810572687224633,
+        "di_dalam_batas_berpasangan": true,
+        "kandidat_seri": [
+          {
+            "kriteria": "gm",
+            "std_terbaik": 1.6947474944203833,
+            "std_per_rasio": 2.149129677119028,
+            "batas_gabungan": 2.7369558708386044,
+            "batas_berpasangan": 0.8810572687224633,
+            "selisih_per_fold": [
+              0.0,
+              0.4405286343612431,
+              1.321585903083701,
+              2.2026431718061588,
+              0.4405286343612289
+            ]
+          }
+        ]
+      },
+      "20%": {
+        "terbaik": [
+          "gm"
+        ],
+        "kriteria_dipakai": "gm",
+        "mean_per_rasio": 94.00881057268722,
+        "mean_terbaik": 93.92070484581498,
+        "selisih_pp": 0.08810572687224294,
+        "arah": "lebih tinggi",
+        "batas_gabungan_pp": 3.1919332040064816,
+        "di_dalam_batas_gabungan": true,
+        "batas_berpasangan_pp": 1.6600390908737257,
+        "di_dalam_batas_berpasangan": true,
+        "kandidat_seri": [
+          {
+            "kriteria": "gm",
+            "std_terbaik": 2.6136382333376806,
+            "std_per_rasio": 1.8323025852938621,
+            "batas_gabungan": 3.1919332040064816,
+            "batas_berpasangan": 1.6600390908737257,
+            "selisih_per_fold": [
+              -1.7621145374449156,
+              0.4405286343612289,
+              0.0,
+              -0.881057268722472,
+              2.643171806167416
+            ]
+          }
+        ]
+      },
+      "30%": {
+        "terbaik": [
+          "gm"
+        ],
+        "kriteria_dipakai": "gm",
+        "mean_per_rasio": 94.18502202643171,
+        "mean_terbaik": 94.36123348017621,
+        "selisih_pp": -0.1762114537445001,
+        "arah": "lebih rendah",
+        "batas_gabungan_pp": 2.2848110096722385,
+        "di_dalam_batas_gabungan": true,
+        "batas_berpasangan_pp": 1.4808578250195252,
+        "di_dalam_batas_berpasangan": true,
+        "kandidat_seri": [
+          {
+            "kriteria": "gm",
+            "std_terbaik": 1.1402800974048304,
+            "std_per_rasio": 1.9799299607263645,
+            "batas_gabungan": 2.2848110096722385,
+            "batas_berpasangan": 1.4808578250195252,
+            "selisih_per_fold": [
+              -2.643171806167402,
+              0.0,
+              0.4405286343612289,
+              1.321585903083701,
+              0.0
+            ]
+          }
+        ]
+      },
+      "40%": {
+        "terbaik": [
+          "gm"
+        ],
+        "kriteria_dipakai": "gm",
+        "mean_per_rasio": 92.95154185022025,
+        "mean_terbaik": 93.65638766519824,
+        "selisih_pp": -0.7048458149779862,
+        "arah": "lebih rendah",
+        "batas_gabungan_pp": 2.708445136376986,
+        "di_dalam_batas_gabungan": true,
+        "batas_berpasangan_pp": 0.9651498810663711,
+        "di_dalam_batas_berpasangan": true,
+        "kandidat_seri": [
+          {
+            "kriteria": "gm",
+            "std_terbaik": 1.4808578250195243,
+            "std_per_rasio": 2.2677599429486786,
+            "batas_gabungan": 2.708445136376986,
+            "batas_berpasangan": 0.9651498810663711,
+            "selisih_per_fold": [
+              -1.3215859030837152,
+              -1.321585903083701,
+              -0.4405286343612289,
+              0.8810572687224578,
+              -1.321585903083701
+            ]
+          }
+        ]
+      },
+      "50%": {
+        "terbaik": [
+          "gm"
+        ],
+        "kriteria_dipakai": "gm",
+        "mean_per_rasio": 90.66079295154185,
+        "mean_terbaik": 91.54185022026431,
+        "selisih_pp": -0.8810572687224578,
+        "arah": "lebih rendah",
+        "batas_gabungan_pp": 3.1583168861559305,
+        "di_dalam_batas_gabungan": true,
+        "batas_berpasangan_pp": 0.9850519724668623,
+        "di_dalam_batas_berpasangan": true,
+        "kandidat_seri": [
+          {
+            "kriteria": "gm",
+            "std_terbaik": 2.0042842583396143,
+            "std_per_rasio": 2.440862586289879,
+            "batas_gabungan": 3.1583168861559305,
+            "batas_berpasangan": 0.9850519724668623,
+            "selisih_per_fold": [
+              -0.4405286343612289,
+              -0.881057268722472,
+              -1.3215859030836867,
+              0.4405286343612289,
+              -2.2026431718061588
+            ]
+          }
+        ]
+      },
+      "60%": {
+        "terbaik": [
+          "gm"
+        ],
+        "kriteria_dipakai": "gm",
+        "mean_per_rasio": 86.87224669603525,
+        "mean_terbaik": 88.37004405286343,
+        "selisih_pp": -1.4977973568281868,
+        "arah": "lebih rendah",
+        "batas_gabungan_pp": 3.2966144376862934,
+        "di_dalam_batas_gabungan": true,
+        "batas_berpasangan_pp": 2.2158196193760844,
+        "di_dalam_batas_berpasangan": true,
+        "kandidat_seri": [
+          {
+            "kriteria": "gm",
+            "std_terbaik": 1.3068191166688417,
+            "std_per_rasio": 3.0265311078973873,
+            "batas_gabungan": 3.2966144376862934,
+            "batas_berpasangan": 2.2158196193760844,
+            "selisih_per_fold": [
+              -0.881057268722472,
+              -3.083700440528631,
+              -1.321585903083701,
+              1.7621145374449299,
+              -3.964757709251103
+            ]
+          }
+        ]
+      },
+      "70%": {
+        "terbaik": [
+          "entropy"
+        ],
+        "kriteria_dipakai": "entropy",
+        "mean_per_rasio": 85.19823788546256,
+        "mean_terbaik": 84.49339207048459,
+        "selisih_pp": 0.7048458149779719,
+        "arah": "lebih tinggi",
+        "batas_gabungan_pp": 3.3980723833791893,
+        "di_dalam_batas_gabungan": true,
+        "batas_berpasangan_pp": 3.406628181353516,
+        "di_dalam_batas_berpasangan": true,
+        "kandidat_seri": [
+          {
+            "kriteria": "entropy",
+            "std_terbaik": 2.8276311076442666,
+            "std_per_rasio": 1.8845153864499973,
+            "batas_gabungan": 3.3980723833791893,
+            "batas_berpasangan": 3.406628181353516,
+            "selisih_per_fold": [
+              2.2026431718061588,
+              -3.964757709251103,
+              0.4405286343612289,
+              -0.4405286343612289,
+              5.286343612334804
+            ]
+          }
+        ]
+      }
+    },
+    "n_dalam_batas_gabungan": 7,
+    "n_dalam_batas_berpasangan": 7,
+    "diterima_batas_gabungan_utama": true,
+    "diterima_batas_berpasangan_pelengkap": true,
+    "syarat": ">= 5 dari 7 rasio"
+  },
+  "H2": {
+    "std_kurva_ddof1": {
+      "l1": 4.275581638803515,
+      "gm": 4.761980539250262,
+      "entropy": 3.3520450972670894,
+      "per_rasio": 3.774176209798038
+    },
+    "titik_terendah": {
+      "l1": 81.6740088105727,
+      "gm": 81.23348017621146,
+      "entropy": 84.49339207048459,
+      "per_rasio": 85.19823788546256
+    },
+    "rasio_titik_terendah": {
+      "l1": 70,
+      "gm": 70,
+      "entropy": 70,
+      "per_rasio": 70
+    },
+    "a_std_per_rasio_terkecil": false,
+    "a_seri_4_desimal": false,
+    "b_terendah_tidak_lebih_rendah": true,
+    "diterima": false
+  },
+  "sel_per_rasio_terburuk": {
+    "jumlah": 3,
+    "dari": 35,
+    "daftar": [
+      {
+        "fold": 1,
+        "rasio": 40,
+        "benar_per_metode": {
+          "l1": 209,
+          "gm": 209,
+          "entropy": 207,
+          "per_rasio": 206
+        },
+        "seri_dengan": []
+      },
+      {
+        "fold": 2,
+        "rasio": 50,
+        "benar_per_metode": {
+          "l1": 201,
+          "gm": 201,
+          "entropy": 206,
+          "per_rasio": 199
+        },
+        "seri_dengan": []
+      },
+      {
+        "fold": 5,
+        "rasio": 60,
+        "benar_per_metode": {
+          "l1": 197,
+          "gm": 200,
+          "entropy": 193,
+          "per_rasio": 191
+        },
+        "seri_dengan": []
+      }
+    ]
+  }
+}

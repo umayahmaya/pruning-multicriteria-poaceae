@@ -1,0 +1,2644 @@
+==============================================================================
+CV 5-FOLD  | batas 10.5 jam | epoch 30
+  torch 2.13.0+cpu, 4 thread, device cpu, AMD64 Family 23 Model 104 Stepping 1, AuthenticAMD
+==============================================================================
+[HOLD-OUT AWAL SESI] 1468 berkas | hilang 0 | baru 0 | berubah 0 -> UTUH
+[DAYA] Penahan standby aktif selama proses berjalan: ya
+[INFO] MobileNetV2 tanpa pretrained dimuat.
+[INFO] Classifier head diganti: 1280 -> 9 kelas
+[INFO] Checkpoint dimuat: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\cv\fold1\baseline_fold1.pth
+  Best Acc: 0.9655172413793104
+[Pruning] Rasio: 70%
+  Channel total  : 7104
+  Channel dipangkas: 4966
+  Channel tersisa  : 2138
+
+>>> fold1/gm/70 | perkiraan 33 menit | sesi berjalan 0.0 menit
+[TRAIN] 734 gambar, 9 kelas, batch_size=32
+[VAL] 174 gambar, 9 kelas, batch_size=32
+[TEST] 227 gambar, 9 kelas, batch_size=32
+[INFO] Training CV fold1 gm 70% pada cpu, 30 epoch, lr=0.0001
+
+Epoch 1/30
+----------------------------------------
+D:\S2 UMAYAH\TESIS\Pra Penelitian 2\venv\Lib\site-packages\torch\utils\data\dataloader.py:1102: UserWarning: 'pin_memory' argument is set as true but no accelerator is found, then device pinned memory won't be used.
+  super().__init__(loader)
+  train Loss: 1.7868 Acc: 0.4428
+  val   Loss: 2.2336 Acc: 0.1264
+  >> Model terbaik diperbarui! Val Acc: 0.1264
+
+Epoch 2/30
+----------------------------------------
+  train Loss: 1.0421 Acc: 0.5913
+  val   Loss: 1.0291 Acc: 0.6092
+  >> Model terbaik diperbarui! Val Acc: 0.6092
+
+Epoch 3/30
+----------------------------------------
+  train Loss: 0.8129 Acc: 0.6458
+  val   Loss: 0.8197 Acc: 0.6609
+  >> Model terbaik diperbarui! Val Acc: 0.6609
+
+Epoch 4/30
+----------------------------------------
+  train Loss: 0.6673 Acc: 0.7234
+  val   Loss: 0.7692 Acc: 0.7069
+  >> Model terbaik diperbarui! Val Acc: 0.7069
+
+Epoch 5/30
+----------------------------------------
+  train Loss: 0.6237 Acc: 0.7166
+  val   Loss: 0.6608 Acc: 0.7759
+  >> Model terbaik diperbarui! Val Acc: 0.7759
+
+Epoch 6/30
+----------------------------------------
+  train Loss: 0.6088 Acc: 0.7289
+  val   Loss: 0.6088 Acc: 0.7816
+  >> Model terbaik diperbarui! Val Acc: 0.7816
+
+Epoch 7/30
+----------------------------------------
+  train Loss: 0.5671 Acc: 0.7452
+  val   Loss: 0.5540 Acc: 0.7989
+  >> Model terbaik diperbarui! Val Acc: 0.7989
+
+Epoch 8/30
+----------------------------------------
+  train Loss: 0.5117 Acc: 0.7575
+  val   Loss: 0.5205 Acc: 0.8276
+  >> Model terbaik diperbarui! Val Acc: 0.8276
+
+Epoch 9/30
+----------------------------------------
+  train Loss: 0.4610 Acc: 0.7888
+  val   Loss: 0.4668 Acc: 0.8391
+  >> Model terbaik diperbarui! Val Acc: 0.8391
+
+Epoch 10/30
+----------------------------------------
+  train Loss: 0.4360 Acc: 0.7970
+  val   Loss: 0.4407 Acc: 0.8218
+
+Epoch 11/30
+----------------------------------------
+  train Loss: 0.4177 Acc: 0.8134
+  val   Loss: 0.4326 Acc: 0.8276
+
+Epoch 12/30
+----------------------------------------
+  train Loss: 0.4848 Acc: 0.7847
+  val   Loss: 0.4358 Acc: 0.8218
+
+Epoch 13/30
+----------------------------------------
+  train Loss: 0.3878 Acc: 0.8134
+  val   Loss: 0.4276 Acc: 0.8333
+
+Epoch 14/30
+----------------------------------------
+  train Loss: 0.4381 Acc: 0.7807
+  val   Loss: 0.4324 Acc: 0.8333
+
+Epoch 15/30
+----------------------------------------
+  train Loss: 0.3907 Acc: 0.8174
+  val   Loss: 0.4066 Acc: 0.8391
+
+Epoch 16/30
+----------------------------------------
+  train Loss: 0.4029 Acc: 0.8052
+  val   Loss: 0.4163 Acc: 0.8276
+
+Epoch 17/30
+----------------------------------------
+  train Loss: 0.3784 Acc: 0.8106
+  val   Loss: 0.4103 Acc: 0.8448
+  >> Model terbaik diperbarui! Val Acc: 0.8448
+
+Epoch 18/30
+----------------------------------------
+  train Loss: 0.4340 Acc: 0.8065
+  val   Loss: 0.4164 Acc: 0.8448
+
+Epoch 19/30
+----------------------------------------
+  train Loss: 0.3736 Acc: 0.8174
+  val   Loss: 0.4202 Acc: 0.8333
+
+Epoch 20/30
+----------------------------------------
+  train Loss: 0.3950 Acc: 0.8161
+  val   Loss: 0.4196 Acc: 0.8448
+
+Epoch 21/30
+----------------------------------------
+  train Loss: 0.4282 Acc: 0.8134
+  val   Loss: 0.4207 Acc: 0.8333
+
+Epoch 22/30
+----------------------------------------
+  train Loss: 0.3608 Acc: 0.8202
+  val   Loss: 0.4178 Acc: 0.8563
+  >> Model terbaik diperbarui! Val Acc: 0.8563
+
+Epoch 23/30
+----------------------------------------
+  train Loss: 0.3313 Acc: 0.8270
+  val   Loss: 0.4193 Acc: 0.8448
+
+Epoch 24/30
+----------------------------------------
+  train Loss: 0.3967 Acc: 0.8243
+  val   Loss: 0.4102 Acc: 0.8448
+
+Epoch 25/30
+----------------------------------------
+  train Loss: 0.3957 Acc: 0.8229
+  val   Loss: 0.4404 Acc: 0.8333
+
+Epoch 26/30
+----------------------------------------
+  train Loss: 0.3528 Acc: 0.8256
+  val   Loss: 0.4179 Acc: 0.8563
+
+Epoch 27/30
+----------------------------------------
+  train Loss: 0.3502 Acc: 0.8365
+  val   Loss: 0.4006 Acc: 0.8621
+  >> Model terbaik diperbarui! Val Acc: 0.8621
+
+Epoch 28/30
+----------------------------------------
+  train Loss: 0.3522 Acc: 0.8379
+  val   Loss: 0.4165 Acc: 0.8391
+
+Epoch 29/30
+----------------------------------------
+  train Loss: 0.3670 Acc: 0.8270
+  val   Loss: 0.4084 Acc: 0.8448
+
+Epoch 30/30
+----------------------------------------
+  train Loss: 0.3881 Acc: 0.8229
+  val   Loss: 0.4075 Acc: 0.8333
+
+[SELESAI] CV fold1 gm 70% - Best Val Acc: 0.8621
+[INFO] Checkpoint disimpan: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\cv\fold1\gm_70pct_fold1.pth.tmp
+D:\S2 UMAYAH\TESIS\Pra Penelitian 2\venv\Lib\site-packages\torch\utils\data\dataloader.py:1102: UserWarning: 'pin_memory' argument is set as true but no accelerator is found, then device pinned memory won't be used.
+  super().__init__(loader)
+[HASIL] fold1/gm/70: val 86.21% | test 80.62% | 32.6 menit | charger tersambung
+[Pruning] Rasio: 10%
+  Channel total  : 7104
+  Channel dipangkas: 705
+  Channel tersisa  : 6399
+
+>>> fold1/entropy/10 | perkiraan 50 menit | sesi berjalan 33.3 menit
+[TRAIN] 734 gambar, 9 kelas, batch_size=32
+[VAL] 174 gambar, 9 kelas, batch_size=32
+[TEST] 227 gambar, 9 kelas, batch_size=32
+[INFO] Training CV fold1 entropy 10% pada cpu, 30 epoch, lr=0.0001
+
+Epoch 1/30
+----------------------------------------
+D:\S2 UMAYAH\TESIS\Pra Penelitian 2\venv\Lib\site-packages\torch\utils\data\dataloader.py:1102: UserWarning: 'pin_memory' argument is set as true but no accelerator is found, then device pinned memory won't be used.
+  super().__init__(loader)
+  train Loss: 0.1020 Acc: 0.9264
+  val   Loss: 0.2059 Acc: 0.9310
+  >> Model terbaik diperbarui! Val Acc: 0.9310
+
+Epoch 2/30
+----------------------------------------
+  train Loss: 0.0725 Acc: 0.9332
+  val   Loss: 0.1546 Acc: 0.9483
+  >> Model terbaik diperbarui! Val Acc: 0.9483
+
+Epoch 3/30
+----------------------------------------
+  train Loss: 0.0655 Acc: 0.9387
+  val   Loss: 0.1371 Acc: 0.9598
+  >> Model terbaik diperbarui! Val Acc: 0.9598
+
+Epoch 4/30
+----------------------------------------
+  train Loss: 0.0700 Acc: 0.9401
+  val   Loss: 0.1705 Acc: 0.9540
+
+Epoch 5/30
+----------------------------------------
+  train Loss: 0.0747 Acc: 0.9360
+  val   Loss: 0.1617 Acc: 0.9425
+
+Epoch 6/30
+----------------------------------------
+  train Loss: 0.0603 Acc: 0.9401
+  val   Loss: 0.1350 Acc: 0.9713
+  >> Model terbaik diperbarui! Val Acc: 0.9713
+
+Epoch 7/30
+----------------------------------------
+  train Loss: 0.0569 Acc: 0.9373
+  val   Loss: 0.1097 Acc: 0.9655
+
+Epoch 8/30
+----------------------------------------
+  train Loss: 0.0532 Acc: 0.9373
+  val   Loss: 0.1432 Acc: 0.9483
+
+Epoch 9/30
+----------------------------------------
+  train Loss: 0.0476 Acc: 0.9469
+  val   Loss: 0.1201 Acc: 0.9713
+
+Epoch 10/30
+----------------------------------------
+  train Loss: 0.0413 Acc: 0.9428
+  val   Loss: 0.1979 Acc: 0.9425
+
+Epoch 11/30
+----------------------------------------
+  train Loss: 0.0666 Acc: 0.9373
+  val   Loss: 0.1528 Acc: 0.9483
+
+Epoch 12/30
+----------------------------------------
+  train Loss: 0.0456 Acc: 0.9428
+  val   Loss: 0.1320 Acc: 0.9655
+
+Epoch 13/30
+----------------------------------------
+  train Loss: 0.0499 Acc: 0.9401
+  val   Loss: 0.1305 Acc: 0.9713
+
+Epoch 14/30
+----------------------------------------
+  train Loss: 0.0284 Acc: 0.9510
+  val   Loss: 0.1350 Acc: 0.9655
+
+Epoch 15/30
+----------------------------------------
+  train Loss: 0.0247 Acc: 0.9510
+  val   Loss: 0.1312 Acc: 0.9713
+
+Epoch 16/30
+----------------------------------------
+  train Loss: 0.0286 Acc: 0.9523
+  val   Loss: 0.1317 Acc: 0.9655
+
+Epoch 17/30
+----------------------------------------
+  train Loss: 0.0308 Acc: 0.9496
+  val   Loss: 0.1274 Acc: 0.9655
+
+Epoch 18/30
+----------------------------------------
+  train Loss: 0.0269 Acc: 0.9496
+  val   Loss: 0.1288 Acc: 0.9655
+
+Epoch 19/30
+----------------------------------------
+  train Loss: 0.0290 Acc: 0.9496
+  val   Loss: 0.1331 Acc: 0.9655
+
+Epoch 20/30
+----------------------------------------
+  train Loss: 0.0160 Acc: 0.9578
+  val   Loss: 0.1286 Acc: 0.9713
+
+Epoch 21/30
+----------------------------------------
+  train Loss: 0.0304 Acc: 0.9523
+  val   Loss: 0.1318 Acc: 0.9655
+
+Epoch 22/30
+----------------------------------------
+  train Loss: 0.0279 Acc: 0.9510
+  val   Loss: 0.1312 Acc: 0.9713
+
+Epoch 23/30
+----------------------------------------
+  train Loss: 0.0300 Acc: 0.9482
+  val   Loss: 0.1309 Acc: 0.9713
+
+Epoch 24/30
+----------------------------------------
+  train Loss: 0.0244 Acc: 0.9523
+  val   Loss: 0.1293 Acc: 0.9713
+
+Epoch 25/30
+----------------------------------------
+  train Loss: 0.0261 Acc: 0.9537
+  val   Loss: 0.1324 Acc: 0.9655
+
+Epoch 26/30
+----------------------------------------
+  train Loss: 0.0359 Acc: 0.9510
+  val   Loss: 0.1321 Acc: 0.9713
+
+Epoch 27/30
+----------------------------------------
+  train Loss: 0.0209 Acc: 0.9523
+  val   Loss: 0.1302 Acc: 0.9713
+
+Epoch 28/30
+----------------------------------------
+  train Loss: 0.0169 Acc: 0.9550
+  val   Loss: 0.1375 Acc: 0.9655
+
+Epoch 29/30
+----------------------------------------
+  train Loss: 0.0228 Acc: 0.9537
+  val   Loss: 0.1297 Acc: 0.9713
+
+Epoch 30/30
+----------------------------------------
+  train Loss: 0.0288 Acc: 0.9523
+  val   Loss: 0.1296 Acc: 0.9713
+
+[SELESAI] CV fold1 entropy 10% - Best Val Acc: 0.9713
+[INFO] Checkpoint disimpan: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\cv\fold1\entropy_10pct_fold1.pth.tmp
+D:\S2 UMAYAH\TESIS\Pra Penelitian 2\venv\Lib\site-packages\torch\utils\data\dataloader.py:1102: UserWarning: 'pin_memory' argument is set as true but no accelerator is found, then device pinned memory won't be used.
+  super().__init__(loader)
+[HASIL] fold1/entropy/10: val 97.13% | test 92.51% | 47.5 menit | charger tersambung
+[Pruning] Rasio: 20%
+  Channel total  : 7104
+  Channel dipangkas: 1414
+  Channel tersisa  : 5690
+
+>>> fold1/entropy/20 | perkiraan 48 menit | sesi berjalan 81.6 menit
+[TRAIN] 734 gambar, 9 kelas, batch_size=32
+[VAL] 174 gambar, 9 kelas, batch_size=32
+[TEST] 227 gambar, 9 kelas, batch_size=32
+[INFO] Training CV fold1 entropy 20% pada cpu, 30 epoch, lr=0.0001
+
+Epoch 1/30
+----------------------------------------
+D:\S2 UMAYAH\TESIS\Pra Penelitian 2\venv\Lib\site-packages\torch\utils\data\dataloader.py:1102: UserWarning: 'pin_memory' argument is set as true but no accelerator is found, then device pinned memory won't be used.
+  super().__init__(loader)
+  train Loss: 0.2003 Acc: 0.8883
+  val   Loss: 0.1748 Acc: 0.9368
+  >> Model terbaik diperbarui! Val Acc: 0.9368
+
+Epoch 2/30
+----------------------------------------
+  train Loss: 0.1075 Acc: 0.9210
+  val   Loss: 0.1639 Acc: 0.9425
+  >> Model terbaik diperbarui! Val Acc: 0.9425
+
+Epoch 3/30
+----------------------------------------
+  train Loss: 0.0964 Acc: 0.9292
+  val   Loss: 0.1456 Acc: 0.9483
+  >> Model terbaik diperbarui! Val Acc: 0.9483
+
+Epoch 4/30
+----------------------------------------
+  train Loss: 0.0963 Acc: 0.9278
+  val   Loss: 0.1437 Acc: 0.9425
+
+Epoch 5/30
+----------------------------------------
+  train Loss: 0.0846 Acc: 0.9292
+  val   Loss: 0.1801 Acc: 0.9253
+
+Epoch 6/30
+----------------------------------------
+  train Loss: 0.0635 Acc: 0.9428
+  val   Loss: 0.1434 Acc: 0.9425
+
+Epoch 7/30
+----------------------------------------
+  train Loss: 0.0470 Acc: 0.9455
+  val   Loss: 0.1406 Acc: 0.9425
+
+Epoch 8/30
+----------------------------------------
+  train Loss: 0.0523 Acc: 0.9469
+  val   Loss: 0.1944 Acc: 0.9368
+
+Epoch 9/30
+----------------------------------------
+  train Loss: 0.0478 Acc: 0.9441
+  val   Loss: 0.1454 Acc: 0.9540
+  >> Model terbaik diperbarui! Val Acc: 0.9540
+
+Epoch 10/30
+----------------------------------------
+  train Loss: 0.0599 Acc: 0.9360
+  val   Loss: 0.1691 Acc: 0.9368
+
+Epoch 11/30
+----------------------------------------
+  train Loss: 0.0345 Acc: 0.9510
+  val   Loss: 0.1704 Acc: 0.9310
+
+Epoch 12/30
+----------------------------------------
+  train Loss: 0.0466 Acc: 0.9441
+  val   Loss: 0.1717 Acc: 0.9310
+
+Epoch 13/30
+----------------------------------------
+  train Loss: 0.0430 Acc: 0.9482
+  val   Loss: 0.1610 Acc: 0.9368
+
+Epoch 14/30
+----------------------------------------
+  train Loss: 0.0487 Acc: 0.9428
+  val   Loss: 0.1528 Acc: 0.9425
+
+Epoch 15/30
+----------------------------------------
+  train Loss: 0.0262 Acc: 0.9578
+  val   Loss: 0.1566 Acc: 0.9368
+
+Epoch 16/30
+----------------------------------------
+  train Loss: 0.0392 Acc: 0.9455
+  val   Loss: 0.1470 Acc: 0.9425
+
+Epoch 17/30
+----------------------------------------
+  train Loss: 0.0365 Acc: 0.9482
+  val   Loss: 0.1494 Acc: 0.9425
+
+Epoch 18/30
+----------------------------------------
+  train Loss: 0.0425 Acc: 0.9441
+  val   Loss: 0.1459 Acc: 0.9425
+
+Epoch 19/30
+----------------------------------------
+  train Loss: 0.0210 Acc: 0.9550
+  val   Loss: 0.1454 Acc: 0.9483
+
+Epoch 20/30
+----------------------------------------
+  train Loss: 0.0385 Acc: 0.9510
+  val   Loss: 0.1522 Acc: 0.9483
+
+Epoch 21/30
+----------------------------------------
+  train Loss: 0.0313 Acc: 0.9469
+  val   Loss: 0.1481 Acc: 0.9425
+
+Epoch 22/30
+----------------------------------------
+  train Loss: 0.0347 Acc: 0.9510
+  val   Loss: 0.1525 Acc: 0.9483
+
+Epoch 23/30
+----------------------------------------
+  train Loss: 0.0466 Acc: 0.9428
+  val   Loss: 0.1487 Acc: 0.9483
+
+Epoch 24/30
+----------------------------------------
+  train Loss: 0.0203 Acc: 0.9564
+  val   Loss: 0.1523 Acc: 0.9483
+
+Epoch 25/30
+----------------------------------------
+  train Loss: 0.0245 Acc: 0.9564
+  val   Loss: 0.1524 Acc: 0.9425
+
+Epoch 26/30
+----------------------------------------
+  train Loss: 0.0267 Acc: 0.9510
+  val   Loss: 0.1504 Acc: 0.9483
+
+Epoch 27/30
+----------------------------------------
+  train Loss: 0.0285 Acc: 0.9523
+  val   Loss: 0.1485 Acc: 0.9425
+
+Epoch 28/30
+----------------------------------------
+  train Loss: 0.0224 Acc: 0.9564
+  val   Loss: 0.1481 Acc: 0.9483
+
+Epoch 29/30
+----------------------------------------
+  train Loss: 0.0283 Acc: 0.9482
+  val   Loss: 0.1470 Acc: 0.9483
+
+Epoch 30/30
+----------------------------------------
+  train Loss: 0.0425 Acc: 0.9455
+  val   Loss: 0.1508 Acc: 0.9483
+
+[SELESAI] CV fold1 entropy 20% - Best Val Acc: 0.9540
+[INFO] Checkpoint disimpan: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\cv\fold1\entropy_20pct_fold1.pth.tmp
+D:\S2 UMAYAH\TESIS\Pra Penelitian 2\venv\Lib\site-packages\torch\utils\data\dataloader.py:1102: UserWarning: 'pin_memory' argument is set as true but no accelerator is found, then device pinned memory won't be used.
+  super().__init__(loader)
+[HASIL] fold1/entropy/20: val 95.40% | test 91.63% | 43.9 menit | charger tersambung
+[Pruning] Rasio: 30%
+  Channel total  : 7104
+  Channel dipangkas: 2125
+  Channel tersisa  : 4979
+
+>>> fold1/entropy/30 | perkiraan 44 menit | sesi berjalan 126.2 menit
+[TRAIN] 734 gambar, 9 kelas, batch_size=32
+[VAL] 174 gambar, 9 kelas, batch_size=32
+[TEST] 227 gambar, 9 kelas, batch_size=32
+[INFO] Training CV fold1 entropy 30% pada cpu, 30 epoch, lr=0.0001
+
+Epoch 1/30
+----------------------------------------
+D:\S2 UMAYAH\TESIS\Pra Penelitian 2\venv\Lib\site-packages\torch\utils\data\dataloader.py:1102: UserWarning: 'pin_memory' argument is set as true but no accelerator is found, then device pinned memory won't be used.
+  super().__init__(loader)
+  train Loss: 0.2620 Acc: 0.8597
+  val   Loss: 0.2496 Acc: 0.9023
+  >> Model terbaik diperbarui! Val Acc: 0.9023
+
+Epoch 2/30
+----------------------------------------
+  train Loss: 0.1687 Acc: 0.8978
+  val   Loss: 0.2086 Acc: 0.9080
+  >> Model terbaik diperbarui! Val Acc: 0.9080
+
+Epoch 3/30
+----------------------------------------
+  train Loss: 0.1252 Acc: 0.9087
+  val   Loss: 0.1565 Acc: 0.9425
+  >> Model terbaik diperbarui! Val Acc: 0.9425
+
+Epoch 4/30
+----------------------------------------
+  train Loss: 0.1197 Acc: 0.9142
+  val   Loss: 0.1658 Acc: 0.9310
+
+Epoch 5/30
+----------------------------------------
+  train Loss: 0.1223 Acc: 0.9223
+  val   Loss: 0.1817 Acc: 0.9195
+
+Epoch 6/30
+----------------------------------------
+  train Loss: 0.0984 Acc: 0.9278
+  val   Loss: 0.1906 Acc: 0.9310
+
+Epoch 7/30
+----------------------------------------
+  train Loss: 0.1258 Acc: 0.9196
+  val   Loss: 0.1941 Acc: 0.9195
+
+Epoch 8/30
+----------------------------------------
+  train Loss: 0.0740 Acc: 0.9319
+  val   Loss: 0.1867 Acc: 0.9425
+
+Epoch 9/30
+----------------------------------------
+  train Loss: 0.0554 Acc: 0.9401
+  val   Loss: 0.1958 Acc: 0.9195
+
+Epoch 10/30
+----------------------------------------
+  train Loss: 0.0693 Acc: 0.9414
+  val   Loss: 0.1751 Acc: 0.9540
+  >> Model terbaik diperbarui! Val Acc: 0.9540
+
+Epoch 11/30
+----------------------------------------
+  train Loss: 0.0759 Acc: 0.9387
+  val   Loss: 0.1626 Acc: 0.9655
+  >> Model terbaik diperbarui! Val Acc: 0.9655
+
+Epoch 12/30
+----------------------------------------
+  train Loss: 0.0542 Acc: 0.9387
+  val   Loss: 0.1507 Acc: 0.9598
+
+Epoch 13/30
+----------------------------------------
+  train Loss: 0.0531 Acc: 0.9401
+  val   Loss: 0.1531 Acc: 0.9655
+
+Epoch 14/30
+----------------------------------------
+  train Loss: 0.0368 Acc: 0.9496
+  val   Loss: 0.1485 Acc: 0.9540
+
+Epoch 15/30
+----------------------------------------
+  train Loss: 0.0488 Acc: 0.9441
+  val   Loss: 0.1442 Acc: 0.9598
+
+Epoch 16/30
+----------------------------------------
+  train Loss: 0.0568 Acc: 0.9373
+  val   Loss: 0.1428 Acc: 0.9713
+  >> Model terbaik diperbarui! Val Acc: 0.9713
+
+Epoch 17/30
+----------------------------------------
+  train Loss: 0.0542 Acc: 0.9414
+  val   Loss: 0.1493 Acc: 0.9655
+
+Epoch 18/30
+----------------------------------------
+  train Loss: 0.0375 Acc: 0.9469
+  val   Loss: 0.1506 Acc: 0.9655
+
+Epoch 19/30
+----------------------------------------
+  train Loss: 0.0448 Acc: 0.9469
+  val   Loss: 0.1501 Acc: 0.9598
+
+Epoch 20/30
+----------------------------------------
+  train Loss: 0.0383 Acc: 0.9510
+  val   Loss: 0.1493 Acc: 0.9598
+
+Epoch 21/30
+----------------------------------------
+  train Loss: 0.0412 Acc: 0.9482
+  val   Loss: 0.1479 Acc: 0.9655
+
+Epoch 22/30
+----------------------------------------
+  train Loss: 0.0471 Acc: 0.9441
+  val   Loss: 0.1477 Acc: 0.9598
+
+Epoch 23/30
+----------------------------------------
+  train Loss: 0.0378 Acc: 0.9510
+  val   Loss: 0.1552 Acc: 0.9540
+
+Epoch 24/30
+----------------------------------------
+  train Loss: 0.0443 Acc: 0.9469
+  val   Loss: 0.1480 Acc: 0.9540
+
+Epoch 25/30
+----------------------------------------
+  train Loss: 0.0402 Acc: 0.9523
+  val   Loss: 0.1542 Acc: 0.9540
+
+Epoch 26/30
+----------------------------------------
+  train Loss: 0.0307 Acc: 0.9510
+  val   Loss: 0.1477 Acc: 0.9655
+
+Epoch 27/30
+----------------------------------------
+  train Loss: 0.0521 Acc: 0.9414
+  val   Loss: 0.1502 Acc: 0.9598
+
+Epoch 28/30
+----------------------------------------
+  train Loss: 0.0506 Acc: 0.9455
+  val   Loss: 0.1496 Acc: 0.9540
+
+Epoch 29/30
+----------------------------------------
+  train Loss: 0.0590 Acc: 0.9428
+  val   Loss: 0.1491 Acc: 0.9598
+
+Epoch 30/30
+----------------------------------------
+  train Loss: 0.0310 Acc: 0.9482
+  val   Loss: 0.1525 Acc: 0.9540
+
+[SELESAI] CV fold1 entropy 30% - Best Val Acc: 0.9713
+[INFO] Checkpoint disimpan: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\cv\fold1\entropy_30pct_fold1.pth.tmp
+D:\S2 UMAYAH\TESIS\Pra Penelitian 2\venv\Lib\site-packages\torch\utils\data\dataloader.py:1102: UserWarning: 'pin_memory' argument is set as true but no accelerator is found, then device pinned memory won't be used.
+  super().__init__(loader)
+[HASIL] fold1/entropy/30: val 97.13% | test 92.51% | 41.2 menit | charger tersambung
+[Pruning] Rasio: 40%
+  Channel total  : 7104
+  Channel dipangkas: 2834
+  Channel tersisa  : 4270
+
+>>> fold1/entropy/40 | perkiraan 41 menit | sesi berjalan 168.2 menit
+[TRAIN] 734 gambar, 9 kelas, batch_size=32
+[VAL] 174 gambar, 9 kelas, batch_size=32
+[TEST] 227 gambar, 9 kelas, batch_size=32
+[INFO] Training CV fold1 entropy 40% pada cpu, 30 epoch, lr=0.0001
+
+Epoch 1/30
+----------------------------------------
+D:\S2 UMAYAH\TESIS\Pra Penelitian 2\venv\Lib\site-packages\torch\utils\data\dataloader.py:1102: UserWarning: 'pin_memory' argument is set as true but no accelerator is found, then device pinned memory won't be used.
+  super().__init__(loader)
+  train Loss: 0.4707 Acc: 0.7916
+  val   Loss: 0.4036 Acc: 0.8448
+  >> Model terbaik diperbarui! Val Acc: 0.8448
+
+Epoch 2/30
+----------------------------------------
+  train Loss: 0.2596 Acc: 0.8624
+  val   Loss: 0.2591 Acc: 0.8736
+  >> Model terbaik diperbarui! Val Acc: 0.8736
+
+Epoch 3/30
+----------------------------------------
+  train Loss: 0.2042 Acc: 0.8896
+  val   Loss: 0.2180 Acc: 0.9080
+  >> Model terbaik diperbarui! Val Acc: 0.9080
+
+Epoch 4/30
+----------------------------------------
+  train Loss: 0.1900 Acc: 0.8883
+  val   Loss: 0.2082 Acc: 0.9138
+  >> Model terbaik diperbarui! Val Acc: 0.9138
+
+Epoch 5/30
+----------------------------------------
+  train Loss: 0.1674 Acc: 0.8978
+  val   Loss: 0.1904 Acc: 0.9253
+  >> Model terbaik diperbarui! Val Acc: 0.9253
+
+Epoch 6/30
+----------------------------------------
+  train Loss: 0.1277 Acc: 0.9155
+  val   Loss: 0.1928 Acc: 0.9195
+
+Epoch 7/30
+----------------------------------------
+  train Loss: 0.1173 Acc: 0.9196
+  val   Loss: 0.1980 Acc: 0.9310
+  >> Model terbaik diperbarui! Val Acc: 0.9310
+
+Epoch 8/30
+----------------------------------------
+  train Loss: 0.1151 Acc: 0.9169
+  val   Loss: 0.1707 Acc: 0.9425
+  >> Model terbaik diperbarui! Val Acc: 0.9425
+
+Epoch 9/30
+----------------------------------------
+  train Loss: 0.1114 Acc: 0.9237
+  val   Loss: 0.1939 Acc: 0.9310
+
+Epoch 10/30
+----------------------------------------
+  train Loss: 0.1186 Acc: 0.9196
+  val   Loss: 0.1700 Acc: 0.9310
+
+Epoch 11/30
+----------------------------------------
+  train Loss: 0.0852 Acc: 0.9401
+  val   Loss: 0.1699 Acc: 0.9368
+
+Epoch 12/30
+----------------------------------------
+  train Loss: 0.1018 Acc: 0.9251
+  val   Loss: 0.1612 Acc: 0.9310
+
+Epoch 13/30
+----------------------------------------
+  train Loss: 0.0788 Acc: 0.9373
+  val   Loss: 0.1603 Acc: 0.9253
+
+Epoch 14/30
+----------------------------------------
+  train Loss: 0.0756 Acc: 0.9292
+  val   Loss: 0.1554 Acc: 0.9310
+
+Epoch 15/30
+----------------------------------------
+  train Loss: 0.0739 Acc: 0.9373
+  val   Loss: 0.1617 Acc: 0.9310
+
+Epoch 16/30
+----------------------------------------
+  train Loss: 0.0681 Acc: 0.9428
+  val   Loss: 0.1624 Acc: 0.9368
+
+Epoch 17/30
+----------------------------------------
+  train Loss: 0.0622 Acc: 0.9401
+  val   Loss: 0.1646 Acc: 0.9425
+
+Epoch 18/30
+----------------------------------------
+  train Loss: 0.0619 Acc: 0.9428
+  val   Loss: 0.1623 Acc: 0.9425
+
+Epoch 19/30
+----------------------------------------
+  train Loss: 0.0712 Acc: 0.9319
+  val   Loss: 0.1591 Acc: 0.9425
+
+Epoch 20/30
+----------------------------------------
+  train Loss: 0.0718 Acc: 0.9332
+  val   Loss: 0.1508 Acc: 0.9483
+  >> Model terbaik diperbarui! Val Acc: 0.9483
+
+Epoch 21/30
+----------------------------------------
+  train Loss: 0.0607 Acc: 0.9414
+  val   Loss: 0.1529 Acc: 0.9483
+
+Epoch 22/30
+----------------------------------------
+  train Loss: 0.0740 Acc: 0.9346
+  val   Loss: 0.1545 Acc: 0.9483
+
+Epoch 23/30
+----------------------------------------
+  train Loss: 0.0504 Acc: 0.9455
+  val   Loss: 0.1499 Acc: 0.9483
+
+Epoch 24/30
+----------------------------------------
+  train Loss: 0.0647 Acc: 0.9305
+  val   Loss: 0.1568 Acc: 0.9368
+
+Epoch 25/30
+----------------------------------------
+  train Loss: 0.0640 Acc: 0.9414
+  val   Loss: 0.1483 Acc: 0.9483
+
+Epoch 26/30
+----------------------------------------
+  train Loss: 0.0711 Acc: 0.9332
+  val   Loss: 0.1495 Acc: 0.9425
+
+Epoch 27/30
+----------------------------------------
+  train Loss: 0.0680 Acc: 0.9346
+  val   Loss: 0.1530 Acc: 0.9368
+
+Epoch 28/30
+----------------------------------------
+  train Loss: 0.0526 Acc: 0.9441
+  val   Loss: 0.1508 Acc: 0.9425
+
+Epoch 29/30
+----------------------------------------
+  train Loss: 0.0634 Acc: 0.9414
+  val   Loss: 0.1528 Acc: 0.9425
+
+Epoch 30/30
+----------------------------------------
+  train Loss: 0.0640 Acc: 0.9441
+  val   Loss: 0.1572 Acc: 0.9425
+
+[SELESAI] CV fold1 entropy 40% - Best Val Acc: 0.9483
+[INFO] Checkpoint disimpan: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\cv\fold1\entropy_40pct_fold1.pth.tmp
+D:\S2 UMAYAH\TESIS\Pra Penelitian 2\venv\Lib\site-packages\torch\utils\data\dataloader.py:1102: UserWarning: 'pin_memory' argument is set as true but no accelerator is found, then device pinned memory won't be used.
+  super().__init__(loader)
+[HASIL] fold1/entropy/40: val 94.83% | test 91.19% | 39.3 menit | charger tersambung
+[Pruning] Rasio: 50%
+  Channel total  : 7104
+  Channel dipangkas: 3552
+  Channel tersisa  : 3552
+
+>>> fold1/entropy/50 | perkiraan 38 menit | sesi berjalan 208.2 menit
+[TRAIN] 734 gambar, 9 kelas, batch_size=32
+[VAL] 174 gambar, 9 kelas, batch_size=32
+[TEST] 227 gambar, 9 kelas, batch_size=32
+[INFO] Training CV fold1 entropy 50% pada cpu, 30 epoch, lr=0.0001
+
+Epoch 1/30
+----------------------------------------
+D:\S2 UMAYAH\TESIS\Pra Penelitian 2\venv\Lib\site-packages\torch\utils\data\dataloader.py:1102: UserWarning: 'pin_memory' argument is set as true but no accelerator is found, then device pinned memory won't be used.
+  super().__init__(loader)
+  train Loss: 0.6706 Acc: 0.7302
+  val   Loss: 1.1881 Acc: 0.6034
+  >> Model terbaik diperbarui! Val Acc: 0.6034
+
+Epoch 2/30
+----------------------------------------
+  train Loss: 0.3744 Acc: 0.8120
+  val   Loss: 0.3625 Acc: 0.8678
+  >> Model terbaik diperbarui! Val Acc: 0.8678
+
+Epoch 3/30
+----------------------------------------
+  train Loss: 0.2956 Acc: 0.8501
+  val   Loss: 0.2816 Acc: 0.9023
+  >> Model terbaik diperbarui! Val Acc: 0.9023
+
+Epoch 4/30
+----------------------------------------
+  train Loss: 0.2407 Acc: 0.8760
+  val   Loss: 0.2983 Acc: 0.8793
+
+Epoch 5/30
+----------------------------------------
+  train Loss: 0.1938 Acc: 0.8910
+  val   Loss: 0.2642 Acc: 0.8851
+
+Epoch 6/30
+----------------------------------------
+  train Loss: 0.1798 Acc: 0.8937
+  val   Loss: 0.2781 Acc: 0.8736
+
+Epoch 7/30
+----------------------------------------
+  train Loss: 0.1720 Acc: 0.8965
+  val   Loss: 0.2559 Acc: 0.9080
+  >> Model terbaik diperbarui! Val Acc: 0.9080
+
+Epoch 8/30
+----------------------------------------
+  train Loss: 0.1573 Acc: 0.9046
+  val   Loss: 0.2498 Acc: 0.8966
+
+Epoch 9/30
+----------------------------------------
+  train Loss: 0.1511 Acc: 0.9087
+  val   Loss: 0.2724 Acc: 0.8966
+
+Epoch 10/30
+----------------------------------------
+  train Loss: 0.1456 Acc: 0.9101
+  val   Loss: 0.2554 Acc: 0.8966
+
+Epoch 11/30
+----------------------------------------
+  train Loss: 0.1082 Acc: 0.9196
+  val   Loss: 0.2444 Acc: 0.9023
+
+Epoch 12/30
+----------------------------------------
+  train Loss: 0.1266 Acc: 0.9142
+  val   Loss: 0.2428 Acc: 0.9080
+
+Epoch 13/30
+----------------------------------------
+  train Loss: 0.1155 Acc: 0.9264
+  val   Loss: 0.2382 Acc: 0.8966
+
+Epoch 14/30
+----------------------------------------
+  train Loss: 0.0975 Acc: 0.9223
+  val   Loss: 0.2406 Acc: 0.8966
+
+Epoch 15/30
+----------------------------------------
+  train Loss: 0.0911 Acc: 0.9346
+  val   Loss: 0.2350 Acc: 0.9023
+
+Epoch 16/30
+----------------------------------------
+  train Loss: 0.0930 Acc: 0.9332
+  val   Loss: 0.2357 Acc: 0.9023
+
+Epoch 17/30
+----------------------------------------
+  train Loss: 0.0808 Acc: 0.9373
+  val   Loss: 0.2367 Acc: 0.9138
+  >> Model terbaik diperbarui! Val Acc: 0.9138
+
+Epoch 18/30
+----------------------------------------
+  train Loss: 0.1050 Acc: 0.9292
+  val   Loss: 0.2375 Acc: 0.9023
+
+Epoch 19/30
+----------------------------------------
+  train Loss: 0.0969 Acc: 0.9155
+  val   Loss: 0.2361 Acc: 0.9023
+
+Epoch 20/30
+----------------------------------------
+  train Loss: 0.0786 Acc: 0.9346
+  val   Loss: 0.2210 Acc: 0.9195
+  >> Model terbaik diperbarui! Val Acc: 0.9195
+
+Epoch 21/30
+----------------------------------------
+  train Loss: 0.0941 Acc: 0.9305
+  val   Loss: 0.2287 Acc: 0.9195
+
+Epoch 22/30
+----------------------------------------
+  train Loss: 0.0877 Acc: 0.9319
+  val   Loss: 0.2271 Acc: 0.9195
+
+Epoch 23/30
+----------------------------------------
+  train Loss: 0.1088 Acc: 0.9251
+  val   Loss: 0.2219 Acc: 0.9138
+
+Epoch 24/30
+----------------------------------------
+  train Loss: 0.0684 Acc: 0.9401
+  val   Loss: 0.2270 Acc: 0.9195
+
+Epoch 25/30
+----------------------------------------
+  train Loss: 0.0854 Acc: 0.9264
+  val   Loss: 0.2246 Acc: 0.9023
+
+Epoch 26/30
+----------------------------------------
+  train Loss: 0.0787 Acc: 0.9360
+  val   Loss: 0.2271 Acc: 0.9138
+
+Epoch 27/30
+----------------------------------------
+  train Loss: 0.0886 Acc: 0.9305
+  val   Loss: 0.2228 Acc: 0.9195
+
+Epoch 28/30
+----------------------------------------
+  train Loss: 0.0969 Acc: 0.9264
+  val   Loss: 0.2203 Acc: 0.9080
+
+Epoch 29/30
+----------------------------------------
+  train Loss: 0.0847 Acc: 0.9373
+  val   Loss: 0.2208 Acc: 0.9138
+
+Epoch 30/30
+----------------------------------------
+  train Loss: 0.0963 Acc: 0.9223
+  val   Loss: 0.2201 Acc: 0.9080
+
+[SELESAI] CV fold1 entropy 50% - Best Val Acc: 0.9195
+[INFO] Checkpoint disimpan: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\cv\fold1\entropy_50pct_fold1.pth.tmp
+D:\S2 UMAYAH\TESIS\Pra Penelitian 2\venv\Lib\site-packages\torch\utils\data\dataloader.py:1102: UserWarning: 'pin_memory' argument is set as true but no accelerator is found, then device pinned memory won't be used.
+  super().__init__(loader)
+[HASIL] fold1/entropy/50: val 91.95% | test 90.31% | 36.0 menit | charger tersambung
+[Pruning] Rasio: 60%
+  Channel total  : 7104
+  Channel dipangkas: 4257
+  Channel tersisa  : 2847
+
+>>> fold1/entropy/60 | perkiraan 36 menit | sesi berjalan 245.0 menit
+[TRAIN] 734 gambar, 9 kelas, batch_size=32
+[VAL] 174 gambar, 9 kelas, batch_size=32
+[TEST] 227 gambar, 9 kelas, batch_size=32
+[INFO] Training CV fold1 entropy 60% pada cpu, 30 epoch, lr=0.0001
+
+Epoch 1/30
+----------------------------------------
+D:\S2 UMAYAH\TESIS\Pra Penelitian 2\venv\Lib\site-packages\torch\utils\data\dataloader.py:1102: UserWarning: 'pin_memory' argument is set as true but no accelerator is found, then device pinned memory won't be used.
+  super().__init__(loader)
+  train Loss: 1.1374 Acc: 0.6090
+  val   Loss: 2.6454 Acc: 0.3851
+  >> Model terbaik diperbarui! Val Acc: 0.3851
+
+Epoch 2/30
+----------------------------------------
+  train Loss: 0.5614 Acc: 0.7711
+  val   Loss: 0.4751 Acc: 0.8103
+  >> Model terbaik diperbarui! Val Acc: 0.8103
+
+Epoch 3/30
+----------------------------------------
+  train Loss: 0.4491 Acc: 0.7807
+  val   Loss: 0.3843 Acc: 0.8448
+  >> Model terbaik diperbarui! Val Acc: 0.8448
+
+Epoch 4/30
+----------------------------------------
+  train Loss: 0.3907 Acc: 0.8188
+  val   Loss: 0.3304 Acc: 0.8678
+  >> Model terbaik diperbarui! Val Acc: 0.8678
+
+Epoch 5/30
+----------------------------------------
+  train Loss: 0.3754 Acc: 0.8120
+  val   Loss: 0.2905 Acc: 0.8908
+  >> Model terbaik diperbarui! Val Acc: 0.8908
+
+Epoch 6/30
+----------------------------------------
+  train Loss: 0.2877 Acc: 0.8651
+  val   Loss: 0.2864 Acc: 0.8851
+
+Epoch 7/30
+----------------------------------------
+  train Loss: 0.2712 Acc: 0.8624
+  val   Loss: 0.2875 Acc: 0.8908
+
+Epoch 8/30
+----------------------------------------
+  train Loss: 0.2508 Acc: 0.8692
+  val   Loss: 0.2994 Acc: 0.8736
+
+Epoch 9/30
+----------------------------------------
+  train Loss: 0.2501 Acc: 0.8569
+  val   Loss: 0.2511 Acc: 0.9138
+  >> Model terbaik diperbarui! Val Acc: 0.9138
+
+Epoch 10/30
+----------------------------------------
+  train Loss: 0.2261 Acc: 0.8624
+  val   Loss: 0.2428 Acc: 0.9195
+  >> Model terbaik diperbarui! Val Acc: 0.9195
+
+Epoch 11/30
+----------------------------------------
+  train Loss: 0.1674 Acc: 0.9060
+  val   Loss: 0.2284 Acc: 0.9023
+
+Epoch 12/30
+----------------------------------------
+  train Loss: 0.1855 Acc: 0.8978
+  val   Loss: 0.2283 Acc: 0.9023
+
+Epoch 13/30
+----------------------------------------
+  train Loss: 0.1698 Acc: 0.8992
+  val   Loss: 0.2328 Acc: 0.9080
+
+Epoch 14/30
+----------------------------------------
+  train Loss: 0.1858 Acc: 0.8815
+  val   Loss: 0.2243 Acc: 0.9023
+
+Epoch 15/30
+----------------------------------------
+  train Loss: 0.1804 Acc: 0.8856
+  val   Loss: 0.2263 Acc: 0.8908
+
+Epoch 16/30
+----------------------------------------
+  train Loss: 0.1719 Acc: 0.8951
+  val   Loss: 0.2223 Acc: 0.9023
+
+Epoch 17/30
+----------------------------------------
+  train Loss: 0.1939 Acc: 0.8883
+  val   Loss: 0.2117 Acc: 0.9138
+
+Epoch 18/30
+----------------------------------------
+  train Loss: 0.1859 Acc: 0.8896
+  val   Loss: 0.2048 Acc: 0.9310
+  >> Model terbaik diperbarui! Val Acc: 0.9310
+
+Epoch 19/30
+----------------------------------------
+  train Loss: 0.2168 Acc: 0.8815
+  val   Loss: 0.2139 Acc: 0.9138
+
+Epoch 20/30
+----------------------------------------
+  train Loss: 0.1603 Acc: 0.9019
+  val   Loss: 0.2059 Acc: 0.9138
+
+Epoch 21/30
+----------------------------------------
+  train Loss: 0.1767 Acc: 0.8965
+  val   Loss: 0.2090 Acc: 0.9080
+
+Epoch 22/30
+----------------------------------------
+  train Loss: 0.1450 Acc: 0.9114
+  val   Loss: 0.2089 Acc: 0.9080
+
+Epoch 23/30
+----------------------------------------
+  train Loss: 0.1591 Acc: 0.8992
+  val   Loss: 0.2065 Acc: 0.9253
+
+Epoch 24/30
+----------------------------------------
+  train Loss: 0.1610 Acc: 0.9060
+  val   Loss: 0.2058 Acc: 0.9138
+
+Epoch 25/30
+----------------------------------------
+  train Loss: 0.1660 Acc: 0.8978
+  val   Loss: 0.2060 Acc: 0.9138
+
+Epoch 26/30
+----------------------------------------
+  train Loss: 0.1686 Acc: 0.8978
+  val   Loss: 0.2049 Acc: 0.9138
+
+Epoch 27/30
+----------------------------------------
+  train Loss: 0.1899 Acc: 0.8842
+  val   Loss: 0.2068 Acc: 0.9138
+
+Epoch 28/30
+----------------------------------------
+  train Loss: 0.1690 Acc: 0.8992
+  val   Loss: 0.2081 Acc: 0.9253
+
+Epoch 29/30
+----------------------------------------
+  train Loss: 0.1580 Acc: 0.9033
+  val   Loss: 0.2083 Acc: 0.9253
+
+Epoch 30/30
+----------------------------------------
+  train Loss: 0.2004 Acc: 0.8747
+  val   Loss: 0.2047 Acc: 0.9138
+
+[SELESAI] CV fold1 entropy 60% - Best Val Acc: 0.9310
+[INFO] Checkpoint disimpan: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\cv\fold1\entropy_60pct_fold1.pth.tmp
+D:\S2 UMAYAH\TESIS\Pra Penelitian 2\venv\Lib\site-packages\torch\utils\data\dataloader.py:1102: UserWarning: 'pin_memory' argument is set as true but no accelerator is found, then device pinned memory won't be used.
+  super().__init__(loader)
+[HASIL] fold1/entropy/60: val 93.10% | test 86.34% | 34.0 menit | charger tersambung
+[Pruning] Rasio: 70%
+  Channel total  : 7104
+  Channel dipangkas: 4966
+  Channel tersisa  : 2138
+
+>>> fold1/entropy/70 | perkiraan 33 menit | sesi berjalan 279.7 menit
+[TRAIN] 734 gambar, 9 kelas, batch_size=32
+[VAL] 174 gambar, 9 kelas, batch_size=32
+[TEST] 227 gambar, 9 kelas, batch_size=32
+[INFO] Training CV fold1 entropy 70% pada cpu, 30 epoch, lr=0.0001
+
+Epoch 1/30
+----------------------------------------
+D:\S2 UMAYAH\TESIS\Pra Penelitian 2\venv\Lib\site-packages\torch\utils\data\dataloader.py:1102: UserWarning: 'pin_memory' argument is set as true but no accelerator is found, then device pinned memory won't be used.
+  super().__init__(loader)
+  train Loss: 1.7636 Acc: 0.4796
+  val   Loss: 4.0047 Acc: 0.2069
+  >> Model terbaik diperbarui! Val Acc: 0.2069
+
+Epoch 2/30
+----------------------------------------
+  train Loss: 0.8488 Acc: 0.6689
+  val   Loss: 0.7029 Acc: 0.7529
+  >> Model terbaik diperbarui! Val Acc: 0.7529
+
+Epoch 3/30
+----------------------------------------
+  train Loss: 0.6830 Acc: 0.7057
+  val   Loss: 0.5818 Acc: 0.7816
+  >> Model terbaik diperbarui! Val Acc: 0.7816
+
+Epoch 4/30
+----------------------------------------
+  train Loss: 0.5750 Acc: 0.7316
+  val   Loss: 0.6578 Acc: 0.7471
+
+Epoch 5/30
+----------------------------------------
+  train Loss: 0.5467 Acc: 0.7561
+  val   Loss: 0.5304 Acc: 0.7644
+
+Epoch 6/30
+----------------------------------------
+  train Loss: 0.5089 Acc: 0.7548
+  val   Loss: 0.4447 Acc: 0.8161
+  >> Model terbaik diperbarui! Val Acc: 0.8161
+
+Epoch 7/30
+----------------------------------------
+  train Loss: 0.4305 Acc: 0.8052
+  val   Loss: 0.4690 Acc: 0.7874
+
+Epoch 8/30
+----------------------------------------
+  train Loss: 0.3792 Acc: 0.8174
+  val   Loss: 0.4107 Acc: 0.8276
+  >> Model terbaik diperbarui! Val Acc: 0.8276
+
+Epoch 9/30
+----------------------------------------
+  train Loss: 0.4206 Acc: 0.7956
+  val   Loss: 0.3592 Acc: 0.8448
+  >> Model terbaik diperbarui! Val Acc: 0.8448
+
+Epoch 10/30
+----------------------------------------
+  train Loss: 0.3627 Acc: 0.8147
+  val   Loss: 0.3296 Acc: 0.8506
+  >> Model terbaik diperbarui! Val Acc: 0.8506
+
+Epoch 11/30
+----------------------------------------
+  train Loss: 0.3246 Acc: 0.8338
+  val   Loss: 0.3353 Acc: 0.8506
+
+Epoch 12/30
+----------------------------------------
+  train Loss: 0.3356 Acc: 0.8338
+  val   Loss: 0.3321 Acc: 0.8563
+  >> Model terbaik diperbarui! Val Acc: 0.8563
+
+Epoch 13/30
+----------------------------------------
+  train Loss: 0.3244 Acc: 0.8351
+  val   Loss: 0.3279 Acc: 0.8678
+  >> Model terbaik diperbarui! Val Acc: 0.8678
+
+Epoch 14/30
+----------------------------------------
+  train Loss: 0.3246 Acc: 0.8556
+  val   Loss: 0.3281 Acc: 0.8506
+
+Epoch 15/30
+----------------------------------------
+  train Loss: 0.2755 Acc: 0.8569
+  val   Loss: 0.3278 Acc: 0.8563
+
+Epoch 16/30
+----------------------------------------
+  train Loss: 0.2984 Acc: 0.8474
+  val   Loss: 0.3135 Acc: 0.8621
+
+Epoch 17/30
+----------------------------------------
+  train Loss: 0.2906 Acc: 0.8542
+  val   Loss: 0.3140 Acc: 0.8506
+
+Epoch 18/30
+----------------------------------------
+  train Loss: 0.3059 Acc: 0.8406
+  val   Loss: 0.3188 Acc: 0.8563
+
+Epoch 19/30
+----------------------------------------
+  train Loss: 0.2881 Acc: 0.8610
+  val   Loss: 0.3163 Acc: 0.8506
+
+Epoch 20/30
+----------------------------------------
+  train Loss: 0.2801 Acc: 0.8597
+  val   Loss: 0.3158 Acc: 0.8621
+
+Epoch 21/30
+----------------------------------------
+  train Loss: 0.3048 Acc: 0.8610
+  val   Loss: 0.3134 Acc: 0.8563
+
+Epoch 22/30
+----------------------------------------
+  train Loss: 0.2500 Acc: 0.8597
+  val   Loss: 0.3135 Acc: 0.8563
+
+Epoch 23/30
+----------------------------------------
+  train Loss: 0.2860 Acc: 0.8556
+  val   Loss: 0.3127 Acc: 0.8621
+
+Epoch 24/30
+----------------------------------------
+  train Loss: 0.2828 Acc: 0.8365
+  val   Loss: 0.3123 Acc: 0.8563
+
+Epoch 25/30
+----------------------------------------
+  train Loss: 0.2677 Acc: 0.8597
+  val   Loss: 0.3163 Acc: 0.8563
+
+Epoch 26/30
+----------------------------------------
+  train Loss: 0.2651 Acc: 0.8542
+  val   Loss: 0.3195 Acc: 0.8621
+
+Epoch 27/30
+----------------------------------------
+  train Loss: 0.2760 Acc: 0.8610
+  val   Loss: 0.3203 Acc: 0.8621
+
+Epoch 28/30
+----------------------------------------
+  train Loss: 0.2589 Acc: 0.8651
+  val   Loss: 0.3170 Acc: 0.8506
+
+Epoch 29/30
+----------------------------------------
+  train Loss: 0.2796 Acc: 0.8651
+  val   Loss: 0.3160 Acc: 0.8506
+
+Epoch 30/30
+----------------------------------------
+  train Loss: 0.2726 Acc: 0.8583
+  val   Loss: 0.3119 Acc: 0.8563
+
+[SELESAI] CV fold1 entropy 70% - Best Val Acc: 0.8678
+[INFO] Checkpoint disimpan: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\cv\fold1\entropy_70pct_fold1.pth.tmp
+D:\S2 UMAYAH\TESIS\Pra Penelitian 2\venv\Lib\site-packages\torch\utils\data\dataloader.py:1102: UserWarning: 'pin_memory' argument is set as true but no accelerator is found, then device pinned memory won't be used.
+  super().__init__(loader)
+[HASIL] fold1/entropy/70: val 86.78% | test 81.94% | 33.3 menit | charger tersambung
+[BOBOT] fold 1: bobot per rasio dihitung dari validasi fold 1
+[WSM] Bobot: w1(L1)=0.4405, w2(kriteria 2: GM-Ekspansi, atau BN di formula lama)=0.2797, w3(H)=0.2797
+[WSM] Verifikasi: w1+w2+w3 = 1.0000
+[WSM] Skor gabungan dihitung untuk 16 lapisan
+[Pruning] Rasio: 10%
+  Channel total  : 7104
+  Channel dipangkas: 705
+  Channel tersisa  : 6399
+
+>>> fold1/per_rasio/10 | perkiraan 50 menit | sesi berjalan 313.7 menit
+[TRAIN] 734 gambar, 9 kelas, batch_size=32
+[VAL] 174 gambar, 9 kelas, batch_size=32
+[TEST] 227 gambar, 9 kelas, batch_size=32
+[INFO] Training CV fold1 per_rasio 10% pada cpu, 30 epoch, lr=0.0001
+
+Epoch 1/30
+----------------------------------------
+D:\S2 UMAYAH\TESIS\Pra Penelitian 2\venv\Lib\site-packages\torch\utils\data\dataloader.py:1102: UserWarning: 'pin_memory' argument is set as true but no accelerator is found, then device pinned memory won't be used.
+  super().__init__(loader)
+  train Loss: 0.0904 Acc: 0.9292
+  val   Loss: 0.1974 Acc: 0.9368
+  >> Model terbaik diperbarui! Val Acc: 0.9368
+
+Epoch 2/30
+----------------------------------------
+  train Loss: 0.0645 Acc: 0.9360
+  val   Loss: 0.1587 Acc: 0.9598
+  >> Model terbaik diperbarui! Val Acc: 0.9598
+
+Epoch 3/30
+----------------------------------------
+  train Loss: 0.0633 Acc: 0.9401
+  val   Loss: 0.1445 Acc: 0.9540
+
+Epoch 4/30
+----------------------------------------
+  train Loss: 0.0569 Acc: 0.9441
+  val   Loss: 0.1734 Acc: 0.9540
+
+Epoch 5/30
+----------------------------------------
+  train Loss: 0.0705 Acc: 0.9332
+  val   Loss: 0.1727 Acc: 0.9598
+
+Epoch 6/30
+----------------------------------------
+  train Loss: 0.0529 Acc: 0.9441
+  val   Loss: 0.1652 Acc: 0.9540
+
+Epoch 7/30
+----------------------------------------
+  train Loss: 0.0517 Acc: 0.9441
+  val   Loss: 0.1435 Acc: 0.9598
+
+Epoch 8/30
+----------------------------------------
+  train Loss: 0.0411 Acc: 0.9455
+  val   Loss: 0.1442 Acc: 0.9483
+
+Epoch 9/30
+----------------------------------------
+  train Loss: 0.0457 Acc: 0.9469
+  val   Loss: 0.1370 Acc: 0.9655
+  >> Model terbaik diperbarui! Val Acc: 0.9655
+
+Epoch 10/30
+----------------------------------------
+  train Loss: 0.0316 Acc: 0.9510
+  val   Loss: 0.2185 Acc: 0.9483
+
+Epoch 11/30
+----------------------------------------
+  train Loss: 0.0538 Acc: 0.9469
+  val   Loss: 0.1825 Acc: 0.9540
+
+Epoch 12/30
+----------------------------------------
+  train Loss: 0.0364 Acc: 0.9482
+  val   Loss: 0.1625 Acc: 0.9540
+
+Epoch 13/30
+----------------------------------------
+  train Loss: 0.0425 Acc: 0.9428
+  val   Loss: 0.1563 Acc: 0.9540
+
+Epoch 14/30
+----------------------------------------
+  train Loss: 0.0303 Acc: 0.9496
+  val   Loss: 0.1655 Acc: 0.9483
+
+Epoch 15/30
+----------------------------------------
+  train Loss: 0.0226 Acc: 0.9523
+  val   Loss: 0.1624 Acc: 0.9540
+
+Epoch 16/30
+----------------------------------------
+  train Loss: 0.0272 Acc: 0.9537
+  val   Loss: 0.1631 Acc: 0.9540
+
+Epoch 17/30
+----------------------------------------
+  train Loss: 0.0292 Acc: 0.9469
+  val   Loss: 0.1546 Acc: 0.9598
+
+Epoch 18/30
+----------------------------------------
+  train Loss: 0.0199 Acc: 0.9510
+  val   Loss: 0.1530 Acc: 0.9598
+
+Epoch 19/30
+----------------------------------------
+  train Loss: 0.0250 Acc: 0.9510
+  val   Loss: 0.1613 Acc: 0.9655
+
+Epoch 20/30
+----------------------------------------
+  train Loss: 0.0184 Acc: 0.9523
+  val   Loss: 0.1549 Acc: 0.9655
+
+Epoch 21/30
+----------------------------------------
+  train Loss: 0.0249 Acc: 0.9523
+  val   Loss: 0.1594 Acc: 0.9598
+
+Epoch 22/30
+----------------------------------------
+  train Loss: 0.0282 Acc: 0.9496
+  val   Loss: 0.1549 Acc: 0.9598
+
+Epoch 23/30
+----------------------------------------
+  train Loss: 0.0342 Acc: 0.9455
+  val   Loss: 0.1553 Acc: 0.9655
+
+Epoch 24/30
+----------------------------------------
+  train Loss: 0.0203 Acc: 0.9510
+  val   Loss: 0.1498 Acc: 0.9655
+
+Epoch 25/30
+----------------------------------------
+  train Loss: 0.0244 Acc: 0.9496
+  val   Loss: 0.1598 Acc: 0.9655
+
+Epoch 26/30
+----------------------------------------
+  train Loss: 0.0330 Acc: 0.9469
+  val   Loss: 0.1541 Acc: 0.9598
+
+Epoch 27/30
+----------------------------------------
+  train Loss: 0.0258 Acc: 0.9482
+  val   Loss: 0.1507 Acc: 0.9655
+
+Epoch 28/30
+----------------------------------------
+  train Loss: 0.0179 Acc: 0.9537
+  val   Loss: 0.1638 Acc: 0.9655
+
+Epoch 29/30
+----------------------------------------
+  train Loss: 0.0233 Acc: 0.9537
+  val   Loss: 0.1559 Acc: 0.9598
+
+Epoch 30/30
+----------------------------------------
+  train Loss: 0.0280 Acc: 0.9510
+  val   Loss: 0.1514 Acc: 0.9598
+
+[SELESAI] CV fold1 per_rasio 10% - Best Val Acc: 0.9655
+[INFO] Checkpoint disimpan: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\cv\fold1\per_rasio_10pct_fold1.pth.tmp
+D:\S2 UMAYAH\TESIS\Pra Penelitian 2\venv\Lib\site-packages\torch\utils\data\dataloader.py:1102: UserWarning: 'pin_memory' argument is set as true but no accelerator is found, then device pinned memory won't be used.
+  super().__init__(loader)
+[HASIL] fold1/per_rasio/10: val 96.55% | test 93.39% | 53.2 menit | charger BATERAI
+[WSM] Bobot: w1(L1)=0.3061, w2(kriteria 2: GM-Ekspansi, atau BN di formula lama)=0.5516, w3(H)=0.1424
+[WSM] Verifikasi: w1+w2+w3 = 1.0000
+[WSM] Skor gabungan dihitung untuk 16 lapisan
+[Pruning] Rasio: 20%
+  Channel total  : 7104
+  Channel dipangkas: 1414
+  Channel tersisa  : 5690
+
+>>> fold1/per_rasio/20 | perkiraan 54 menit | sesi berjalan 367.9 menit
+[TRAIN] 734 gambar, 9 kelas, batch_size=32
+[VAL] 174 gambar, 9 kelas, batch_size=32
+[TEST] 227 gambar, 9 kelas, batch_size=32
+[INFO] Training CV fold1 per_rasio 20% pada cpu, 30 epoch, lr=0.0001
+
+Epoch 1/30
+----------------------------------------
+D:\S2 UMAYAH\TESIS\Pra Penelitian 2\venv\Lib\site-packages\torch\utils\data\dataloader.py:1102: UserWarning: 'pin_memory' argument is set as true but no accelerator is found, then device pinned memory won't be used.
+  super().__init__(loader)
+  train Loss: 0.1441 Acc: 0.9128
+  val   Loss: 0.1653 Acc: 0.9655
+  >> Model terbaik diperbarui! Val Acc: 0.9655
+
+Epoch 2/30
+----------------------------------------
+  train Loss: 0.0829 Acc: 0.9332
+  val   Loss: 0.1880 Acc: 0.9368
+
+Epoch 3/30
+----------------------------------------
+  train Loss: 0.0758 Acc: 0.9278
+  val   Loss: 0.1760 Acc: 0.9483
+
+Epoch 4/30
+----------------------------------------
+  train Loss: 0.0854 Acc: 0.9305
+  val   Loss: 0.1905 Acc: 0.9368
+
+Epoch 5/30
+----------------------------------------
+  train Loss: 0.0695 Acc: 0.9373
+  val   Loss: 0.1767 Acc: 0.9540
+
+Epoch 6/30
+----------------------------------------
+  train Loss: 0.0614 Acc: 0.9401
+  val   Loss: 0.1673 Acc: 0.9598
+
+Epoch 7/30
+----------------------------------------
+  train Loss: 0.0478 Acc: 0.9387
+  val   Loss: 0.1723 Acc: 0.9425
+
+Epoch 8/30
+----------------------------------------
+  train Loss: 0.0391 Acc: 0.9496
+  val   Loss: 0.1649 Acc: 0.9540
+
+Epoch 9/30
+----------------------------------------
+  train Loss: 0.0296 Acc: 0.9510
+  val   Loss: 0.1626 Acc: 0.9598
+
+Epoch 10/30
+----------------------------------------
+  train Loss: 0.0344 Acc: 0.9455
+  val   Loss: 0.1831 Acc: 0.9598
+
+Epoch 11/30
+----------------------------------------
+  train Loss: 0.0281 Acc: 0.9537
+  val   Loss: 0.1789 Acc: 0.9540
+
+Epoch 12/30
+----------------------------------------
+  train Loss: 0.0383 Acc: 0.9455
+  val   Loss: 0.1890 Acc: 0.9483
+
+Epoch 13/30
+----------------------------------------
+  train Loss: 0.0329 Acc: 0.9455
+  val   Loss: 0.1780 Acc: 0.9540
+
+Epoch 14/30
+----------------------------------------
+  train Loss: 0.0481 Acc: 0.9441
+  val   Loss: 0.1787 Acc: 0.9598
+
+Epoch 15/30
+----------------------------------------
+  train Loss: 0.0235 Acc: 0.9537
+  val   Loss: 0.1766 Acc: 0.9540
+
+Epoch 16/30
+----------------------------------------
+  train Loss: 0.0259 Acc: 0.9523
+  val   Loss: 0.1806 Acc: 0.9598
+
+Epoch 17/30
+----------------------------------------
+  train Loss: 0.0297 Acc: 0.9537
+  val   Loss: 0.1719 Acc: 0.9655
+
+Epoch 18/30
+----------------------------------------
+  train Loss: 0.0333 Acc: 0.9482
+  val   Loss: 0.1681 Acc: 0.9655
+
+Epoch 19/30
+----------------------------------------
+  train Loss: 0.0186 Acc: 0.9550
+  val   Loss: 0.1820 Acc: 0.9598
+
+Epoch 20/30
+----------------------------------------
+  train Loss: 0.0330 Acc: 0.9537
+  val   Loss: 0.1792 Acc: 0.9540
+
+Epoch 21/30
+----------------------------------------
+  train Loss: 0.0373 Acc: 0.9469
+  val   Loss: 0.1700 Acc: 0.9598
+
+Epoch 22/30
+----------------------------------------
+  train Loss: 0.0325 Acc: 0.9482
+  val   Loss: 0.1833 Acc: 0.9598
+
+Epoch 23/30
+----------------------------------------
+  train Loss: 0.0398 Acc: 0.9441
+  val   Loss: 0.1739 Acc: 0.9540
+
+Epoch 24/30
+----------------------------------------
+  train Loss: 0.0191 Acc: 0.9550
+  val   Loss: 0.1822 Acc: 0.9598
+
+Epoch 25/30
+----------------------------------------
+  train Loss: 0.0271 Acc: 0.9537
+  val   Loss: 0.1852 Acc: 0.9540
+
+Epoch 26/30
+----------------------------------------
+  train Loss: 0.0232 Acc: 0.9510
+  val   Loss: 0.1821 Acc: 0.9598
+
+Epoch 27/30
+----------------------------------------
+  train Loss: 0.0220 Acc: 0.9537
+  val   Loss: 0.1756 Acc: 0.9655
+
+Epoch 28/30
+----------------------------------------
+  train Loss: 0.0173 Acc: 0.9578
+  val   Loss: 0.1800 Acc: 0.9540
+
+Epoch 29/30
+----------------------------------------
+  train Loss: 0.0316 Acc: 0.9510
+  val   Loss: 0.1803 Acc: 0.9598
+
+Epoch 30/30
+----------------------------------------
+  train Loss: 0.0290 Acc: 0.9523
+  val   Loss: 0.1791 Acc: 0.9598
+
+[SELESAI] CV fold1 per_rasio 20% - Best Val Acc: 0.9655
+[INFO] Checkpoint disimpan: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\cv\fold1\per_rasio_20pct_fold1.pth.tmp
+D:\S2 UMAYAH\TESIS\Pra Penelitian 2\venv\Lib\site-packages\torch\utils\data\dataloader.py:1102: UserWarning: 'pin_memory' argument is set as true but no accelerator is found, then device pinned memory won't be used.
+  super().__init__(loader)
+[HASIL] fold1/per_rasio/20: val 96.55% | test 92.07% | 45.1 menit | charger BATERAI
+[WSM] Bobot: w1(L1)=0.1887, w2(kriteria 2: GM-Ekspansi, atau BN di formula lama)=0.4056, w3(H)=0.4056
+[WSM] Verifikasi: w1+w2+w3 = 1.0000
+[WSM] Skor gabungan dihitung untuk 16 lapisan
+[Pruning] Rasio: 30%
+  Channel total  : 7104
+  Channel dipangkas: 2125
+  Channel tersisa  : 4979
+
+>>> fold1/per_rasio/30 | perkiraan 44 menit | sesi berjalan 413.8 menit
+[TRAIN] 734 gambar, 9 kelas, batch_size=32
+[VAL] 174 gambar, 9 kelas, batch_size=32
+[TEST] 227 gambar, 9 kelas, batch_size=32
+[INFO] Training CV fold1 per_rasio 30% pada cpu, 30 epoch, lr=0.0001
+
+Epoch 1/30
+----------------------------------------
+D:\S2 UMAYAH\TESIS\Pra Penelitian 2\venv\Lib\site-packages\torch\utils\data\dataloader.py:1102: UserWarning: 'pin_memory' argument is set as true but no accelerator is found, then device pinned memory won't be used.
+  super().__init__(loader)
+  train Loss: 0.2162 Acc: 0.8733
+  val   Loss: 0.2792 Acc: 0.8851
+  >> Model terbaik diperbarui! Val Acc: 0.8851
+
+Epoch 2/30
+----------------------------------------
+  train Loss: 0.1555 Acc: 0.9060
+  val   Loss: 0.2213 Acc: 0.9253
+  >> Model terbaik diperbarui! Val Acc: 0.9253
+
+Epoch 3/30
+----------------------------------------
+  train Loss: 0.1079 Acc: 0.9210
+  val   Loss: 0.2065 Acc: 0.9253
+
+Epoch 4/30
+----------------------------------------
+  train Loss: 0.1090 Acc: 0.9210
+  val   Loss: 0.2181 Acc: 0.9195
+
+Epoch 5/30
+----------------------------------------
+  train Loss: 0.1002 Acc: 0.9264
+  val   Loss: 0.2101 Acc: 0.9195
+
+Epoch 6/30
+----------------------------------------
+  train Loss: 0.0819 Acc: 0.9319
+  val   Loss: 0.2244 Acc: 0.9138
+
+Epoch 7/30
+----------------------------------------
+  train Loss: 0.1079 Acc: 0.9223
+  val   Loss: 0.2719 Acc: 0.8966
+
+Epoch 8/30
+----------------------------------------
+  train Loss: 0.0781 Acc: 0.9319
+  val   Loss: 0.2165 Acc: 0.9483
+  >> Model terbaik diperbarui! Val Acc: 0.9483
+
+Epoch 9/30
+----------------------------------------
+  train Loss: 0.0526 Acc: 0.9496
+  val   Loss: 0.2500 Acc: 0.9138
+
+Epoch 10/30
+----------------------------------------
+  train Loss: 0.0751 Acc: 0.9387
+  val   Loss: 0.1833 Acc: 0.9425
+
+Epoch 11/30
+----------------------------------------
+  train Loss: 0.0716 Acc: 0.9360
+  val   Loss: 0.1875 Acc: 0.9425
+
+Epoch 12/30
+----------------------------------------
+  train Loss: 0.0505 Acc: 0.9441
+  val   Loss: 0.1760 Acc: 0.9425
+
+Epoch 13/30
+----------------------------------------
+  train Loss: 0.0505 Acc: 0.9441
+  val   Loss: 0.1862 Acc: 0.9425
+
+Epoch 14/30
+----------------------------------------
+  train Loss: 0.0407 Acc: 0.9510
+  val   Loss: 0.1853 Acc: 0.9368
+
+Epoch 15/30
+----------------------------------------
+  train Loss: 0.0501 Acc: 0.9428
+  val   Loss: 0.1713 Acc: 0.9425
+
+Epoch 16/30
+----------------------------------------
+  train Loss: 0.0469 Acc: 0.9401
+  val   Loss: 0.1818 Acc: 0.9368
+
+Epoch 17/30
+----------------------------------------
+  train Loss: 0.0471 Acc: 0.9441
+  val   Loss: 0.1735 Acc: 0.9425
+
+Epoch 18/30
+----------------------------------------
+  train Loss: 0.0344 Acc: 0.9496
+  val   Loss: 0.1822 Acc: 0.9425
+
+Epoch 19/30
+----------------------------------------
+  train Loss: 0.0388 Acc: 0.9482
+  val   Loss: 0.1724 Acc: 0.9368
+
+Epoch 20/30
+----------------------------------------
+  train Loss: 0.0360 Acc: 0.9469
+  val   Loss: 0.1827 Acc: 0.9368
+
+Epoch 21/30
+----------------------------------------
+  train Loss: 0.0376 Acc: 0.9455
+  val   Loss: 0.1817 Acc: 0.9368
+
+Epoch 22/30
+----------------------------------------
+  train Loss: 0.0400 Acc: 0.9482
+  val   Loss: 0.1698 Acc: 0.9425
+
+Epoch 23/30
+----------------------------------------
+  train Loss: 0.0348 Acc: 0.9455
+  val   Loss: 0.1800 Acc: 0.9368
+
+Epoch 24/30
+----------------------------------------
+  train Loss: 0.0443 Acc: 0.9469
+  val   Loss: 0.1789 Acc: 0.9368
+
+Epoch 25/30
+----------------------------------------
+  train Loss: 0.0342 Acc: 0.9550
+  val   Loss: 0.1786 Acc: 0.9368
+
+Epoch 26/30
+----------------------------------------
+  train Loss: 0.0259 Acc: 0.9537
+  val   Loss: 0.1815 Acc: 0.9368
+
+Epoch 27/30
+----------------------------------------
+  train Loss: 0.0499 Acc: 0.9482
+  val   Loss: 0.1817 Acc: 0.9368
+
+Epoch 28/30
+----------------------------------------
+  train Loss: 0.0520 Acc: 0.9428
+  val   Loss: 0.1813 Acc: 0.9425
+
+Epoch 29/30
+----------------------------------------
+  train Loss: 0.0551 Acc: 0.9387
+  val   Loss: 0.1780 Acc: 0.9368
+
+Epoch 30/30
+----------------------------------------
+  train Loss: 0.0311 Acc: 0.9496
+  val   Loss: 0.1753 Acc: 0.9368
+
+[SELESAI] CV fold1 per_rasio 30% - Best Val Acc: 0.9483
+[INFO] Checkpoint disimpan: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\cv\fold1\per_rasio_30pct_fold1.pth.tmp
+D:\S2 UMAYAH\TESIS\Pra Penelitian 2\venv\Lib\site-packages\torch\utils\data\dataloader.py:1102: UserWarning: 'pin_memory' argument is set as true but no accelerator is found, then device pinned memory won't be used.
+  super().__init__(loader)
+[HASIL] fold1/per_rasio/30: val 94.83% | test 91.63% | 41.1 menit | charger tersambung
+[WSM] Bobot: w1(L1)=0.2117, w2(kriteria 2: GM-Ekspansi, atau BN di formula lama)=0.5766, w3(H)=0.2117
+[WSM] Verifikasi: w1+w2+w3 = 1.0000
+[WSM] Skor gabungan dihitung untuk 16 lapisan
+[Pruning] Rasio: 40%
+  Channel total  : 7104
+  Channel dipangkas: 2834
+  Channel tersisa  : 4270
+
+>>> fold1/per_rasio/40 | perkiraan 40 menit | sesi berjalan 455.6 menit
+[TRAIN] 734 gambar, 9 kelas, batch_size=32
+[VAL] 174 gambar, 9 kelas, batch_size=32
+[TEST] 227 gambar, 9 kelas, batch_size=32
+[INFO] Training CV fold1 per_rasio 40% pada cpu, 30 epoch, lr=0.0001
+
+Epoch 1/30
+----------------------------------------
+D:\S2 UMAYAH\TESIS\Pra Penelitian 2\venv\Lib\site-packages\torch\utils\data\dataloader.py:1102: UserWarning: 'pin_memory' argument is set as true but no accelerator is found, then device pinned memory won't be used.
+  super().__init__(loader)
+  train Loss: 0.2888 Acc: 0.8501
+  val   Loss: 0.2667 Acc: 0.8908
+  >> Model terbaik diperbarui! Val Acc: 0.8908
+
+Epoch 2/30
+----------------------------------------
+  train Loss: 0.2052 Acc: 0.8856
+  val   Loss: 0.2469 Acc: 0.9023
+  >> Model terbaik diperbarui! Val Acc: 0.9023
+
+Epoch 3/30
+----------------------------------------
+  train Loss: 0.1417 Acc: 0.9074
+  val   Loss: 0.2026 Acc: 0.9310
+  >> Model terbaik diperbarui! Val Acc: 0.9310
+
+Epoch 4/30
+----------------------------------------
+  train Loss: 0.1138 Acc: 0.9223
+  val   Loss: 0.2147 Acc: 0.9195
+
+Epoch 5/30
+----------------------------------------
+  train Loss: 0.1113 Acc: 0.9210
+  val   Loss: 0.1825 Acc: 0.9368
+  >> Model terbaik diperbarui! Val Acc: 0.9368
+
+Epoch 6/30
+----------------------------------------
+  train Loss: 0.0804 Acc: 0.9251
+  val   Loss: 0.1964 Acc: 0.9310
+
+Epoch 7/30
+----------------------------------------
+  train Loss: 0.0903 Acc: 0.9264
+  val   Loss: 0.2167 Acc: 0.9368
+
+Epoch 8/30
+----------------------------------------
+  train Loss: 0.0819 Acc: 0.9319
+  val   Loss: 0.1955 Acc: 0.9253
+
+Epoch 9/30
+----------------------------------------
+  train Loss: 0.0794 Acc: 0.9360
+  val   Loss: 0.2242 Acc: 0.9080
+
+Epoch 10/30
+----------------------------------------
+  train Loss: 0.0879 Acc: 0.9305
+  val   Loss: 0.2196 Acc: 0.9195
+
+Epoch 11/30
+----------------------------------------
+  train Loss: 0.0583 Acc: 0.9414
+  val   Loss: 0.2213 Acc: 0.9310
+
+Epoch 12/30
+----------------------------------------
+  train Loss: 0.0936 Acc: 0.9292
+  val   Loss: 0.2193 Acc: 0.9253
+
+Epoch 13/30
+----------------------------------------
+  train Loss: 0.0606 Acc: 0.9414
+  val   Loss: 0.2095 Acc: 0.9253
+
+Epoch 14/30
+----------------------------------------
+  train Loss: 0.0533 Acc: 0.9401
+  val   Loss: 0.2061 Acc: 0.9310
+
+Epoch 15/30
+----------------------------------------
+  train Loss: 0.0703 Acc: 0.9373
+  val   Loss: 0.2128 Acc: 0.9138
+
+Epoch 16/30
+----------------------------------------
+  train Loss: 0.0453 Acc: 0.9496
+  val   Loss: 0.2131 Acc: 0.9195
+
+Epoch 17/30
+----------------------------------------
+  train Loss: 0.0473 Acc: 0.9428
+  val   Loss: 0.2037 Acc: 0.9195
+
+Epoch 18/30
+----------------------------------------
+  train Loss: 0.0486 Acc: 0.9455
+  val   Loss: 0.2002 Acc: 0.9368
+
+Epoch 19/30
+----------------------------------------
+  train Loss: 0.0591 Acc: 0.9373
+  val   Loss: 0.1889 Acc: 0.9138
+
+Epoch 20/30
+----------------------------------------
+  train Loss: 0.0498 Acc: 0.9428
+  val   Loss: 0.2014 Acc: 0.9253
+
+Epoch 21/30
+----------------------------------------
+  train Loss: 0.0499 Acc: 0.9414
+  val   Loss: 0.1935 Acc: 0.9310
+
+Epoch 22/30
+----------------------------------------
+  train Loss: 0.0426 Acc: 0.9510
+  val   Loss: 0.1948 Acc: 0.9195
+
+Epoch 23/30
+----------------------------------------
+  train Loss: 0.0540 Acc: 0.9414
+  val   Loss: 0.1914 Acc: 0.9368
+
+Epoch 24/30
+----------------------------------------
+  train Loss: 0.0503 Acc: 0.9455
+  val   Loss: 0.1912 Acc: 0.9310
+
+Epoch 25/30
+----------------------------------------
+  train Loss: 0.0440 Acc: 0.9428
+  val   Loss: 0.1927 Acc: 0.9195
+
+Epoch 26/30
+----------------------------------------
+  train Loss: 0.0593 Acc: 0.9373
+  val   Loss: 0.1965 Acc: 0.9253
+
+Epoch 27/30
+----------------------------------------
+  train Loss: 0.0628 Acc: 0.9401
+  val   Loss: 0.1984 Acc: 0.9253
+
+Epoch 28/30
+----------------------------------------
+  train Loss: 0.0517 Acc: 0.9346
+  val   Loss: 0.1977 Acc: 0.9253
+
+Epoch 29/30
+----------------------------------------
+  train Loss: 0.0455 Acc: 0.9455
+  val   Loss: 0.1864 Acc: 0.9253
+
+Epoch 30/30
+----------------------------------------
+  train Loss: 0.0556 Acc: 0.9387
+  val   Loss: 0.1929 Acc: 0.9368
+
+[SELESAI] CV fold1 per_rasio 40% - Best Val Acc: 0.9368
+[INFO] Checkpoint disimpan: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\cv\fold1\per_rasio_40pct_fold1.pth.tmp
+D:\S2 UMAYAH\TESIS\Pra Penelitian 2\venv\Lib\site-packages\torch\utils\data\dataloader.py:1102: UserWarning: 'pin_memory' argument is set as true but no accelerator is found, then device pinned memory won't be used.
+  super().__init__(loader)
+[HASIL] fold1/per_rasio/40: val 93.68% | test 90.75% | 38.5 menit | charger tersambung
+[WSM] Bobot: w1(L1)=0.5516, w2(kriteria 2: GM-Ekspansi, atau BN di formula lama)=0.3061, w3(H)=0.1424
+[WSM] Verifikasi: w1+w2+w3 = 1.0000
+[WSM] Skor gabungan dihitung untuk 16 lapisan
+[Pruning] Rasio: 50%
+  Channel total  : 7104
+  Channel dipangkas: 3552
+  Channel tersisa  : 3552
+
+>>> fold1/per_rasio/50 | perkiraan 38 menit | sesi berjalan 494.9 menit
+[TRAIN] 734 gambar, 9 kelas, batch_size=32
+[VAL] 174 gambar, 9 kelas, batch_size=32
+[TEST] 227 gambar, 9 kelas, batch_size=32
+[INFO] Training CV fold1 per_rasio 50% pada cpu, 30 epoch, lr=0.0001
+
+Epoch 1/30
+----------------------------------------
+D:\S2 UMAYAH\TESIS\Pra Penelitian 2\venv\Lib\site-packages\torch\utils\data\dataloader.py:1102: UserWarning: 'pin_memory' argument is set as true but no accelerator is found, then device pinned memory won't be used.
+  super().__init__(loader)
+  train Loss: 0.3394 Acc: 0.8488
+  val   Loss: 0.5630 Acc: 0.7931
+  >> Model terbaik diperbarui! Val Acc: 0.7931
+
+Epoch 2/30
+----------------------------------------
+  train Loss: 0.2179 Acc: 0.8856
+  val   Loss: 0.2950 Acc: 0.8908
+  >> Model terbaik diperbarui! Val Acc: 0.8908
+
+Epoch 3/30
+----------------------------------------
+  train Loss: 0.2004 Acc: 0.8815
+  val   Loss: 0.2450 Acc: 0.9138
+  >> Model terbaik diperbarui! Val Acc: 0.9138
+
+Epoch 4/30
+----------------------------------------
+  train Loss: 0.1567 Acc: 0.9019
+  val   Loss: 0.2279 Acc: 0.9080
+
+Epoch 5/30
+----------------------------------------
+  train Loss: 0.1515 Acc: 0.9060
+  val   Loss: 0.2204 Acc: 0.9368
+  >> Model terbaik diperbarui! Val Acc: 0.9368
+
+Epoch 6/30
+----------------------------------------
+  train Loss: 0.1264 Acc: 0.9169
+  val   Loss: 0.2617 Acc: 0.9080
+
+Epoch 7/30
+----------------------------------------
+  train Loss: 0.1255 Acc: 0.9155
+  val   Loss: 0.2315 Acc: 0.9310
+
+Epoch 8/30
+----------------------------------------
+  train Loss: 0.1124 Acc: 0.9169
+  val   Loss: 0.2397 Acc: 0.9138
+
+Epoch 9/30
+----------------------------------------
+  train Loss: 0.0907 Acc: 0.9278
+  val   Loss: 0.2258 Acc: 0.9253
+
+Epoch 10/30
+----------------------------------------
+  train Loss: 0.1114 Acc: 0.9155
+  val   Loss: 0.2147 Acc: 0.9138
+
+Epoch 11/30
+----------------------------------------
+  train Loss: 0.0828 Acc: 0.9305
+  val   Loss: 0.2160 Acc: 0.9080
+
+Epoch 12/30
+----------------------------------------
+  train Loss: 0.0650 Acc: 0.9332
+  val   Loss: 0.2078 Acc: 0.9195
+
+Epoch 13/30
+----------------------------------------
+  train Loss: 0.0762 Acc: 0.9332
+  val   Loss: 0.2050 Acc: 0.9253
+
+Epoch 14/30
+----------------------------------------
+  train Loss: 0.0763 Acc: 0.9319
+  val   Loss: 0.2042 Acc: 0.9310
+
+Epoch 15/30
+----------------------------------------
+  train Loss: 0.0589 Acc: 0.9469
+  val   Loss: 0.2093 Acc: 0.9310
+
+Epoch 16/30
+----------------------------------------
+  train Loss: 0.0559 Acc: 0.9414
+  val   Loss: 0.2077 Acc: 0.9310
+
+Epoch 17/30
+----------------------------------------
+  train Loss: 0.0568 Acc: 0.9428
+  val   Loss: 0.2096 Acc: 0.9310
+
+Epoch 18/30
+----------------------------------------
+  train Loss: 0.0738 Acc: 0.9360
+  val   Loss: 0.2124 Acc: 0.9310
+
+Epoch 19/30
+----------------------------------------
+  train Loss: 0.0647 Acc: 0.9414
+  val   Loss: 0.2091 Acc: 0.9253
+
+Epoch 20/30
+----------------------------------------
+  train Loss: 0.0559 Acc: 0.9401
+  val   Loss: 0.2027 Acc: 0.9310
+
+Epoch 21/30
+----------------------------------------
+  train Loss: 0.0627 Acc: 0.9332
+  val   Loss: 0.2033 Acc: 0.9310
+
+Epoch 22/30
+----------------------------------------
+  train Loss: 0.0568 Acc: 0.9469
+  val   Loss: 0.2020 Acc: 0.9368
+
+Epoch 23/30
+----------------------------------------
+  train Loss: 0.0610 Acc: 0.9360
+  val   Loss: 0.1974 Acc: 0.9368
+
+Epoch 24/30
+----------------------------------------
+  train Loss: 0.0492 Acc: 0.9428
+  val   Loss: 0.2046 Acc: 0.9310
+
+Epoch 25/30
+----------------------------------------
+  train Loss: 0.0611 Acc: 0.9360
+  val   Loss: 0.2031 Acc: 0.9310
+
+Epoch 26/30
+----------------------------------------
+  train Loss: 0.0522 Acc: 0.9428
+  val   Loss: 0.2022 Acc: 0.9368
+
+Epoch 27/30
+----------------------------------------
+  train Loss: 0.0688 Acc: 0.9373
+  val   Loss: 0.2006 Acc: 0.9310
+
+Epoch 28/30
+----------------------------------------
+  train Loss: 0.0576 Acc: 0.9346
+  val   Loss: 0.2028 Acc: 0.9310
+
+Epoch 29/30
+----------------------------------------
+  train Loss: 0.0701 Acc: 0.9373
+  val   Loss: 0.2007 Acc: 0.9368
+
+Epoch 30/30
+----------------------------------------
+  train Loss: 0.0548 Acc: 0.9482
+  val   Loss: 0.2043 Acc: 0.9253
+
+[SELESAI] CV fold1 per_rasio 50% - Best Val Acc: 0.9368
+[INFO] Checkpoint disimpan: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\cv\fold1\per_rasio_50pct_fold1.pth.tmp
+D:\S2 UMAYAH\TESIS\Pra Penelitian 2\venv\Lib\site-packages\torch\utils\data\dataloader.py:1102: UserWarning: 'pin_memory' argument is set as true but no accelerator is found, then device pinned memory won't be used.
+  super().__init__(loader)
+[HASIL] fold1/per_rasio/50: val 93.68% | test 90.75% | 35.7 menit | charger tersambung
+[WSM] Bobot: w1(L1)=0.4428, w2(kriteria 2: GM-Ekspansi, atau BN di formula lama)=0.1143, w3(H)=0.4428
+[WSM] Verifikasi: w1+w2+w3 = 1.0000
+[WSM] Skor gabungan dihitung untuk 16 lapisan
+[Pruning] Rasio: 60%
+  Channel total  : 7104
+  Channel dipangkas: 4257
+  Channel tersisa  : 2847
+
+>>> fold1/per_rasio/60 | perkiraan 35 menit | sesi berjalan 531.4 menit
+[TRAIN] 734 gambar, 9 kelas, batch_size=32
+[VAL] 174 gambar, 9 kelas, batch_size=32
+[TEST] 227 gambar, 9 kelas, batch_size=32
+[INFO] Training CV fold1 per_rasio 60% pada cpu, 30 epoch, lr=0.0001
+
+Epoch 1/30
+----------------------------------------
+D:\S2 UMAYAH\TESIS\Pra Penelitian 2\venv\Lib\site-packages\torch\utils\data\dataloader.py:1102: UserWarning: 'pin_memory' argument is set as true but no accelerator is found, then device pinned memory won't be used.
+  super().__init__(loader)
+  train Loss: 0.8863 Acc: 0.6730
+  val   Loss: 2.0822 Acc: 0.3678
+  >> Model terbaik diperbarui! Val Acc: 0.3678
+
+Epoch 2/30
+----------------------------------------
+  train Loss: 0.4414 Acc: 0.8052
+  val   Loss: 0.4013 Acc: 0.8276
+  >> Model terbaik diperbarui! Val Acc: 0.8276
+
+Epoch 3/30
+----------------------------------------
+  train Loss: 0.3704 Acc: 0.8324
+  val   Loss: 0.3676 Acc: 0.8448
+  >> Model terbaik diperbarui! Val Acc: 0.8448
+
+Epoch 4/30
+----------------------------------------
+  train Loss: 0.2999 Acc: 0.8433
+  val   Loss: 0.3373 Acc: 0.8736
+  >> Model terbaik diperbarui! Val Acc: 0.8736
+
+Epoch 5/30
+----------------------------------------
+  train Loss: 0.2992 Acc: 0.8515
+  val   Loss: 0.2813 Acc: 0.8678
+
+Epoch 6/30
+----------------------------------------
+  train Loss: 0.2162 Acc: 0.8869
+  val   Loss: 0.2621 Acc: 0.9023
+  >> Model terbaik diperbarui! Val Acc: 0.9023
+
+Epoch 7/30
+----------------------------------------
+  train Loss: 0.1932 Acc: 0.8965
+  val   Loss: 0.3039 Acc: 0.8678
+
+Epoch 8/30
+----------------------------------------
+  train Loss: 0.2264 Acc: 0.8733
+  val   Loss: 0.2557 Acc: 0.8678
+
+Epoch 9/30
+----------------------------------------
+  train Loss: 0.1979 Acc: 0.8774
+  val   Loss: 0.2412 Acc: 0.8966
+
+Epoch 10/30
+----------------------------------------
+  train Loss: 0.1737 Acc: 0.8896
+  val   Loss: 0.2708 Acc: 0.9023
+
+Epoch 11/30
+----------------------------------------
+  train Loss: 0.1322 Acc: 0.9142
+  val   Loss: 0.2579 Acc: 0.9023
+
+Epoch 12/30
+----------------------------------------
+  train Loss: 0.1535 Acc: 0.9046
+  val   Loss: 0.2541 Acc: 0.9080
+  >> Model terbaik diperbarui! Val Acc: 0.9080
+
+Epoch 13/30
+----------------------------------------
+  train Loss: 0.1333 Acc: 0.9142
+  val   Loss: 0.2496 Acc: 0.9080
+
+Epoch 14/30
+----------------------------------------
+  train Loss: 0.1411 Acc: 0.9046
+  val   Loss: 0.2345 Acc: 0.9080
+
+Epoch 15/30
+----------------------------------------
+  train Loss: 0.1218 Acc: 0.9196
+  val   Loss: 0.2382 Acc: 0.9023
+
+Epoch 16/30
+----------------------------------------
+  train Loss: 0.1381 Acc: 0.9155
+  val   Loss: 0.2316 Acc: 0.9138
+  >> Model terbaik diperbarui! Val Acc: 0.9138
+
+Epoch 17/30
+----------------------------------------
+  train Loss: 0.1418 Acc: 0.9196
+  val   Loss: 0.2315 Acc: 0.9023
+
+Epoch 18/30
+----------------------------------------
+  train Loss: 0.1230 Acc: 0.9237
+  val   Loss: 0.2268 Acc: 0.9023
+
+Epoch 19/30
+----------------------------------------
+  train Loss: 0.1578 Acc: 0.8978
+  val   Loss: 0.2257 Acc: 0.9138
+
+Epoch 20/30
+----------------------------------------
+  train Loss: 0.1254 Acc: 0.9087
+  val   Loss: 0.2252 Acc: 0.9080
+
+Epoch 21/30
+----------------------------------------
+  train Loss: 0.1219 Acc: 0.9264
+  val   Loss: 0.2290 Acc: 0.9080
+
+Epoch 22/30
+----------------------------------------
+  train Loss: 0.0981 Acc: 0.9223
+  val   Loss: 0.2325 Acc: 0.9080
+
+Epoch 23/30
+----------------------------------------
+  train Loss: 0.1158 Acc: 0.9223
+  val   Loss: 0.2256 Acc: 0.9080
+
+Epoch 24/30
+----------------------------------------
+  train Loss: 0.1203 Acc: 0.9155
+  val   Loss: 0.2229 Acc: 0.9080
+
+Epoch 25/30
+----------------------------------------
+  train Loss: 0.1174 Acc: 0.9196
+  val   Loss: 0.2240 Acc: 0.9023
+
+Epoch 26/30
+----------------------------------------
+  train Loss: 0.1176 Acc: 0.9237
+  val   Loss: 0.2228 Acc: 0.9023
+
+Epoch 27/30
+----------------------------------------
+  train Loss: 0.1502 Acc: 0.9101
+  val   Loss: 0.2277 Acc: 0.9138
+
+Epoch 28/30
+----------------------------------------
+  train Loss: 0.1404 Acc: 0.9114
+  val   Loss: 0.2239 Acc: 0.9138
+
+Epoch 29/30
+----------------------------------------
+  train Loss: 0.0990 Acc: 0.9251
+  val   Loss: 0.2295 Acc: 0.9080
+
+Epoch 30/30
+----------------------------------------
+  train Loss: 0.1511 Acc: 0.9087
+  val   Loss: 0.2267 Acc: 0.9080
+
+[SELESAI] CV fold1 per_rasio 60% - Best Val Acc: 0.9138
+[INFO] Checkpoint disimpan: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\cv\fold1\per_rasio_60pct_fold1.pth.tmp
+D:\S2 UMAYAH\TESIS\Pra Penelitian 2\venv\Lib\site-packages\torch\utils\data\dataloader.py:1102: UserWarning: 'pin_memory' argument is set as true but no accelerator is found, then device pinned memory won't be used.
+  super().__init__(loader)
+[HASIL] fold1/per_rasio/60: val 91.38% | test 88.11% | 33.5 menit | charger tersambung
+[WSM] Bobot: w1(L1)=0.1424, w2(kriteria 2: GM-Ekspansi, atau BN di formula lama)=0.3879, w3(H)=0.4697
+[WSM] Verifikasi: w1+w2+w3 = 1.0000
+[WSM] Skor gabungan dihitung untuk 16 lapisan
+[Pruning] Rasio: 70%
+  Channel total  : 7104
+  Channel dipangkas: 4966
+  Channel tersisa  : 2138
+
+>>> fold1/per_rasio/70 | perkiraan 35 menit | sesi berjalan 565.6 menit
+[TRAIN] 734 gambar, 9 kelas, batch_size=32
+[VAL] 174 gambar, 9 kelas, batch_size=32
+[TEST] 227 gambar, 9 kelas, batch_size=32
+[INFO] Training CV fold1 per_rasio 70% pada cpu, 30 epoch, lr=0.0001
+
+Epoch 1/30
+----------------------------------------
+D:\S2 UMAYAH\TESIS\Pra Penelitian 2\venv\Lib\site-packages\torch\utils\data\dataloader.py:1102: UserWarning: 'pin_memory' argument is set as true but no accelerator is found, then device pinned memory won't be used.
+  super().__init__(loader)
+  train Loss: 2.0209 Acc: 0.4414
+  val   Loss: 3.1972 Acc: 0.2471
+  >> Model terbaik diperbarui! Val Acc: 0.2471
+
+Epoch 2/30
+----------------------------------------
+  train Loss: 0.8751 Acc: 0.6757
+  val   Loss: 0.8541 Acc: 0.6897
+  >> Model terbaik diperbarui! Val Acc: 0.6897
+
+Epoch 3/30
+----------------------------------------
+  train Loss: 0.6967 Acc: 0.7098
+  val   Loss: 0.6445 Acc: 0.7529
+  >> Model terbaik diperbarui! Val Acc: 0.7529
+
+Epoch 4/30
+----------------------------------------
+  train Loss: 0.5895 Acc: 0.7466
+  val   Loss: 0.5666 Acc: 0.7874
+  >> Model terbaik diperbarui! Val Acc: 0.7874
+
+Epoch 5/30
+----------------------------------------
+  train Loss: 0.5416 Acc: 0.7738
+  val   Loss: 0.4867 Acc: 0.7816
+
+Epoch 6/30
+----------------------------------------
+  train Loss: 0.4774 Acc: 0.7725
+  val   Loss: 0.4844 Acc: 0.7931
+  >> Model terbaik diperbarui! Val Acc: 0.7931
+
+Epoch 7/30
+----------------------------------------
+  train Loss: 0.4366 Acc: 0.7997
+  val   Loss: 0.4444 Acc: 0.8046
+  >> Model terbaik diperbarui! Val Acc: 0.8046
+
+Epoch 8/30
+----------------------------------------
+  train Loss: 0.3933 Acc: 0.8147
+  val   Loss: 0.4095 Acc: 0.8333
+  >> Model terbaik diperbarui! Val Acc: 0.8333
+
+Epoch 9/30
+----------------------------------------
+  train Loss: 0.3694 Acc: 0.8297
+  val   Loss: 0.3572 Acc: 0.8448
+  >> Model terbaik diperbarui! Val Acc: 0.8448
+
+Epoch 10/30
+----------------------------------------
+  train Loss: 0.3494 Acc: 0.8338
+  val   Loss: 0.4002 Acc: 0.8333
+
+Epoch 11/30
+----------------------------------------
+  train Loss: 0.3362 Acc: 0.8243
+  val   Loss: 0.3662 Acc: 0.8448
+
+Epoch 12/30
+----------------------------------------
+  train Loss: 0.3433 Acc: 0.8311
+  val   Loss: 0.3617 Acc: 0.8391
+
+Epoch 13/30
+----------------------------------------
+  train Loss: 0.2803 Acc: 0.8692
+  val   Loss: 0.3560 Acc: 0.8391
+
+Epoch 14/30
+----------------------------------------
+  train Loss: 0.3124 Acc: 0.8447
+  val   Loss: 0.3562 Acc: 0.8448
+
+Epoch 15/30
+----------------------------------------
+  train Loss: 0.2912 Acc: 0.8610
+  val   Loss: 0.3470 Acc: 0.8391
+
+Epoch 16/30
+----------------------------------------
+  train Loss: 0.3000 Acc: 0.8515
+  val   Loss: 0.3469 Acc: 0.8391
+
+Epoch 17/30
+----------------------------------------
+  train Loss: 0.2865 Acc: 0.8556
+  val   Loss: 0.3502 Acc: 0.8448
+
+Epoch 18/30
+----------------------------------------
+  train Loss: 0.3156 Acc: 0.8447
+  val   Loss: 0.3479 Acc: 0.8391
+
+Epoch 19/30
+----------------------------------------
+  train Loss: 0.3039 Acc: 0.8556
+  val   Loss: 0.3357 Acc: 0.8391
+
+Epoch 20/30
+----------------------------------------
+  train Loss: 0.2665 Acc: 0.8610
+  val   Loss: 0.3300 Acc: 0.8506
+  >> Model terbaik diperbarui! Val Acc: 0.8506
+
+Epoch 21/30
+----------------------------------------
+  train Loss: 0.3181 Acc: 0.8433
+  val   Loss: 0.3333 Acc: 0.8621
+  >> Model terbaik diperbarui! Val Acc: 0.8621
+
+Epoch 22/30
+----------------------------------------
+  train Loss: 0.2573 Acc: 0.8665
+  val   Loss: 0.3332 Acc: 0.8448
+
+Epoch 23/30
+----------------------------------------
+  train Loss: 0.2765 Acc: 0.8651
+  val   Loss: 0.3325 Acc: 0.8448
+
+Epoch 24/30
+----------------------------------------
+  train Loss: 0.2779 Acc: 0.8692
+  val   Loss: 0.3250 Acc: 0.8563
+
+Epoch 25/30
+----------------------------------------
+  train Loss: 0.2751 Acc: 0.8542
+  val   Loss: 0.3379 Acc: 0.8506
+
+Epoch 26/30
+----------------------------------------
+  train Loss: 0.2522 Acc: 0.8665
+  val   Loss: 0.3388 Acc: 0.8391
+
+Epoch 27/30
+----------------------------------------
+  train Loss: 0.2999 Acc: 0.8501
+  val   Loss: 0.3282 Acc: 0.8391
+
+Epoch 28/30
+----------------------------------------
+  train Loss: 0.2557 Acc: 0.8706
+  val   Loss: 0.3243 Acc: 0.8448
+
+Epoch 29/30
+----------------------------------------
+  train Loss: 0.2686 Acc: 0.8583
+  val   Loss: 0.3312 Acc: 0.8563
+
+Epoch 30/30
+----------------------------------------
+  train Loss: 0.2761 Acc: 0.8515
+  val   Loss: 0.3302 Acc: 0.8506
+
+[SELESAI] CV fold1 per_rasio 70% - Best Val Acc: 0.8621
+[INFO] Checkpoint disimpan: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\cv\fold1\per_rasio_70pct_fold1.pth.tmp
+D:\S2 UMAYAH\TESIS\Pra Penelitian 2\venv\Lib\site-packages\torch\utils\data\dataloader.py:1102: UserWarning: 'pin_memory' argument is set as true but no accelerator is found, then device pinned memory won't be used.
+  super().__init__(loader)
+[HASIL] fold1/per_rasio/70: val 86.21% | test 84.14% | 31.3 menit | charger tersambung
+
+[SESI SELESAI] batas 10.5 jam: unit berikutnya fold2/baseline/0 butuh ~54 menit, sisa 32 menit | unit sesi ini: 15 | total selesai 30/150
+[HOLD-OUT AKHIR SESI] 1468 berkas | hilang 0 | baru 0 | berubah 0 -> UTUH

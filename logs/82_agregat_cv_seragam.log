@@ -1,0 +1,23 @@
+﻿========================================================================================================
+PER-RASIO vs BOBOT SERAGAM, CV 5 FOLD (rencana CLAUDE.md butir 19, commit 5a76aac)
+========================================================================================================
+sel disalin dari Per-rasio (mask identik): tidak ada
+rasio            PR       seragam  selisih  b.utama       kelas utama  b.pas   kelas pelengkap  +/0/-  >=2pp ser terburuk
+  10%  94.45+/-2.15  94.27+/-1.56    +0.18     2.65            setara   0.67            setara 3/1/1   False        False
+  20%  94.01+/-1.83  94.10+/-1.11    -0.09     2.14            setara   0.90            setara 2/0/3   False        False
+  30%  94.19+/-1.98  93.66+/-1.41    +0.53     2.43            setara   0.79            setara 3/1/1   False        False
+  40%  92.95+/-2.27  91.89+/-2.65    +1.06     3.49            setara   0.67  Per-rasio unggul 4/1/0   False        False
+  50%  90.66+/-2.44  91.28+/-2.05    -0.62     3.19            setara   1.01            setara 1/0/4   False        False
+  60%  86.87+/-3.03  88.72+/-2.80    -1.85     4.12            setara   3.07            setara 1/0/4   False        False
+  70%  85.20+/-1.88  85.29+/-2.52    -0.09     3.15            setara   2.10            setara 3/1/1   False        False
+
+Per fold (Per-rasio dikurangi seragam, pp):
+   10%: +0.00 +0.88 +0.44 +0.44 -0.88
+   20%: -0.88 +0.88 +0.88 -0.44 -0.88
+   30%: -0.44 +1.32 +1.32 +0.44 +0.00
+   40%: +1.32 +0.00 +1.32 +0.88 +1.76
+   50%: +0.88 -1.76 -0.44 -0.44 -1.32
+   60%: +3.08 -5.29 -2.20 -1.76 -3.08
+   70%: +0.00 +0.44 +0.44 -3.52 +2.20
+
+[SELESAI] D:\S2 UMAYAH\TESIS\Pra Penelitian 2\outputs\cv_seragam\agregat_cv_seragam.json

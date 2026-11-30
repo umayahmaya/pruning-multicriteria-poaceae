@@ -1,0 +1,328 @@
+{
+  "deskripsi": "Per-rasio vs bobot seragam pada CV 5 fold MobileNetV2 (CLAUDE.md butir 19). Fakta saja.",
+  "rencana_dikunci": "commit 5a76aac, 2026-11-23 12:05:40",
+  "dibuat": "2026-11-24T19:34:59",
+  "mode_uji": false,
+  "ddof": 1,
+  "citra_uji_per_fold": 227,
+  "aturan": "di dalam batas bila |selisih| <= batas, Per-rasio unggul bila selisih > batas, seragam unggul bila selisih < -batas, selain itu setara. Seri terburuk dihitung terburuk.",
+  "sel_disalin_dari_per_rasio": [],
+  "per_rasio": {
+    "10%": {
+      "per_rasio_per_fold": [
+        93.3920704845815,
+        95.59471365638767,
+        95.59471365638767,
+        96.47577092511013,
+        91.18942731277532
+      ],
+      "seragam_per_fold": [
+        93.3920704845815,
+        94.7136563876652,
+        95.15418502202643,
+        96.0352422907489,
+        92.07048458149781
+      ],
+      "mean_per_rasio": 94.44933920704845,
+      "std_per_rasio": 2.149129677119028,
+      "mean_seragam": 94.27312775330395,
+      "std_seragam": 1.5575039233183814,
+      "selisih_pp": 0.1762114537445001,
+      "selisih_per_fold_pp": [
+        0.0,
+        0.881057268722472,
+        0.4405286343612431,
+        0.4405286343612289,
+        -0.8810572687224862
+      ],
+      "batas_utama_pp": 2.654162172932522,
+      "klasifikasi_utama": "setara",
+      "batas_pelengkap_pp": 0.6680947527798818,
+      "klasifikasi_pelengkap": "setara",
+      "fold_positif": 3,
+      "fold_nol": 1,
+      "fold_negatif": 1,
+      "abs_selisih_mencapai_2pp": false,
+      "seragam_terburuk_vs_L1_GM_Ent": false,
+      "terburuk_di_antara_4": [
+        "Entropi"
+      ],
+      "mean_kriteria_tunggal": {
+        "L1": 93.48017621145375,
+        "GM-Ekspansi": 93.568281938326,
+        "Entropi": 93.12775330396475
+      }
+    },
+    "20%": {
+      "per_rasio_per_fold": [
+        92.07048458149781,
+        96.0352422907489,
+        95.15418502202643,
+        94.7136563876652,
+        92.07048458149781
+      ],
+      "seragam_per_fold": [
+        92.95154185022027,
+        95.15418502202643,
+        94.27312775330397,
+        95.15418502202643,
+        92.95154185022027
+      ],
+      "mean_per_rasio": 94.00881057268722,
+      "std_per_rasio": 1.8323025852938621,
+      "mean_seragam": 94.09691629955947,
+      "std_seragam": 1.105718096741065,
+      "selisih_pp": -0.08810572687224294,
+      "selisih_per_fold_pp": [
+        -0.8810572687224578,
+        0.881057268722472,
+        0.8810572687224578,
+        -0.4405286343612289,
+        -0.8810572687224578
+      ],
+      "batas_utama_pp": 2.140080669866268,
+      "klasifikasi_utama": "setara",
+      "batas_pelengkap_pp": 0.9028150454589898,
+      "klasifikasi_pelengkap": "setara",
+      "fold_positif": 2,
+      "fold_nol": 0,
+      "fold_negatif": 3,
+      "abs_selisih_mencapai_2pp": false,
+      "seragam_terburuk_vs_L1_GM_Ent": false,
+      "terburuk_di_antara_4": [
+        "Entropi"
+      ],
+      "mean_kriteria_tunggal": {
+        "L1": 93.215859030837,
+        "GM-Ekspansi": 93.92070484581497,
+        "Entropi": 92.77533039647578
+      }
+    },
+    "30%": {
+      "per_rasio_per_fold": [
+        91.62995594713657,
+        95.59471365638767,
+        95.15418502202643,
+        96.0352422907489,
+        92.51101321585902
+      ],
+      "seragam_per_fold": [
+        92.07048458149781,
+        94.27312775330397,
+        93.83259911894272,
+        95.59471365638767,
+        92.51101321585902
+      ],
+      "mean_per_rasio": 94.18502202643171,
+      "std_per_rasio": 1.9799299607263645,
+      "mean_seragam": 93.65638766519824,
+      "std_seragam": 1.4138155538221329,
+      "selisih_pp": 0.5286343612334719,
+      "selisih_per_fold_pp": [
+        -0.4405286343612431,
+        1.321585903083701,
+        1.321585903083701,
+        0.4405286343612289,
+        0.0
+      ],
+      "batas_utama_pp": 2.4328989024641543,
+      "klasifikasi_utama": "setara",
+      "batas_pelengkap_pp": 0.7880415779734976,
+      "klasifikasi_pelengkap": "setara",
+      "fold_positif": 3,
+      "fold_nol": 1,
+      "fold_negatif": 1,
+      "abs_selisih_mencapai_2pp": false,
+      "seragam_terburuk_vs_L1_GM_Ent": false,
+      "terburuk_di_antara_4": [
+        "L1",
+        "Entropi"
+      ],
+      "mean_kriteria_tunggal": {
+        "L1": 92.68722466960352,
+        "GM-Ekspansi": 94.36123348017621,
+        "Entropi": 92.68722466960352
+      }
+    },
+    "40%": {
+      "per_rasio_per_fold": [
+        90.7488986784141,
+        93.3920704845815,
+        92.95154185022027,
+        96.47577092511013,
+        91.18942731277532
+      ],
+      "seragam_per_fold": [
+        89.42731277533039,
+        93.3920704845815,
+        91.62995594713657,
+        95.59471365638767,
+        89.42731277533039
+      ],
+      "mean_per_rasio": 92.95154185022025,
+      "std_per_rasio": 2.2677599429486786,
+      "mean_seragam": 91.89427312775331,
+      "std_seragam": 2.6541621729325255,
+      "selisih_pp": 1.0572687224669437,
+      "selisih_per_fold_pp": [
+        1.321585903083701,
+        0.0,
+        1.321585903083701,
+        0.8810572687224578,
+        1.7621145374449299
+      ],
+      "batas_utama_pp": 3.49103308478572,
+      "klasifikasi_utama": "setara",
+      "batas_pelengkap_pp": 0.668094752779872,
+      "klasifikasi_pelengkap": "Per-rasio unggul",
+      "fold_positif": 4,
+      "fold_nol": 1,
+      "fold_negatif": 0,
+      "abs_selisih_mencapai_2pp": false,
+      "seragam_terburuk_vs_L1_GM_Ent": false,
+      "terburuk_di_antara_4": [
+        "Entropi"
+      ],
+      "mean_kriteria_tunggal": {
+        "L1": 92.33480176211454,
+        "GM-Ekspansi": 93.65638766519824,
+        "Entropi": 91.54185022026432
+      }
+    },
+    "50%": {
+      "per_rasio_per_fold": [
+        90.7488986784141,
+        87.66519823788546,
+        92.07048458149781,
+        93.83259911894272,
+        88.98678414096916
+      ],
+      "seragam_per_fold": [
+        89.86784140969164,
+        89.42731277533039,
+        92.51101321585902,
+        94.27312775330397,
+        90.30837004405286
+      ],
+      "mean_per_rasio": 90.66079295154185,
+      "std_per_rasio": 2.440862586289879,
+      "mean_seragam": 91.27753303964758,
+      "std_seragam": 2.0521259381237202,
+      "selisih_pp": -0.616740088105729,
+      "selisih_per_fold_pp": [
+        0.8810572687224578,
+        -1.7621145374449299,
+        -0.4405286343612147,
+        -0.4405286343612431,
+        -1.321585903083701
+      ],
+      "batas_utama_pp": 3.1888918186526607,
+      "klasifikasi_utama": "setara",
+      "batas_pelengkap_pp": 1.0141730778168538,
+      "klasifikasi_pelengkap": "setara",
+      "fold_positif": 1,
+      "fold_nol": 0,
+      "fold_negatif": 4,
+      "abs_selisih_mencapai_2pp": false,
+      "seragam_terburuk_vs_L1_GM_Ent": false,
+      "terburuk_di_antara_4": [
+        "Entropi"
+      ],
+      "mean_kriteria_tunggal": {
+        "L1": 91.18942731277532,
+        "GM-Ekspansi": 91.54185022026432,
+        "Entropi": 90.22026431718062
+      }
+    },
+    "60%": {
+      "per_rasio_per_fold": [
+        88.10572687224669,
+        83.25991189427313,
+        88.54625550660793,
+        90.30837004405286,
+        84.14096916299559
+      ],
+      "seragam_per_fold": [
+        85.02202643171806,
+        88.54625550660793,
+        90.7488986784141,
+        92.07048458149781,
+        87.22466960352423
+      ],
+      "mean_per_rasio": 86.87224669603525,
+      "std_per_rasio": 3.0265311078973873,
+      "mean_seragam": 88.72246696035242,
+      "std_seragam": 2.796576255172492,
+      "selisih_pp": -1.8502202643171728,
+      "selisih_per_fold_pp": [
+        3.083700440528631,
+        -5.286343612334804,
+        -2.2026431718061588,
+        -1.762114537444944,
+        -3.083700440528645
+      ],
+      "batas_utama_pp": 4.120768047107867,
+      "klasifikasi_utama": "setara",
+      "batas_pelengkap_pp": 3.074246047994344,
+      "klasifikasi_pelengkap": "setara",
+      "fold_positif": 1,
+      "fold_nol": 0,
+      "fold_negatif": 4,
+      "abs_selisih_mencapai_2pp": false,
+      "seragam_terburuk_vs_L1_GM_Ent": false,
+      "terburuk_di_antara_4": [
+        "Entropi"
+      ],
+      "mean_kriteria_tunggal": {
+        "L1": 87.84140969162996,
+        "GM-Ekspansi": 88.37004405286343,
+        "Entropi": 86.78414096916299
+      }
+    },
+    "70%": {
+      "per_rasio_per_fold": [
+        84.14096916299559,
+        82.81938325991189,
+        87.66519823788546,
+        85.02202643171806,
+        86.34361233480176
+      ],
+      "seragam_per_fold": [
+        84.14096916299559,
+        82.37885462555066,
+        87.22466960352423,
+        88.54625550660793,
+        84.14096916299559
+      ],
+      "mean_per_rasio": 85.19823788546256,
+      "std_per_rasio": 1.8845153864499973,
+      "mean_seragam": 85.2863436123348,
+      "std_seragam": 2.5229640640134585,
+      "selisih_pp": -0.08810572687224294,
+      "selisih_per_fold_pp": [
+        0.0,
+        0.4405286343612289,
+        0.4405286343612289,
+        -3.524229074889874,
+        2.202643171806173
+      ],
+      "batas_utama_pp": 3.14908651994036,
+      "klasifikasi_utama": "setara",
+      "batas_pelengkap_pp": 2.098877400805571,
+      "klasifikasi_pelengkap": "setara",
+      "fold_positif": 3,
+      "fold_nol": 1,
+      "fold_negatif": 1,
+      "abs_selisih_mencapai_2pp": false,
+      "seragam_terburuk_vs_L1_GM_Ent": false,
+      "terburuk_di_antara_4": [
+        "GM-Ekspansi"
+      ],
+      "mean_kriteria_tunggal": {
+        "L1": 81.67400881057269,
+        "GM-Ekspansi": 81.23348017621146,
+        "Entropi": 84.49339207048459
+      }
+    }
+  }
+}

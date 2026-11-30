@@ -1,5 +1,6 @@
 venv/
 venv_mobile/
+venv_dok/
 dataset/
 dataset_split/
 checkpoints/*.pth
@@ -13,6 +14,11 @@ checkpoints/cv/
 !outputs/cv/
 outputs/cv/*
 !outputs/cv/*.json
+# Bobot seragam pada CV (CLAUDE.md butir 19, versi jurnal)
+checkpoints/cv_seragam/
+!outputs/cv_seragam/
+outputs/cv_seragam/*
+!outputs/cv_seragam/*.json
 android_assets/*.pte
 demo_sidang/*.jpg
 demo_sidang/*.jpeg

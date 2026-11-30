@@ -1,0 +1,10 @@
+tensor state_dict: 314 | berbeda: 0
+riwayat identik: True | best_acc 0.867816091954023 vs 0.867816091954023
+val          identik: True
+test         identik: True
+num_params   identik: True
+mask_sha256  identik: True
+sha256       identik: True
+mask berkas identik byte: True
+akurasi val 86.7816 / test 85.4626 | params 1513575
+HASIL: IDENTIK BIT PER BIT

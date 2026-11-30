@@ -1,0 +1,5160 @@
+{
+  "deskripsi": "Bobot seragam 1/3 pada CV 5 fold MobileNetV2 (CLAUDE.md butir 19, untuk versi jurnal). Protokol identik skrip 73 (fungsi diimpor).",
+  "rencana_dikunci": "commit 5a76aac, 2026-11-23 12:05:40",
+  "dibuat": "2026-11-23T13:15:22",
+  "unit": {
+    "fold1/seragam/10": {
+      "status": "selesai",
+      "fold": 1,
+      "metode": "seragam",
+      "rasio_persen": 10,
+      "seed": 42,
+      "epochs": 30,
+      "lr": 0.0001,
+      "checkpoint": "checkpoints/cv_seragam/fold1/seragam_10pct_fold1.pth",
+      "sha256": "4e474f0487856bb026997e82cb44fbc6a60216ceac0403ad14f853c7526beae5",
+      "num_params": 2055492,
+      "val": {
+        "accuracy": 0.9712643678160919,
+        "benar": 169,
+        "total": 174,
+        "f1_weighted": 0.9715324077393043
+      },
+      "test": {
+        "accuracy": 0.933920704845815,
+        "benar": 212,
+        "total": 227,
+        "f1_weighted": 0.9337364318468767,
+        "confusion_matrix": [
+          [
+            23,
+            0,
+            0,
+            0,
+            0,
+            0,
+            3,
+            0,
+            0
+          ],
+          [
+            0,
+            26,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            23,
+            2,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            24,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            25,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            24,
+            0,
+            1,
+            0
+          ],
+          [
+            5,
+            0,
+            0,
+            0,
+            0,
+            0,
+            20,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            2,
+            0,
+            22,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            25
+          ]
+        ]
+      },
+      "durasi_training_detik": 5351.65806722641,
+      "selesai_pada": "2026-11-23T14:45:33",
+      "diagnostik_awal_run": {
+        "performa_cpu_persen": 70,
+        "baterai_persen": 50,
+        "status_baterai": 1,
+        "suhu_zona_termal_c": [
+          49.9
+        ],
+        "charger": "BATERAI"
+      },
+      "sha256_skrip": "b5d2d0c090b1fcee616c90eab30dd88558101596667a180bbfd247bb875e879f",
+      "catatan": "waktu inferensi tidak diukur, protokol identik skrip 73",
+      "mask_berkas": "checkpoints/cv_seragam/fold1/mask_seragam_10pct_fold1.pt",
+      "mask_sha256": "42ca2153a22ba0104e8ae99980682f34bcc8ccbfc777278d0fdb3c21741fd60f",
+      "bobot": {
+        "w_l1": 0.3333333333333333,
+        "w_gm": 0.3333333333333333,
+        "w_entropi": 0.3333333333333333
+      },
+      "sha256_skrip_73": "01501a4fb5d0d7276bcfa3b57dceb161f514a2a6baeb5b5e837d2d88ed357d5c"
+    },
+    "fold1/seragam/20": {
+      "status": "selesai",
+      "fold": 1,
+      "metode": "seragam",
+      "rasio_persen": 20,
+      "seed": 42,
+      "epochs": 30,
+      "lr": 0.0001,
+      "checkpoint": "checkpoints/cv_seragam/fold1/seragam_20pct_fold1.pth",
+      "sha256": "68e5a3031a05655069b41635a5e4c3d58f95f6e6217a3947e810d7d678a1af84",
+      "num_params": 1874851,
+      "val": {
+        "accuracy": 0.9655172413793104,
+        "benar": 168,
+        "total": 174,
+        "f1_weighted": 0.9658523115209406
+      },
+      "test": {
+        "accuracy": 0.9295154185022027,
+        "benar": 211,
+        "total": 227,
+        "f1_weighted": 0.9293867306812119,
+        "confusion_matrix": [
+          [
+            22,
+            0,
+            0,
+            0,
+            0,
+            0,
+            4,
+            0,
+            0
+          ],
+          [
+            0,
+            26,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            23,
+            2,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            25,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            25,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            24,
+            0,
+            1,
+            0
+          ],
+          [
+            6,
+            0,
+            0,
+            0,
+            0,
+            0,
+            19,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            2,
+            0,
+            22,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            25
+          ]
+        ]
+      },
+      "durasi_training_detik": 3395.4177095890045,
+      "selesai_pada": "2026-11-23T15:43:05",
+      "diagnostik_awal_run": {
+        "performa_cpu_persen": 124,
+        "baterai_persen": 71,
+        "status_baterai": 2,
+        "suhu_zona_termal_c": [
+          68.9
+        ],
+        "charger": "tersambung"
+      },
+      "sha256_skrip": "b5d2d0c090b1fcee616c90eab30dd88558101596667a180bbfd247bb875e879f",
+      "catatan": "waktu inferensi tidak diukur, protokol identik skrip 73",
+      "mask_berkas": "checkpoints/cv_seragam/fold1/mask_seragam_20pct_fold1.pt",
+      "mask_sha256": "3b7f0b19d611d27ea5847d03872b0cd89fd99255db9d04daa2782b52afd2786a",
+      "bobot": {
+        "w_l1": 0.3333333333333333,
+        "w_gm": 0.3333333333333333,
+        "w_entropi": 0.3333333333333333
+      },
+      "sha256_skrip_73": "01501a4fb5d0d7276bcfa3b57dceb161f514a2a6baeb5b5e837d2d88ed357d5c"
+    },
+    "fold1/seragam/30": {
+      "status": "selesai",
+      "fold": 1,
+      "metode": "seragam",
+      "rasio_persen": 30,
+      "seed": 42,
+      "epochs": 30,
+      "lr": 0.0001,
+      "checkpoint": "checkpoints/cv_seragam/fold1/seragam_30pct_fold1.pth",
+      "sha256": "6ade92c70b3a3b608e982c0cffd9651e834266d7da06ebd5b21eee66f9e7c7ed",
+      "num_params": 1694216,
+      "val": {
+        "accuracy": 0.9655172413793104,
+        "benar": 168,
+        "total": 174,
+        "f1_weighted": 0.9656259707983845
+      },
+      "test": {
+        "accuracy": 0.920704845814978,
+        "benar": 209,
+        "total": 227,
+        "f1_weighted": 0.9213529993678742,
+        "confusion_matrix": [
+          [
+            21,
+            0,
+            0,
+            0,
+            0,
+            0,
+            5,
+            0,
+            0
+          ],
+          [
+            0,
+            26,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            23,
+            2,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            25,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            1,
+            0,
+            23,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            0,
+            0,
+            24,
+            0,
+            0,
+            0
+          ],
+          [
+            4,
+            0,
+            0,
+            0,
+            0,
+            0,
+            21,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            2,
+            0,
+            22,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            24
+          ]
+        ]
+      },
+      "durasi_training_detik": 11178.864470005035,
+      "selesai_pada": "2026-11-23T18:51:06",
+      "diagnostik_awal_run": {
+        "performa_cpu_persen": 79,
+        "baterai_persen": 99,
+        "status_baterai": 2,
+        "suhu_zona_termal_c": [
+          65.9
+        ],
+        "charger": "tersambung"
+      },
+      "sha256_skrip": "b5d2d0c090b1fcee616c90eab30dd88558101596667a180bbfd247bb875e879f",
+      "catatan": "waktu inferensi tidak diukur, protokol identik skrip 73",
+      "mask_berkas": "checkpoints/cv_seragam/fold1/mask_seragam_30pct_fold1.pt",
+      "mask_sha256": "5f92150a5c29e41f5aa7ba3632b6ff35ac621b831a09e4b1272f866fc62f9735",
+      "bobot": {
+        "w_l1": 0.3333333333333333,
+        "w_gm": 0.3333333333333333,
+        "w_entropi": 0.3333333333333333
+      },
+      "sha256_skrip_73": "01501a4fb5d0d7276bcfa3b57dceb161f514a2a6baeb5b5e837d2d88ed357d5c"
+    },
+    "fold1/seragam/40": {
+      "status": "selesai",
+      "fold": 1,
+      "metode": "seragam",
+      "rasio_persen": 40,
+      "seed": 42,
+      "epochs": 30,
+      "lr": 0.0001,
+      "checkpoint": "checkpoints/cv_seragam/fold1/seragam_40pct_fold1.pth",
+      "sha256": "c96455a43197cbf6b81c14ee1880b571f9c4e79429246cb1e7bbd79f63fd984e",
+      "num_params": 1513575,
+      "val": {
+        "accuracy": 0.9425287356321839,
+        "benar": 164,
+        "total": 174,
+        "f1_weighted": 0.9430862560172906
+      },
+      "test": {
+        "accuracy": 0.8942731277533039,
+        "benar": 203,
+        "total": 227,
+        "f1_weighted": 0.8944222554851482,
+        "confusion_matrix": [
+          [
+            21,
+            0,
+            0,
+            0,
+            1,
+            0,
+            4,
+            0,
+            0
+          ],
+          [
+            0,
+            26,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            23,
+            2,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            26,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            0,
+            24,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            21,
+            0,
+            4,
+            0
+          ],
+          [
+            7,
+            0,
+            0,
+            0,
+            0,
+            0,
+            18,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            0,
+            0,
+            2,
+            0,
+            21,
+            0
+          ],
+          [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            23
+          ]
+        ]
+      },
+      "durasi_training_detik": 3430.077681541443,
+      "selesai_pada": "2026-11-23T19:49:13",
+      "diagnostik_awal_run": {
+        "performa_cpu_persen": 64,
+        "baterai_persen": 71,
+        "status_baterai": 1,
+        "suhu_zona_termal_c": [
+          54.9
+        ],
+        "charger": "BATERAI"
+      },
+      "sha256_skrip": "b5d2d0c090b1fcee616c90eab30dd88558101596667a180bbfd247bb875e879f",
+      "catatan": "waktu inferensi tidak diukur, protokol identik skrip 73",
+      "mask_berkas": "checkpoints/cv_seragam/fold1/mask_seragam_40pct_fold1.pt",
+      "mask_sha256": "b27e4a3ae791718f9575140ad3d4af6447383e0d668dbbd5b822e77ff65d5e98",
+      "bobot": {
+        "w_l1": 0.3333333333333333,
+        "w_gm": 0.3333333333333333,
+        "w_entropi": 0.3333333333333333
+      },
+      "sha256_skrip_73": "01501a4fb5d0d7276bcfa3b57dceb161f514a2a6baeb5b5e837d2d88ed357d5c"
+    },
+    "fold1/seragam/50": {
+      "status": "selesai",
+      "fold": 1,
+      "metode": "seragam",
+      "rasio_persen": 50,
+      "seed": 42,
+      "epochs": 30,
+      "lr": 0.0001,
+      "checkpoint": "checkpoints/cv_seragam/fold1/seragam_50pct_fold1.pth",
+      "sha256": "0aa3fdce82ace09814e0c9a701a7a30ab046cac298e7eefe4bd93fd599a2717e",
+      "num_params": 1331945,
+      "val": {
+        "accuracy": 0.9137931034482759,
+        "benar": 159,
+        "total": 174,
+        "f1_weighted": 0.914423631665011
+      },
+      "test": {
+        "accuracy": 0.8986784140969163,
+        "benar": 204,
+        "total": 227,
+        "f1_weighted": 0.899966802112162,
+        "confusion_matrix": [
+          [
+            22,
+            0,
+            0,
+            0,
+            0,
+            0,
+            4,
+            0,
+            0
+          ],
+          [
+            0,
+            26,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            23,
+            2,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            26,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            2,
+            0,
+            0,
+            0,
+            23,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            23,
+            0,
+            2,
+            0
+          ],
+          [
+            7,
+            0,
+            0,
+            0,
+            0,
+            0,
+            18,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            2,
+            0,
+            21,
+            1
+          ],
+          [
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            1,
+            22
+          ]
+        ]
+      },
+      "durasi_training_detik": 3190.2034578323364,
+      "selesai_pada": "2026-11-23T20:43:26",
+      "diagnostik_awal_run": {
+        "performa_cpu_persen": 69,
+        "baterai_persen": 95,
+        "status_baterai": 2,
+        "suhu_zona_termal_c": [
+          77.9
+        ],
+        "charger": "tersambung"
+      },
+      "sha256_skrip": "b5d2d0c090b1fcee616c90eab30dd88558101596667a180bbfd247bb875e879f",
+      "catatan": "waktu inferensi tidak diukur, protokol identik skrip 73",
+      "mask_berkas": "checkpoints/cv_seragam/fold1/mask_seragam_50pct_fold1.pt",
+      "mask_sha256": "a3663ec2907e839a54f3cf8a5c7e054c69c15e98eeedb204759dacd195e1fd9b",
+      "bobot": {
+        "w_l1": 0.3333333333333333,
+        "w_gm": 0.3333333333333333,
+        "w_entropi": 0.3333333333333333
+      },
+      "sha256_skrip_73": "01501a4fb5d0d7276bcfa3b57dceb161f514a2a6baeb5b5e837d2d88ed357d5c"
+    },
+    "fold1/seragam/60": {
+      "status": "selesai",
+      "fold": 1,
+      "metode": "seragam",
+      "rasio_persen": 60,
+      "seed": 42,
+      "epochs": 30,
+      "lr": 0.0001,
+      "checkpoint": "checkpoints/cv_seragam/fold1/seragam_60pct_fold1.pth",
+      "sha256": "a6722acf14f40fdeed4a893e52714692176d306b90b5ad2786fb5a5d552fae86",
+      "num_params": 1152036,
+      "val": {
+        "accuracy": 0.8850574712643678,
+        "benar": 154,
+        "total": 174,
+        "f1_weighted": 0.8843523576071936
+      },
+      "test": {
+        "accuracy": 0.8502202643171806,
+        "benar": 193,
+        "total": 227,
+        "f1_weighted": 0.8509400823471827,
+        "confusion_matrix": [
+          [
+            18,
+            0,
+            0,
+            0,
+            1,
+            0,
+            7,
+            0,
+            0
+          ],
+          [
+            0,
+            25,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            23,
+            2,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            23,
+            2,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            2,
+            0,
+            0,
+            0,
+            22,
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            21,
+            0,
+            4,
+            0
+          ],
+          [
+            4,
+            0,
+            0,
+            0,
+            0,
+            0,
+            21,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            2,
+            0,
+            21,
+            1
+          ],
+          [
+            1,
+            0,
+            2,
+            0,
+            0,
+            2,
+            0,
+            1,
+            19
+          ]
+        ]
+      },
+      "durasi_training_detik": 4731.8680255413055,
+      "selesai_pada": "2026-11-23T22:03:40",
+      "diagnostik_awal_run": {
+        "performa_cpu_persen": 96,
+        "baterai_persen": 100,
+        "status_baterai": 2,
+        "suhu_zona_termal_c": [
+          76.9
+        ],
+        "charger": "tersambung"
+      },
+      "sha256_skrip": "b5d2d0c090b1fcee616c90eab30dd88558101596667a180bbfd247bb875e879f",
+      "catatan": "waktu inferensi tidak diukur, protokol identik skrip 73",
+      "mask_berkas": "checkpoints/cv_seragam/fold1/mask_seragam_60pct_fold1.pt",
+      "mask_sha256": "cdde9aed628a5528f63485dbfa1bef2f5c0be3338fd68a3cff32b66fd5e19463",
+      "bobot": {
+        "w_l1": 0.3333333333333333,
+        "w_gm": 0.3333333333333333,
+        "w_entropi": 0.3333333333333333
+      },
+      "sha256_skrip_73": "01501a4fb5d0d7276bcfa3b57dceb161f514a2a6baeb5b5e837d2d88ed357d5c"
+    },
+    "fold1/seragam/70": {
+      "status": "selesai",
+      "fold": 1,
+      "metode": "seragam",
+      "rasio_persen": 70,
+      "seed": 42,
+      "epochs": 30,
+      "lr": 0.0001,
+      "checkpoint": "checkpoints/cv_seragam/fold1/seragam_70pct_fold1.pth",
+      "sha256": "dde1bdea022ebaf642c77f51dfedf622fd6b48c6ccfc69ca24dff7a765951de5",
+      "num_params": 971395,
+      "val": {
+        "accuracy": 0.8850574712643678,
+        "benar": 154,
+        "total": 174,
+        "f1_weighted": 0.8851104219388101
+      },
+      "test": {
+        "accuracy": 0.8414096916299559,
+        "benar": 191,
+        "total": 227,
+        "f1_weighted": 0.8420208575576361,
+        "confusion_matrix": [
+          [
+            18,
+            0,
+            0,
+            0,
+            1,
+            0,
+            7,
+            0,
+            0
+          ],
+          [
+            0,
+            23,
+            2,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            22,
+            3,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            25,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            0,
+            0,
+            21,
+            1,
+            2,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            22,
+            0,
+            2,
+            1
+          ],
+          [
+            4,
+            0,
+            0,
+            0,
+            0,
+            0,
+            21,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            0,
+            0,
+            3,
+            0,
+            19,
+            1
+          ],
+          [
+            1,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            3,
+            20
+          ]
+        ]
+      },
+      "durasi_training_detik": 2193.800458908081,
+      "selesai_pada": "2026-11-23T22:41:03",
+      "diagnostik_awal_run": {
+        "performa_cpu_persen": 89,
+        "baterai_persen": 55,
+        "status_baterai": 2,
+        "suhu_zona_termal_c": [
+          60.9
+        ],
+        "charger": "tersambung"
+      },
+      "sha256_skrip": "b5d2d0c090b1fcee616c90eab30dd88558101596667a180bbfd247bb875e879f",
+      "catatan": "waktu inferensi tidak diukur, protokol identik skrip 73",
+      "mask_berkas": "checkpoints/cv_seragam/fold1/mask_seragam_70pct_fold1.pt",
+      "mask_sha256": "904083963686fd8a31cc8f2455670e83b0a0cb2733c3ad2291169c05973fff0c",
+      "bobot": {
+        "w_l1": 0.3333333333333333,
+        "w_gm": 0.3333333333333333,
+        "w_entropi": 0.3333333333333333
+      },
+      "sha256_skrip_73": "01501a4fb5d0d7276bcfa3b57dceb161f514a2a6baeb5b5e837d2d88ed357d5c"
+    },
+    "fold2/seragam/10": {
+      "status": "selesai",
+      "fold": 2,
+      "metode": "seragam",
+      "rasio_persen": 10,
+      "seed": 42,
+      "epochs": 30,
+      "lr": 0.0001,
+      "checkpoint": "checkpoints/cv_seragam/fold2/seragam_10pct_fold2.pth",
+      "sha256": "58e53e17ceb7af228ceb7fe1ee515ed54e7512f2eebd520a6d7b9c8f2790e3ff",
+      "num_params": 2055492,
+      "val": {
+        "accuracy": 0.9597701149425287,
+        "benar": 167,
+        "total": 174,
+        "f1_weighted": 0.9595971194700829
+      },
+      "test": {
+        "accuracy": 0.947136563876652,
+        "benar": 215,
+        "total": 227,
+        "f1_weighted": 0.9474362259008248,
+        "confusion_matrix": [
+          [
+            25,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            26,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            25,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            24,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            0,
+            0,
+            25,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            23,
+            0,
+            2,
+            0
+          ],
+          [
+            5,
+            0,
+            0,
+            0,
+            0,
+            0,
+            20,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            23,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            24
+          ]
+        ]
+      },
+      "durasi_training_detik": 3260.0344457626343,
+      "selesai_pada": "2026-11-23T23:36:17",
+      "diagnostik_awal_run": {
+        "performa_cpu_persen": 75,
+        "baterai_persen": 87,
+        "status_baterai": 2,
+        "suhu_zona_termal_c": [
+          69.9
+        ],
+        "charger": "tersambung"
+      },
+      "sha256_skrip": "b5d2d0c090b1fcee616c90eab30dd88558101596667a180bbfd247bb875e879f",
+      "catatan": "waktu inferensi tidak diukur, protokol identik skrip 73",
+      "mask_berkas": "checkpoints/cv_seragam/fold2/mask_seragam_10pct_fold2.pt",
+      "mask_sha256": "78f09672961dc0390804934cc7596a428364b6bcee677c342e0641d99f50e6f7",
+      "bobot": {
+        "w_l1": 0.3333333333333333,
+        "w_gm": 0.3333333333333333,
+        "w_entropi": 0.3333333333333333
+      },
+      "sha256_skrip_73": "01501a4fb5d0d7276bcfa3b57dceb161f514a2a6baeb5b5e837d2d88ed357d5c"
+    },
+    "fold2/seragam/20": {
+      "status": "selesai",
+      "fold": 2,
+      "metode": "seragam",
+      "rasio_persen": 20,
+      "seed": 42,
+      "epochs": 30,
+      "lr": 0.0001,
+      "checkpoint": "checkpoints/cv_seragam/fold2/seragam_20pct_fold2.pth",
+      "sha256": "fc075e7d1ae024ff69a0e1b2706d8f477b4d9415a53e5a3c672672a19b5ee506",
+      "num_params": 1874851,
+      "val": {
+        "accuracy": 0.9655172413793104,
+        "benar": 168,
+        "total": 174,
+        "f1_weighted": 0.965462582010101
+      },
+      "test": {
+        "accuracy": 0.9515418502202643,
+        "benar": 216,
+        "total": 227,
+        "f1_weighted": 0.9516495355085148,
+        "confusion_matrix": [
+          [
+            24,
+            0,
+            0,
+            0,
+            1,
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            26,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            25,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            24,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            0,
+            0,
+            25,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            24,
+            0,
+            1,
+            0
+          ],
+          [
+            5,
+            0,
+            0,
+            0,
+            0,
+            0,
+            20,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            23,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            25
+          ]
+        ]
+      },
+      "durasi_training_detik": 2982.115502357483,
+      "selesai_pada": "2026-11-24T00:26:53",
+      "diagnostik_awal_run": {
+        "performa_cpu_persen": 76,
+        "baterai_persen": 100,
+        "status_baterai": 2,
+        "suhu_zona_termal_c": [
+          72.9
+        ],
+        "charger": "tersambung"
+      },
+      "sha256_skrip": "b5d2d0c090b1fcee616c90eab30dd88558101596667a180bbfd247bb875e879f",
+      "catatan": "waktu inferensi tidak diukur, protokol identik skrip 73",
+      "mask_berkas": "checkpoints/cv_seragam/fold2/mask_seragam_20pct_fold2.pt",
+      "mask_sha256": "12841a22c2be7ad9556cce4dd2f682d1b5eb593ec7d8dbf4317677f0e8269a02",
+      "bobot": {
+        "w_l1": 0.3333333333333333,
+        "w_gm": 0.3333333333333333,
+        "w_entropi": 0.3333333333333333
+      },
+      "sha256_skrip_73": "01501a4fb5d0d7276bcfa3b57dceb161f514a2a6baeb5b5e837d2d88ed357d5c"
+    },
+    "fold2/seragam/30": {
+      "status": "selesai",
+      "fold": 2,
+      "metode": "seragam",
+      "rasio_persen": 30,
+      "seed": 42,
+      "epochs": 30,
+      "lr": 0.0001,
+      "checkpoint": "checkpoints/cv_seragam/fold2/seragam_30pct_fold2.pth",
+      "sha256": "ad911c028d220eb4e335e4d5dcad2b97c179470fdca955030e48b4fa1211eef1",
+      "num_params": 1694216,
+      "val": {
+        "accuracy": 0.9655172413793104,
+        "benar": 168,
+        "total": 174,
+        "f1_weighted": 0.9656456757592167
+      },
+      "test": {
+        "accuracy": 0.9427312775330396,
+        "benar": 214,
+        "total": 227,
+        "f1_weighted": 0.9429741083566718,
+        "confusion_matrix": [
+          [
+            25,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            26,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            25,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            24,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            0,
+            0,
+            25,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            23,
+            0,
+            1,
+            1
+          ],
+          [
+            4,
+            0,
+            0,
+            0,
+            0,
+            0,
+            21,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            0,
+            0,
+            1,
+            0,
+            22,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            2,
+            0,
+            0,
+            23
+          ]
+        ]
+      },
+      "durasi_training_detik": 2793.015724658966,
+      "selesai_pada": "2026-11-24T01:14:19",
+      "diagnostik_awal_run": {
+        "performa_cpu_persen": 74,
+        "baterai_persen": 100,
+        "status_baterai": 2,
+        "suhu_zona_termal_c": [
+          71.9
+        ],
+        "charger": "tersambung"
+      },
+      "sha256_skrip": "b5d2d0c090b1fcee616c90eab30dd88558101596667a180bbfd247bb875e879f",
+      "catatan": "waktu inferensi tidak diukur, protokol identik skrip 73",
+      "mask_berkas": "checkpoints/cv_seragam/fold2/mask_seragam_30pct_fold2.pt",
+      "mask_sha256": "889fffdcac9bfabdf70a211f720f00cacad777d5642e386e61e14a7c5ec68983",
+      "bobot": {
+        "w_l1": 0.3333333333333333,
+        "w_gm": 0.3333333333333333,
+        "w_entropi": 0.3333333333333333
+      },
+      "sha256_skrip_73": "01501a4fb5d0d7276bcfa3b57dceb161f514a2a6baeb5b5e837d2d88ed357d5c"
+    },
+    "fold2/seragam/40": {
+      "status": "selesai",
+      "fold": 2,
+      "metode": "seragam",
+      "rasio_persen": 40,
+      "seed": 42,
+      "epochs": 30,
+      "lr": 0.0001,
+      "checkpoint": "checkpoints/cv_seragam/fold2/seragam_40pct_fold2.pth",
+      "sha256": "e0b3684097f4babfc0492d87274404a08f000d94a93a2f2ac2d3815732f90915",
+      "num_params": 1513575,
+      "val": {
+        "accuracy": 0.9597701149425287,
+        "benar": 167,
+        "total": 174,
+        "f1_weighted": 0.9597051864293243
+      },
+      "test": {
+        "accuracy": 0.933920704845815,
+        "benar": 212,
+        "total": 227,
+        "f1_weighted": 0.933647691563906,
+        "confusion_matrix": [
+          [
+            25,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            26,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            24,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            2,
+            23,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            0,
+            0,
+            25,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            21,
+            0,
+            3,
+            1
+          ],
+          [
+            6,
+            0,
+            0,
+            0,
+            0,
+            0,
+            19,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            24,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            25
+          ]
+        ]
+      },
+      "durasi_training_detik": 2594.269619703293,
+      "selesai_pada": "2026-11-24T01:58:24",
+      "diagnostik_awal_run": {
+        "performa_cpu_persen": 65,
+        "baterai_persen": 100,
+        "status_baterai": 2,
+        "suhu_zona_termal_c": [
+          71.9
+        ],
+        "charger": "tersambung"
+      },
+      "sha256_skrip": "b5d2d0c090b1fcee616c90eab30dd88558101596667a180bbfd247bb875e879f",
+      "catatan": "waktu inferensi tidak diukur, protokol identik skrip 73",
+      "mask_berkas": "checkpoints/cv_seragam/fold2/mask_seragam_40pct_fold2.pt",
+      "mask_sha256": "cefb70c6758cc41137e4b45fa4ba9b32a6e7b0107d398b2015327c2d1ee0e5aa",
+      "bobot": {
+        "w_l1": 0.3333333333333333,
+        "w_gm": 0.3333333333333333,
+        "w_entropi": 0.3333333333333333
+      },
+      "sha256_skrip_73": "01501a4fb5d0d7276bcfa3b57dceb161f514a2a6baeb5b5e837d2d88ed357d5c"
+    },
+    "fold2/seragam/50": {
+      "status": "selesai",
+      "fold": 2,
+      "metode": "seragam",
+      "rasio_persen": 50,
+      "seed": 42,
+      "epochs": 30,
+      "lr": 0.0001,
+      "checkpoint": "checkpoints/cv_seragam/fold2/seragam_50pct_fold2.pth",
+      "sha256": "c5c95073502b06fc1bfbfd6a800fb5f3495429fdf87f3aa2fdc91e00cebc6cac",
+      "num_params": 1331945,
+      "val": {
+        "accuracy": 0.9367816091954023,
+        "benar": 163,
+        "total": 174,
+        "f1_weighted": 0.9369901484977669
+      },
+      "test": {
+        "accuracy": 0.8942731277533039,
+        "benar": 203,
+        "total": 227,
+        "f1_weighted": 0.8943046622419323,
+        "confusion_matrix": [
+          [
+            23,
+            0,
+            0,
+            0,
+            0,
+            0,
+            2,
+            0,
+            1
+          ],
+          [
+            0,
+            26,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            22,
+            2,
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            24,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            0,
+            0,
+            25,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            1,
+            0,
+            20,
+            0,
+            4,
+            0
+          ],
+          [
+            7,
+            0,
+            0,
+            0,
+            0,
+            0,
+            18,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            0,
+            0,
+            1,
+            0,
+            22,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            2,
+            0,
+            0,
+            23
+          ]
+        ]
+      },
+      "durasi_training_detik": 2421.427683353424,
+      "selesai_pada": "2026-11-24T02:39:37",
+      "diagnostik_awal_run": {
+        "performa_cpu_persen": 75,
+        "baterai_persen": 100,
+        "status_baterai": 2,
+        "suhu_zona_termal_c": [
+          70.9
+        ],
+        "charger": "tersambung"
+      },
+      "sha256_skrip": "b5d2d0c090b1fcee616c90eab30dd88558101596667a180bbfd247bb875e879f",
+      "catatan": "waktu inferensi tidak diukur, protokol identik skrip 73",
+      "mask_berkas": "checkpoints/cv_seragam/fold2/mask_seragam_50pct_fold2.pt",
+      "mask_sha256": "8c0e1ec43496f8c627d5a8a6390e779346de5e9b49faf932f2487e6c0d3c768a",
+      "bobot": {
+        "w_l1": 0.3333333333333333,
+        "w_gm": 0.3333333333333333,
+        "w_entropi": 0.3333333333333333
+      },
+      "sha256_skrip_73": "01501a4fb5d0d7276bcfa3b57dceb161f514a2a6baeb5b5e837d2d88ed357d5c"
+    },
+    "fold2/seragam/60": {
+      "status": "selesai",
+      "fold": 2,
+      "metode": "seragam",
+      "rasio_persen": 60,
+      "seed": 42,
+      "epochs": 30,
+      "lr": 0.0001,
+      "checkpoint": "checkpoints/cv_seragam/fold2/seragam_60pct_fold2.pth",
+      "sha256": "eec8a54fd80e4825a0ab6f0d9c5d0d01870189e6a0a592ed2382795629bb0a57",
+      "num_params": 1152036,
+      "val": {
+        "accuracy": 0.8793103448275862,
+        "benar": 153,
+        "total": 174,
+        "f1_weighted": 0.8782020004377574
+      },
+      "test": {
+        "accuracy": 0.8854625550660793,
+        "benar": 201,
+        "total": 227,
+        "f1_weighted": 0.8857240896622623,
+        "confusion_matrix": [
+          [
+            23,
+            0,
+            0,
+            0,
+            1,
+            0,
+            2,
+            0,
+            0
+          ],
+          [
+            0,
+            26,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            22,
+            2,
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            2,
+            22,
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            1,
+            25,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            20,
+            0,
+            5,
+            0
+          ],
+          [
+            5,
+            0,
+            0,
+            0,
+            1,
+            0,
+            19,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            2,
+            0,
+            0,
+            0,
+            0,
+            22,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            2,
+            0,
+            1,
+            22
+          ]
+        ]
+      },
+      "durasi_training_detik": 2270.4988136291504,
+      "selesai_pada": "2026-11-24T03:18:17",
+      "diagnostik_awal_run": {
+        "performa_cpu_persen": 85,
+        "baterai_persen": 100,
+        "status_baterai": 2,
+        "suhu_zona_termal_c": [
+          68.9
+        ],
+        "charger": "tersambung"
+      },
+      "sha256_skrip": "b5d2d0c090b1fcee616c90eab30dd88558101596667a180bbfd247bb875e879f",
+      "catatan": "waktu inferensi tidak diukur, protokol identik skrip 73",
+      "mask_berkas": "checkpoints/cv_seragam/fold2/mask_seragam_60pct_fold2.pt",
+      "mask_sha256": "ac034657bfad78f36096c50bd0868cc73c6162f36543e0ec5d92316edddc313c",
+      "bobot": {
+        "w_l1": 0.3333333333333333,
+        "w_gm": 0.3333333333333333,
+        "w_entropi": 0.3333333333333333
+      },
+      "sha256_skrip_73": "01501a4fb5d0d7276bcfa3b57dceb161f514a2a6baeb5b5e837d2d88ed357d5c"
+    },
+    "fold2/seragam/70": {
+      "status": "selesai",
+      "fold": 2,
+      "metode": "seragam",
+      "rasio_persen": 70,
+      "seed": 42,
+      "epochs": 30,
+      "lr": 0.0001,
+      "checkpoint": "checkpoints/cv_seragam/fold2/seragam_70pct_fold2.pth",
+      "sha256": "902a1df94944ba4dc71baea48f1ab2112c6401db318985ee31a421662a6b2fb6",
+      "num_params": 971395,
+      "val": {
+        "accuracy": 0.8448275862068966,
+        "benar": 147,
+        "total": 174,
+        "f1_weighted": 0.8450700367055657
+      },
+      "test": {
+        "accuracy": 0.8237885462555066,
+        "benar": 187,
+        "total": 227,
+        "f1_weighted": 0.8241665771737553,
+        "confusion_matrix": [
+          [
+            21,
+            0,
+            0,
+            0,
+            0,
+            0,
+            5,
+            0,
+            0
+          ],
+          [
+            0,
+            25,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            21,
+            2,
+            0,
+            0,
+            0,
+            1,
+            1
+          ],
+          [
+            1,
+            0,
+            5,
+            19,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            1,
+            25,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            1,
+            0,
+            18,
+            0,
+            5,
+            1
+          ],
+          [
+            7,
+            0,
+            0,
+            0,
+            1,
+            0,
+            17,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            1,
+            1,
+            0,
+            0,
+            21,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            0,
+            0,
+            2,
+            0,
+            2,
+            20
+          ]
+        ]
+      },
+      "durasi_training_detik": 2109.3990364074707,
+      "selesai_pada": "2026-11-24T03:54:16",
+      "diagnostik_awal_run": {
+        "performa_cpu_persen": 78,
+        "baterai_persen": 100,
+        "status_baterai": 2,
+        "suhu_zona_termal_c": [
+          68.9
+        ],
+        "charger": "tersambung"
+      },
+      "sha256_skrip": "b5d2d0c090b1fcee616c90eab30dd88558101596667a180bbfd247bb875e879f",
+      "catatan": "waktu inferensi tidak diukur, protokol identik skrip 73",
+      "mask_berkas": "checkpoints/cv_seragam/fold2/mask_seragam_70pct_fold2.pt",
+      "mask_sha256": "c7095ad3f044a55e76c8dd8704c5eb80703e223ef3a2f525f591751918f0725e",
+      "bobot": {
+        "w_l1": 0.3333333333333333,
+        "w_gm": 0.3333333333333333,
+        "w_entropi": 0.3333333333333333
+      },
+      "sha256_skrip_73": "01501a4fb5d0d7276bcfa3b57dceb161f514a2a6baeb5b5e837d2d88ed357d5c"
+    },
+    "fold3/seragam/10": {
+      "status": "selesai",
+      "fold": 3,
+      "metode": "seragam",
+      "rasio_persen": 10,
+      "seed": 42,
+      "epochs": 30,
+      "lr": 0.0001,
+      "checkpoint": "checkpoints/cv_seragam/fold3/seragam_10pct_fold3.pth",
+      "sha256": "610293db686be3cde5a7f2c7cecf274d1b4bb87de4ecf59011393e65de047fdb",
+      "num_params": 2055492,
+      "val": {
+        "accuracy": 0.9540229885057471,
+        "benar": 166,
+        "total": 174,
+        "f1_weighted": 0.9542363792363793
+      },
+      "test": {
+        "accuracy": 0.9515418502202643,
+        "benar": 216,
+        "total": 227,
+        "f1_weighted": 0.9512874804299604,
+        "confusion_matrix": [
+          [
+            23,
+            0,
+            0,
+            0,
+            0,
+            0,
+            3,
+            0,
+            0
+          ],
+          [
+            0,
+            25,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            22,
+            2,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            26,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            26,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            25,
+            0,
+            0,
+            0
+          ],
+          [
+            2,
+            0,
+            0,
+            0,
+            0,
+            0,
+            22,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            3,
+            0,
+            22,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            25
+          ]
+        ]
+      },
+      "durasi_training_detik": 3187.9317965507507,
+      "selesai_pada": "2026-11-24T04:48:18",
+      "diagnostik_awal_run": {
+        "performa_cpu_persen": 65,
+        "baterai_persen": 100,
+        "status_baterai": 2,
+        "suhu_zona_termal_c": [
+          70.9
+        ],
+        "charger": "tersambung"
+      },
+      "sha256_skrip": "b5d2d0c090b1fcee616c90eab30dd88558101596667a180bbfd247bb875e879f",
+      "catatan": "waktu inferensi tidak diukur, protokol identik skrip 73",
+      "mask_berkas": "checkpoints/cv_seragam/fold3/mask_seragam_10pct_fold3.pt",
+      "mask_sha256": "023e37a09eabe6bd91f47625efa278af5c44bd0759d3f52b2c0b5fe785da1bce",
+      "bobot": {
+        "w_l1": 0.3333333333333333,
+        "w_gm": 0.3333333333333333,
+        "w_entropi": 0.3333333333333333
+      },
+      "sha256_skrip_73": "01501a4fb5d0d7276bcfa3b57dceb161f514a2a6baeb5b5e837d2d88ed357d5c"
+    },
+    "fold3/seragam/20": {
+      "status": "selesai",
+      "fold": 3,
+      "metode": "seragam",
+      "rasio_persen": 20,
+      "seed": 42,
+      "epochs": 30,
+      "lr": 0.0001,
+      "checkpoint": "checkpoints/cv_seragam/fold3/seragam_20pct_fold3.pth",
+      "sha256": "60bc6507eeb302ab6b6319510ea3a0b6121491143968d331b64b3cd3f6a5a0aa",
+      "num_params": 1874851,
+      "val": {
+        "accuracy": 0.9540229885057471,
+        "benar": 166,
+        "total": 174,
+        "f1_weighted": 0.9542696359349009
+      },
+      "test": {
+        "accuracy": 0.9427312775330396,
+        "benar": 214,
+        "total": 227,
+        "f1_weighted": 0.942487603618257,
+        "confusion_matrix": [
+          [
+            22,
+            0,
+            0,
+            0,
+            0,
+            0,
+            4,
+            0,
+            0
+          ],
+          [
+            0,
+            25,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            22,
+            2,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            26,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            26,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            24,
+            0,
+            1,
+            0
+          ],
+          [
+            2,
+            0,
+            0,
+            0,
+            0,
+            0,
+            22,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            3,
+            0,
+            22,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            25
+          ]
+        ]
+      },
+      "durasi_training_detik": 3014.083067178726,
+      "selesai_pada": "2026-11-24T05:39:26",
+      "diagnostik_awal_run": {
+        "performa_cpu_persen": 102,
+        "baterai_persen": 100,
+        "status_baterai": 2,
+        "suhu_zona_termal_c": [
+          69.9
+        ],
+        "charger": "tersambung"
+      },
+      "sha256_skrip": "b5d2d0c090b1fcee616c90eab30dd88558101596667a180bbfd247bb875e879f",
+      "catatan": "waktu inferensi tidak diukur, protokol identik skrip 73",
+      "mask_berkas": "checkpoints/cv_seragam/fold3/mask_seragam_20pct_fold3.pt",
+      "mask_sha256": "8fc0754ab6343a1382204bcea0a7d3ec623c4dc210e8f60ba87f2428b11ddf73",
+      "bobot": {
+        "w_l1": 0.3333333333333333,
+        "w_gm": 0.3333333333333333,
+        "w_entropi": 0.3333333333333333
+      },
+      "sha256_skrip_73": "01501a4fb5d0d7276bcfa3b57dceb161f514a2a6baeb5b5e837d2d88ed357d5c"
+    },
+    "fold3/seragam/30": {
+      "status": "selesai",
+      "fold": 3,
+      "metode": "seragam",
+      "rasio_persen": 30,
+      "seed": 42,
+      "epochs": 30,
+      "lr": 0.0001,
+      "checkpoint": "checkpoints/cv_seragam/fold3/seragam_30pct_fold3.pth",
+      "sha256": "2c220a58dbfcb5485e6fc4c66cfe73ed3895bdc583533b1061c1bfbbabbe55b7",
+      "num_params": 1694216,
+      "val": {
+        "accuracy": 0.9482758620689655,
+        "benar": 165,
+        "total": 174,
+        "f1_weighted": 0.9484945637805182
+      },
+      "test": {
+        "accuracy": 0.9383259911894273,
+        "benar": 213,
+        "total": 227,
+        "f1_weighted": 0.9380900224483587,
+        "confusion_matrix": [
+          [
+            23,
+            0,
+            0,
+            0,
+            0,
+            0,
+            3,
+            0,
+            0
+          ],
+          [
+            0,
+            25,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            21,
+            3,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            26,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            26,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            1,
+            0,
+            23,
+            0,
+            1,
+            0
+          ],
+          [
+            2,
+            0,
+            0,
+            0,
+            0,
+            0,
+            22,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            3,
+            0,
+            22,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            25
+          ]
+        ]
+      },
+      "durasi_training_detik": 2823.761556625366,
+      "selesai_pada": "2026-11-24T06:27:22",
+      "diagnostik_awal_run": {
+        "performa_cpu_persen": 66,
+        "baterai_persen": 100,
+        "status_baterai": 2,
+        "suhu_zona_termal_c": [
+          69.9
+        ],
+        "charger": "tersambung"
+      },
+      "sha256_skrip": "b5d2d0c090b1fcee616c90eab30dd88558101596667a180bbfd247bb875e879f",
+      "catatan": "waktu inferensi tidak diukur, protokol identik skrip 73",
+      "mask_berkas": "checkpoints/cv_seragam/fold3/mask_seragam_30pct_fold3.pt",
+      "mask_sha256": "626f175de858c39e70d91588947400d4d393baa54cccbc5db75d73676f9d846d",
+      "bobot": {
+        "w_l1": 0.3333333333333333,
+        "w_gm": 0.3333333333333333,
+        "w_entropi": 0.3333333333333333
+      },
+      "sha256_skrip_73": "01501a4fb5d0d7276bcfa3b57dceb161f514a2a6baeb5b5e837d2d88ed357d5c"
+    },
+    "fold3/seragam/40": {
+      "status": "selesai",
+      "fold": 3,
+      "metode": "seragam",
+      "rasio_persen": 40,
+      "seed": 42,
+      "epochs": 30,
+      "lr": 0.0001,
+      "checkpoint": "checkpoints/cv_seragam/fold3/seragam_40pct_fold3.pth",
+      "sha256": "9a3f0668ab5edb8490ab29348ddbd21cc17ec1b6f91c41a49c4eb0a6c4bb9199",
+      "num_params": 1513575,
+      "val": {
+        "accuracy": 0.9482758620689655,
+        "benar": 165,
+        "total": 174,
+        "f1_weighted": 0.9485225094981192
+      },
+      "test": {
+        "accuracy": 0.9162995594713657,
+        "benar": 208,
+        "total": 227,
+        "f1_weighted": 0.9167752391750733,
+        "confusion_matrix": [
+          [
+            22,
+            0,
+            0,
+            0,
+            0,
+            0,
+            4,
+            0,
+            0
+          ],
+          [
+            0,
+            25,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            21,
+            3,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            26,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            0,
+            0,
+            25,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            1,
+            0,
+            23,
+            0,
+            1,
+            0
+          ],
+          [
+            2,
+            0,
+            0,
+            0,
+            0,
+            0,
+            22,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            3,
+            0,
+            22,
+            0
+          ],
+          [
+            1,
+            0,
+            0,
+            0,
+            0,
+            2,
+            0,
+            0,
+            22
+          ]
+        ]
+      },
+      "durasi_training_detik": 2631.6835906505585,
+      "selesai_pada": "2026-11-24T07:12:05",
+      "diagnostik_awal_run": {
+        "performa_cpu_persen": 76,
+        "baterai_persen": 100,
+        "status_baterai": 2,
+        "suhu_zona_termal_c": [
+          70.9
+        ],
+        "charger": "tersambung"
+      },
+      "sha256_skrip": "b5d2d0c090b1fcee616c90eab30dd88558101596667a180bbfd247bb875e879f",
+      "catatan": "waktu inferensi tidak diukur, protokol identik skrip 73",
+      "mask_berkas": "checkpoints/cv_seragam/fold3/mask_seragam_40pct_fold3.pt",
+      "mask_sha256": "41d49e70790a8ea379772bcc6cd221dce7ff7284aa94176e0d2764e51418c499",
+      "bobot": {
+        "w_l1": 0.3333333333333333,
+        "w_gm": 0.3333333333333333,
+        "w_entropi": 0.3333333333333333
+      },
+      "sha256_skrip_73": "01501a4fb5d0d7276bcfa3b57dceb161f514a2a6baeb5b5e837d2d88ed357d5c"
+    },
+    "fold3/seragam/50": {
+      "status": "selesai",
+      "fold": 3,
+      "metode": "seragam",
+      "rasio_persen": 50,
+      "seed": 42,
+      "epochs": 30,
+      "lr": 0.0001,
+      "checkpoint": "checkpoints/cv_seragam/fold3/seragam_50pct_fold3.pth",
+      "sha256": "0b3876c91049f2a521e292b072d019963dc1dfebae9c480304443ab41ead9a5b",
+      "num_params": 1331945,
+      "val": {
+        "accuracy": 0.9310344827586207,
+        "benar": 162,
+        "total": 174,
+        "f1_weighted": 0.9311540466511761
+      },
+      "test": {
+        "accuracy": 0.9251101321585903,
+        "benar": 210,
+        "total": 227,
+        "f1_weighted": 0.925143291775839,
+        "confusion_matrix": [
+          [
+            22,
+            0,
+            0,
+            0,
+            0,
+            0,
+            4,
+            0,
+            0
+          ],
+          [
+            0,
+            25,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            22,
+            2,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            26,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            0,
+            0,
+            25,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            1,
+            23,
+            0,
+            1,
+            0
+          ],
+          [
+            2,
+            0,
+            0,
+            0,
+            0,
+            0,
+            22,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            0,
+            0,
+            2,
+            0,
+            22,
+            0
+          ],
+          [
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            23
+          ]
+        ]
+      },
+      "durasi_training_detik": 2470.899228334427,
+      "selesai_pada": "2026-11-24T07:54:07",
+      "diagnostik_awal_run": {
+        "performa_cpu_persen": 70,
+        "baterai_persen": 100,
+        "status_baterai": 2,
+        "suhu_zona_termal_c": [
+          66.9
+        ],
+        "charger": "tersambung"
+      },
+      "sha256_skrip": "b5d2d0c090b1fcee616c90eab30dd88558101596667a180bbfd247bb875e879f",
+      "catatan": "waktu inferensi tidak diukur, protokol identik skrip 73",
+      "mask_berkas": "checkpoints/cv_seragam/fold3/mask_seragam_50pct_fold3.pt",
+      "mask_sha256": "d60f99ea1396c22f7f3692f2e0e1dd8d18f8b32b14b5f274474d96f3df368888",
+      "bobot": {
+        "w_l1": 0.3333333333333333,
+        "w_gm": 0.3333333333333333,
+        "w_entropi": 0.3333333333333333
+      },
+      "sha256_skrip_73": "01501a4fb5d0d7276bcfa3b57dceb161f514a2a6baeb5b5e837d2d88ed357d5c"
+    },
+    "fold3/seragam/60": {
+      "status": "selesai",
+      "fold": 3,
+      "metode": "seragam",
+      "rasio_persen": 60,
+      "seed": 42,
+      "epochs": 30,
+      "lr": 0.0001,
+      "checkpoint": "checkpoints/cv_seragam/fold3/seragam_60pct_fold3.pth",
+      "sha256": "5282917199a9ab9104730f6079f0bf34c4099164671fc03e4f0854ccde459e5f",
+      "num_params": 1152036,
+      "val": {
+        "accuracy": 0.9252873563218391,
+        "benar": 161,
+        "total": 174,
+        "f1_weighted": 0.925625171160223
+      },
+      "test": {
+        "accuracy": 0.9074889867841409,
+        "benar": 206,
+        "total": 227,
+        "f1_weighted": 0.9079779404073157,
+        "confusion_matrix": [
+          [
+            21,
+            0,
+            0,
+            0,
+            0,
+            0,
+            5,
+            0,
+            0
+          ],
+          [
+            0,
+            25,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            22,
+            2,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            26,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            1,
+            0,
+            24,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            1,
+            0,
+            23,
+            0,
+            1,
+            0
+          ],
+          [
+            4,
+            0,
+            0,
+            0,
+            0,
+            0,
+            20,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            1,
+            0,
+            1,
+            0,
+            22,
+            1
+          ],
+          [
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            23
+          ]
+        ]
+      },
+      "durasi_training_detik": 2297.106623649597,
+      "selesai_pada": "2026-11-24T08:33:16",
+      "diagnostik_awal_run": {
+        "performa_cpu_persen": 75,
+        "baterai_persen": 100,
+        "status_baterai": 2,
+        "suhu_zona_termal_c": [
+          69.9
+        ],
+        "charger": "tersambung"
+      },
+      "sha256_skrip": "b5d2d0c090b1fcee616c90eab30dd88558101596667a180bbfd247bb875e879f",
+      "catatan": "waktu inferensi tidak diukur, protokol identik skrip 73",
+      "mask_berkas": "checkpoints/cv_seragam/fold3/mask_seragam_60pct_fold3.pt",
+      "mask_sha256": "024bf63f9299d9196585ea0e3c46fb918526ec8a72c5dc160e5990de5ca755ab",
+      "bobot": {
+        "w_l1": 0.3333333333333333,
+        "w_gm": 0.3333333333333333,
+        "w_entropi": 0.3333333333333333
+      },
+      "sha256_skrip_73": "01501a4fb5d0d7276bcfa3b57dceb161f514a2a6baeb5b5e837d2d88ed357d5c"
+    },
+    "fold3/seragam/70": {
+      "status": "selesai",
+      "fold": 3,
+      "metode": "seragam",
+      "rasio_persen": 70,
+      "seed": 42,
+      "epochs": 30,
+      "lr": 0.0001,
+      "checkpoint": "checkpoints/cv_seragam/fold3/seragam_70pct_fold3.pth",
+      "sha256": "b214ab05d2cc962a5d9833313566c7b3d023a574a753913934ba73e2ae2f1ad8",
+      "num_params": 971395,
+      "val": {
+        "accuracy": 0.8735632183908046,
+        "benar": 152,
+        "total": 174,
+        "f1_weighted": 0.8730799071421443
+      },
+      "test": {
+        "accuracy": 0.8722466960352423,
+        "benar": 198,
+        "total": 227,
+        "f1_weighted": 0.8702651320709758,
+        "confusion_matrix": [
+          [
+            16,
+            0,
+            0,
+            0,
+            1,
+            0,
+            9,
+            0,
+            0
+          ],
+          [
+            0,
+            25,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            19,
+            4,
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            25,
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            2,
+            0,
+            0,
+            0,
+            23,
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            24,
+            0,
+            1,
+            0
+          ],
+          [
+            2,
+            0,
+            0,
+            0,
+            0,
+            0,
+            22,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            1,
+            0,
+            2,
+            0,
+            20,
+            2
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            24
+          ]
+        ]
+      },
+      "durasi_training_detik": 2138.664342403412,
+      "selesai_pada": "2026-11-24T09:09:44",
+      "diagnostik_awal_run": {
+        "performa_cpu_persen": 73,
+        "baterai_persen": 100,
+        "status_baterai": 2,
+        "suhu_zona_termal_c": [
+          66.9
+        ],
+        "charger": "tersambung"
+      },
+      "sha256_skrip": "b5d2d0c090b1fcee616c90eab30dd88558101596667a180bbfd247bb875e879f",
+      "catatan": "waktu inferensi tidak diukur, protokol identik skrip 73",
+      "mask_berkas": "checkpoints/cv_seragam/fold3/mask_seragam_70pct_fold3.pt",
+      "mask_sha256": "791421583e8c093005f3e076cf3648570f8ee40a8f03579a7499296d61aafd88",
+      "bobot": {
+        "w_l1": 0.3333333333333333,
+        "w_gm": 0.3333333333333333,
+        "w_entropi": 0.3333333333333333
+      },
+      "sha256_skrip_73": "01501a4fb5d0d7276bcfa3b57dceb161f514a2a6baeb5b5e837d2d88ed357d5c"
+    },
+    "fold4/seragam/10": {
+      "status": "selesai",
+      "fold": 4,
+      "metode": "seragam",
+      "rasio_persen": 10,
+      "seed": 42,
+      "epochs": 30,
+      "lr": 0.0001,
+      "checkpoint": "checkpoints/cv_seragam/fold4/seragam_10pct_fold4.pth",
+      "sha256": "0c8f54774e055c1ef5c01b49cad04be52bb6c5d6cc08947aaa56c30d55fdaab0",
+      "num_params": 2055492,
+      "val": {
+        "accuracy": 0.9597701149425287,
+        "benar": 167,
+        "total": 174,
+        "f1_weighted": 0.9594508336901847
+      },
+      "test": {
+        "accuracy": 0.960352422907489,
+        "benar": 218,
+        "total": 227,
+        "f1_weighted": 0.9605715184931412,
+        "confusion_matrix": [
+          [
+            23,
+            0,
+            0,
+            0,
+            1,
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            26,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            24,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            25,
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            0,
+            0,
+            24,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            25,
+            0,
+            0,
+            0
+          ],
+          [
+            3,
+            0,
+            0,
+            0,
+            0,
+            0,
+            22,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            24,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            25
+          ]
+        ]
+      },
+      "durasi_training_detik": 3201.0004892349243,
+      "selesai_pada": "2026-11-24T10:04:00",
+      "diagnostik_awal_run": {
+        "performa_cpu_persen": 74,
+        "baterai_persen": 100,
+        "status_baterai": 2,
+        "suhu_zona_termal_c": [
+          67.9
+        ],
+        "charger": "tersambung"
+      },
+      "sha256_skrip": "b5d2d0c090b1fcee616c90eab30dd88558101596667a180bbfd247bb875e879f",
+      "catatan": "waktu inferensi tidak diukur, protokol identik skrip 73",
+      "mask_berkas": "checkpoints/cv_seragam/fold4/mask_seragam_10pct_fold4.pt",
+      "mask_sha256": "a6fb43552d229e171dc60840b24ba8279be1fcbb86c3fc993ed37f7f046d4bec",
+      "bobot": {
+        "w_l1": 0.3333333333333333,
+        "w_gm": 0.3333333333333333,
+        "w_entropi": 0.3333333333333333
+      },
+      "sha256_skrip_73": "01501a4fb5d0d7276bcfa3b57dceb161f514a2a6baeb5b5e837d2d88ed357d5c"
+    },
+    "fold4/seragam/20": {
+      "status": "selesai",
+      "fold": 4,
+      "metode": "seragam",
+      "rasio_persen": 20,
+      "seed": 42,
+      "epochs": 30,
+      "lr": 0.0001,
+      "checkpoint": "checkpoints/cv_seragam/fold4/seragam_20pct_fold4.pth",
+      "sha256": "cf47d142a751c5df21d04964abb07eb1debc567dd16e135d31a7cbabecd9cfc3",
+      "num_params": 1874851,
+      "val": {
+        "accuracy": 0.9540229885057471,
+        "benar": 166,
+        "total": 174,
+        "f1_weighted": 0.9539836954644256
+      },
+      "test": {
+        "accuracy": 0.9515418502202643,
+        "benar": 216,
+        "total": 227,
+        "f1_weighted": 0.9516975048954049,
+        "confusion_matrix": [
+          [
+            23,
+            0,
+            0,
+            0,
+            1,
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            26,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            23,
+            0,
+            0,
+            0,
+            0,
+            1,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            25,
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            0,
+            0,
+            24,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            25,
+            0,
+            0,
+            0
+          ],
+          [
+            4,
+            0,
+            0,
+            0,
+            0,
+            0,
+            21,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            24,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            25
+          ]
+        ]
+      },
+      "durasi_training_detik": 3008.0480070114136,
+      "selesai_pada": "2026-11-24T10:55:01",
+      "diagnostik_awal_run": {
+        "performa_cpu_persen": 69,
+        "baterai_persen": 100,
+        "status_baterai": 2,
+        "suhu_zona_termal_c": [
+          70.9
+        ],
+        "charger": "tersambung"
+      },
+      "sha256_skrip": "b5d2d0c090b1fcee616c90eab30dd88558101596667a180bbfd247bb875e879f",
+      "catatan": "waktu inferensi tidak diukur, protokol identik skrip 73",
+      "mask_berkas": "checkpoints/cv_seragam/fold4/mask_seragam_20pct_fold4.pt",
+      "mask_sha256": "7f052c95ab783b17c62246cfada9d6e6a05cdc13fd8d6e0959178b4e401fc6bf",
+      "bobot": {
+        "w_l1": 0.3333333333333333,
+        "w_gm": 0.3333333333333333,
+        "w_entropi": 0.3333333333333333
+      },
+      "sha256_skrip_73": "01501a4fb5d0d7276bcfa3b57dceb161f514a2a6baeb5b5e837d2d88ed357d5c"
+    },
+    "fold4/seragam/30": {
+      "status": "selesai",
+      "fold": 4,
+      "metode": "seragam",
+      "rasio_persen": 30,
+      "seed": 42,
+      "epochs": 30,
+      "lr": 0.0001,
+      "checkpoint": "checkpoints/cv_seragam/fold4/seragam_30pct_fold4.pth",
+      "sha256": "cd06cecefb28530c6d540d00165d5d2b36fd6eab3e4cbc80890a40f1e9b5e3c1",
+      "num_params": 1694216,
+      "val": {
+        "accuracy": 0.9482758620689655,
+        "benar": 165,
+        "total": 174,
+        "f1_weighted": 0.9479594014076772
+      },
+      "test": {
+        "accuracy": 0.9559471365638766,
+        "benar": 217,
+        "total": 227,
+        "f1_weighted": 0.9561912440161677,
+        "confusion_matrix": [
+          [
+            25,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            26,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            23,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            25,
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            0,
+            0,
+            24,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            25,
+            0,
+            0,
+            0
+          ],
+          [
+            4,
+            0,
+            0,
+            0,
+            0,
+            0,
+            21,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            2,
+            0,
+            23,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            25
+          ]
+        ]
+      },
+      "durasi_training_detik": 2825.7918894290924,
+      "selesai_pada": "2026-11-24T11:43:00",
+      "diagnostik_awal_run": {
+        "performa_cpu_persen": 64,
+        "baterai_persen": 100,
+        "status_baterai": 2,
+        "suhu_zona_termal_c": [
+          70.9
+        ],
+        "charger": "tersambung"
+      },
+      "sha256_skrip": "b5d2d0c090b1fcee616c90eab30dd88558101596667a180bbfd247bb875e879f",
+      "catatan": "waktu inferensi tidak diukur, protokol identik skrip 73",
+      "mask_berkas": "checkpoints/cv_seragam/fold4/mask_seragam_30pct_fold4.pt",
+      "mask_sha256": "734cfeb322195643280b0fb28a6467b1220718aa341d7d1006a5b1ac9033552f",
+      "bobot": {
+        "w_l1": 0.3333333333333333,
+        "w_gm": 0.3333333333333333,
+        "w_entropi": 0.3333333333333333
+      },
+      "sha256_skrip_73": "01501a4fb5d0d7276bcfa3b57dceb161f514a2a6baeb5b5e837d2d88ed357d5c"
+    },
+    "fold4/seragam/40": {
+      "status": "selesai",
+      "fold": 4,
+      "metode": "seragam",
+      "rasio_persen": 40,
+      "seed": 42,
+      "epochs": 30,
+      "lr": 0.0001,
+      "checkpoint": "checkpoints/cv_seragam/fold4/seragam_40pct_fold4.pth",
+      "sha256": "335f73c9886941037013718a52581fb40da33011bf14384578659ad95111dd66",
+      "num_params": 1513575,
+      "val": {
+        "accuracy": 0.9310344827586207,
+        "benar": 162,
+        "total": 174,
+        "f1_weighted": 0.9301712774070346
+      },
+      "test": {
+        "accuracy": 0.9559471365638766,
+        "benar": 217,
+        "total": 227,
+        "f1_weighted": 0.9558309515801182,
+        "confusion_matrix": [
+          [
+            25,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            26,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            24,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            1,
+            24,
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            24,
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            25,
+            0,
+            0,
+            0
+          ],
+          [
+            4,
+            0,
+            0,
+            0,
+            0,
+            0,
+            21,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            23,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            25
+          ]
+        ]
+      },
+      "durasi_training_detik": 2626.8164670467377,
+      "selesai_pada": "2026-11-24T12:27:40",
+      "diagnostik_awal_run": {
+        "performa_cpu_persen": 72,
+        "baterai_persen": 100,
+        "status_baterai": 2,
+        "suhu_zona_termal_c": [
+          70.9
+        ],
+        "charger": "tersambung"
+      },
+      "sha256_skrip": "b5d2d0c090b1fcee616c90eab30dd88558101596667a180bbfd247bb875e879f",
+      "catatan": "waktu inferensi tidak diukur, protokol identik skrip 73",
+      "mask_berkas": "checkpoints/cv_seragam/fold4/mask_seragam_40pct_fold4.pt",
+      "mask_sha256": "95678b745e10452f31a2c9ad3100f7ad3b9079f5b06ecc01cc4f99b55d9c7454",
+      "bobot": {
+        "w_l1": 0.3333333333333333,
+        "w_gm": 0.3333333333333333,
+        "w_entropi": 0.3333333333333333
+      },
+      "sha256_skrip_73": "01501a4fb5d0d7276bcfa3b57dceb161f514a2a6baeb5b5e837d2d88ed357d5c"
+    },
+    "fold4/seragam/50": {
+      "status": "selesai",
+      "fold": 4,
+      "metode": "seragam",
+      "rasio_persen": 50,
+      "seed": 42,
+      "epochs": 30,
+      "lr": 0.0001,
+      "checkpoint": "checkpoints/cv_seragam/fold4/seragam_50pct_fold4.pth",
+      "sha256": "89a0bb13cb7d4c027a59394c863010a7cf1036fd675515299c22ae808b417448",
+      "num_params": 1331945,
+      "val": {
+        "accuracy": 0.896551724137931,
+        "benar": 156,
+        "total": 174,
+        "f1_weighted": 0.8968315132108235
+      },
+      "test": {
+        "accuracy": 0.9427312775330396,
+        "benar": 214,
+        "total": 227,
+        "f1_weighted": 0.9431212367594565,
+        "confusion_matrix": [
+          [
+            24,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            25,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            23,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            25,
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            0,
+            0,
+            24,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            24,
+            0,
+            1,
+            0
+          ],
+          [
+            3,
+            0,
+            0,
+            0,
+            0,
+            0,
+            22,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            22,
+            2
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            25
+          ]
+        ]
+      },
+      "durasi_training_detik": 2409.8085680007935,
+      "selesai_pada": "2026-11-24T13:08:40",
+      "diagnostik_awal_run": {
+        "performa_cpu_persen": 75,
+        "baterai_persen": 100,
+        "status_baterai": 2,
+        "suhu_zona_termal_c": [
+          68.9
+        ],
+        "charger": "tersambung"
+      },
+      "sha256_skrip": "b5d2d0c090b1fcee616c90eab30dd88558101596667a180bbfd247bb875e879f",
+      "catatan": "waktu inferensi tidak diukur, protokol identik skrip 73",
+      "mask_berkas": "checkpoints/cv_seragam/fold4/mask_seragam_50pct_fold4.pt",
+      "mask_sha256": "46cd8888849cf8ed0b0bc7ad57ea63e30eb908214a7664dd6edece6f655945c2",
+      "bobot": {
+        "w_l1": 0.3333333333333333,
+        "w_gm": 0.3333333333333333,
+        "w_entropi": 0.3333333333333333
+      },
+      "sha256_skrip_73": "01501a4fb5d0d7276bcfa3b57dceb161f514a2a6baeb5b5e837d2d88ed357d5c"
+    },
+    "fold4/seragam/60": {
+      "status": "selesai",
+      "fold": 4,
+      "metode": "seragam",
+      "rasio_persen": 60,
+      "seed": 42,
+      "epochs": 30,
+      "lr": 0.0001,
+      "checkpoint": "checkpoints/cv_seragam/fold4/seragam_60pct_fold4.pth",
+      "sha256": "f3fc9cb482db6fd7aef63e85ba761582e8c0993c78c25975c87856ff3cd52b54",
+      "num_params": 1152036,
+      "val": {
+        "accuracy": 0.8908045977011494,
+        "benar": 155,
+        "total": 174,
+        "f1_weighted": 0.8896440217881117
+      },
+      "test": {
+        "accuracy": 0.920704845814978,
+        "benar": 209,
+        "total": 227,
+        "f1_weighted": 0.9213800782515787,
+        "confusion_matrix": [
+          [
+            22,
+            0,
+            0,
+            0,
+            2,
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            25,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            24,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            25,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            0,
+            0,
+            24,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            24,
+            0,
+            1,
+            0
+          ],
+          [
+            3,
+            0,
+            0,
+            0,
+            0,
+            0,
+            20,
+            0,
+            2
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            21,
+            3
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            24
+          ]
+        ]
+      },
+      "durasi_training_detik": 2279.0871863365173,
+      "selesai_pada": "2026-11-24T13:47:30",
+      "diagnostik_awal_run": {
+        "performa_cpu_persen": 73,
+        "baterai_persen": 100,
+        "status_baterai": 2,
+        "suhu_zona_termal_c": [
+          69.9
+        ],
+        "charger": "tersambung"
+      },
+      "sha256_skrip": "b5d2d0c090b1fcee616c90eab30dd88558101596667a180bbfd247bb875e879f",
+      "catatan": "waktu inferensi tidak diukur, protokol identik skrip 73",
+      "mask_berkas": "checkpoints/cv_seragam/fold4/mask_seragam_60pct_fold4.pt",
+      "mask_sha256": "0187183340d57ef39d0ef94cca2e6e0b59cb180248877cb53db6f924c37810a1",
+      "bobot": {
+        "w_l1": 0.3333333333333333,
+        "w_gm": 0.3333333333333333,
+        "w_entropi": 0.3333333333333333
+      },
+      "sha256_skrip_73": "01501a4fb5d0d7276bcfa3b57dceb161f514a2a6baeb5b5e837d2d88ed357d5c"
+    },
+    "fold4/seragam/70": {
+      "status": "selesai",
+      "fold": 4,
+      "metode": "seragam",
+      "rasio_persen": 70,
+      "seed": 42,
+      "epochs": 30,
+      "lr": 0.0001,
+      "checkpoint": "checkpoints/cv_seragam/fold4/seragam_70pct_fold4.pth",
+      "sha256": "9511d3ca2f0489123967ed52b08eb4bd8c59c979a8a1a9246a70c1d6303f19d2",
+      "num_params": 971395,
+      "val": {
+        "accuracy": 0.8793103448275862,
+        "benar": 153,
+        "total": 174,
+        "f1_weighted": 0.8791048552391566
+      },
+      "test": {
+        "accuracy": 0.8854625550660793,
+        "benar": 201,
+        "total": 227,
+        "f1_weighted": 0.8854090333216952,
+        "confusion_matrix": [
+          [
+            19,
+            0,
+            0,
+            0,
+            1,
+            0,
+            5,
+            0,
+            0
+          ],
+          [
+            0,
+            25,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            1,
+            22,
+            1,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            26,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            2,
+            0,
+            0,
+            0,
+            23,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            25,
+            0,
+            0,
+            0
+          ],
+          [
+            8,
+            0,
+            0,
+            0,
+            0,
+            0,
+            17,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            3,
+            0,
+            20,
+            2
+          ],
+          [
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            24
+          ]
+        ]
+      },
+      "durasi_training_detik": 2112.884105205536,
+      "selesai_pada": "2026-11-24T14:23:33",
+      "diagnostik_awal_run": {
+        "performa_cpu_persen": 65,
+        "baterai_persen": 100,
+        "status_baterai": 2,
+        "suhu_zona_termal_c": [
+          68.9
+        ],
+        "charger": "tersambung"
+      },
+      "sha256_skrip": "b5d2d0c090b1fcee616c90eab30dd88558101596667a180bbfd247bb875e879f",
+      "catatan": "waktu inferensi tidak diukur, protokol identik skrip 73",
+      "mask_berkas": "checkpoints/cv_seragam/fold4/mask_seragam_70pct_fold4.pt",
+      "mask_sha256": "600f4487b841821e88b394d361c2d82333c241022f500e36c4343fb3fa4f7674",
+      "bobot": {
+        "w_l1": 0.3333333333333333,
+        "w_gm": 0.3333333333333333,
+        "w_entropi": 0.3333333333333333
+      },
+      "sha256_skrip_73": "01501a4fb5d0d7276bcfa3b57dceb161f514a2a6baeb5b5e837d2d88ed357d5c"
+    },
+    "fold5/seragam/10": {
+      "status": "selesai",
+      "fold": 5,
+      "metode": "seragam",
+      "rasio_persen": 10,
+      "seed": 42,
+      "epochs": 30,
+      "lr": 0.0001,
+      "checkpoint": "checkpoints/cv_seragam/fold5/seragam_10pct_fold5.pth",
+      "sha256": "aa60db0aa00bf266c4cc9f1009ba98cd4fd6904eb50614e053a2ebcac44b4010",
+      "num_params": 2055492,
+      "val": {
+        "accuracy": 0.9885057471264368,
+        "benar": 172,
+        "total": 174,
+        "f1_weighted": 0.9884905932004334
+      },
+      "test": {
+        "accuracy": 0.920704845814978,
+        "benar": 209,
+        "total": 227,
+        "f1_weighted": 0.9212468341732637,
+        "confusion_matrix": [
+          [
+            23,
+            0,
+            0,
+            0,
+            0,
+            0,
+            2,
+            0,
+            0
+          ],
+          [
+            0,
+            26,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            22,
+            2,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            25,
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            24,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            20,
+            0,
+            5,
+            0
+          ],
+          [
+            2,
+            0,
+            0,
+            0,
+            1,
+            0,
+            22,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            23,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            1,
+            24
+          ]
+        ]
+      },
+      "durasi_training_detik": 3166.7500383853912,
+      "selesai_pada": "2026-11-24T15:17:14",
+      "diagnostik_awal_run": {
+        "performa_cpu_persen": 75,
+        "baterai_persen": 100,
+        "status_baterai": 2,
+        "suhu_zona_termal_c": [
+          70.9
+        ],
+        "charger": "tersambung"
+      },
+      "sha256_skrip": "b5d2d0c090b1fcee616c90eab30dd88558101596667a180bbfd247bb875e879f",
+      "catatan": "waktu inferensi tidak diukur, protokol identik skrip 73",
+      "mask_berkas": "checkpoints/cv_seragam/fold5/mask_seragam_10pct_fold5.pt",
+      "mask_sha256": "5c9f1da7c836918bf8253b33ed4f22325b8755fb4f97fd82350095d812a95f83",
+      "bobot": {
+        "w_l1": 0.3333333333333333,
+        "w_gm": 0.3333333333333333,
+        "w_entropi": 0.3333333333333333
+      },
+      "sha256_skrip_73": "01501a4fb5d0d7276bcfa3b57dceb161f514a2a6baeb5b5e837d2d88ed357d5c"
+    },
+    "fold5/seragam/20": {
+      "status": "selesai",
+      "fold": 5,
+      "metode": "seragam",
+      "rasio_persen": 20,
+      "seed": 42,
+      "epochs": 30,
+      "lr": 0.0001,
+      "checkpoint": "checkpoints/cv_seragam/fold5/seragam_20pct_fold5.pth",
+      "sha256": "a853936c5b79469e068b78df3b3cf44422029c9b23b1801df36e0fea429ec2d5",
+      "num_params": 1874851,
+      "val": {
+        "accuracy": 0.9712643678160919,
+        "benar": 169,
+        "total": 174,
+        "f1_weighted": 0.9710482740339763
+      },
+      "test": {
+        "accuracy": 0.9295154185022027,
+        "benar": 211,
+        "total": 227,
+        "f1_weighted": 0.9294493255799705,
+        "confusion_matrix": [
+          [
+            23,
+            0,
+            0,
+            0,
+            0,
+            0,
+            2,
+            0,
+            0
+          ],
+          [
+            0,
+            26,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            2,
+            22,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            25,
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            1,
+            0,
+            0,
+            0,
+            23,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            24,
+            0,
+            1,
+            0
+          ],
+          [
+            4,
+            0,
+            0,
+            0,
+            1,
+            0,
+            20,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            23,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            25
+          ]
+        ]
+      },
+      "durasi_training_detik": 2980.2209239006042,
+      "selesai_pada": "2026-11-24T16:07:46",
+      "diagnostik_awal_run": {
+        "performa_cpu_persen": 69,
+        "baterai_persen": 100,
+        "status_baterai": 2,
+        "suhu_zona_termal_c": [
+          73.9
+        ],
+        "charger": "tersambung"
+      },
+      "sha256_skrip": "b5d2d0c090b1fcee616c90eab30dd88558101596667a180bbfd247bb875e879f",
+      "catatan": "waktu inferensi tidak diukur, protokol identik skrip 73",
+      "mask_berkas": "checkpoints/cv_seragam/fold5/mask_seragam_20pct_fold5.pt",
+      "mask_sha256": "10dc38acac267e19e6bb9410ec580e0bfb5a063a3eac25de04221831656b6503",
+      "bobot": {
+        "w_l1": 0.3333333333333333,
+        "w_gm": 0.3333333333333333,
+        "w_entropi": 0.3333333333333333
+      },
+      "sha256_skrip_73": "01501a4fb5d0d7276bcfa3b57dceb161f514a2a6baeb5b5e837d2d88ed357d5c"
+    },
+    "fold5/seragam/30": {
+      "status": "selesai",
+      "fold": 5,
+      "metode": "seragam",
+      "rasio_persen": 30,
+      "seed": 42,
+      "epochs": 30,
+      "lr": 0.0001,
+      "checkpoint": "checkpoints/cv_seragam/fold5/seragam_30pct_fold5.pth",
+      "sha256": "2a86830e18c5bacdd6423756cd4643d5e8b11dc219f83c0888b135d52d5c4abb",
+      "num_params": 1694216,
+      "val": {
+        "accuracy": 0.9712643678160919,
+        "benar": 169,
+        "total": 174,
+        "f1_weighted": 0.9710772913043729
+      },
+      "test": {
+        "accuracy": 0.9251101321585903,
+        "benar": 210,
+        "total": 227,
+        "f1_weighted": 0.9251919851682772,
+        "confusion_matrix": [
+          [
+            22,
+            0,
+            0,
+            0,
+            2,
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            26,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            2,
+            22,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            25,
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            1,
+            0,
+            0,
+            0,
+            23,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            23,
+            0,
+            2,
+            0
+          ],
+          [
+            3,
+            0,
+            0,
+            0,
+            1,
+            0,
+            21,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            23,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            25
+          ]
+        ]
+      },
+      "durasi_training_detik": 2775.968891620636,
+      "selesai_pada": "2026-11-24T16:54:54",
+      "diagnostik_awal_run": {
+        "performa_cpu_persen": 75,
+        "baterai_persen": 100,
+        "status_baterai": 2,
+        "suhu_zona_termal_c": [
+          75.9
+        ],
+        "charger": "tersambung"
+      },
+      "sha256_skrip": "b5d2d0c090b1fcee616c90eab30dd88558101596667a180bbfd247bb875e879f",
+      "catatan": "waktu inferensi tidak diukur, protokol identik skrip 73",
+      "mask_berkas": "checkpoints/cv_seragam/fold5/mask_seragam_30pct_fold5.pt",
+      "mask_sha256": "960fdf31cfd0121838427033b3eae100e6a2410bd1bc8d9408e643285d8c5948",
+      "bobot": {
+        "w_l1": 0.3333333333333333,
+        "w_gm": 0.3333333333333333,
+        "w_entropi": 0.3333333333333333
+      },
+      "sha256_skrip_73": "01501a4fb5d0d7276bcfa3b57dceb161f514a2a6baeb5b5e837d2d88ed357d5c"
+    },
+    "fold5/seragam/40": {
+      "status": "selesai",
+      "fold": 5,
+      "metode": "seragam",
+      "rasio_persen": 40,
+      "seed": 42,
+      "epochs": 30,
+      "lr": 0.0001,
+      "checkpoint": "checkpoints/cv_seragam/fold5/seragam_40pct_fold5.pth",
+      "sha256": "71d7b9183f505206e5e6b18b3ef28f1b6defa7823a7e6c4baa872160488438df",
+      "num_params": 1513575,
+      "val": {
+        "accuracy": 0.9712643678160919,
+        "benar": 169,
+        "total": 174,
+        "f1_weighted": 0.9712380427266886
+      },
+      "test": {
+        "accuracy": 0.8942731277533039,
+        "benar": 203,
+        "total": 227,
+        "f1_weighted": 0.895345299555152,
+        "confusion_matrix": [
+          [
+            22,
+            0,
+            0,
+            0,
+            0,
+            0,
+            3,
+            0,
+            0
+          ],
+          [
+            0,
+            26,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            2,
+            22,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            25,
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            1,
+            0,
+            0,
+            0,
+            24,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            21,
+            0,
+            4,
+            0
+          ],
+          [
+            6,
+            0,
+            0,
+            0,
+            0,
+            0,
+            19,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            23,
+            0
+          ],
+          [
+            0,
+            1,
+            1,
+            0,
+            0,
+            1,
+            0,
+            2,
+            21
+          ]
+        ]
+      },
+      "durasi_training_detik": 2615.97895693779,
+      "selesai_pada": "2026-11-24T17:39:21",
+      "diagnostik_awal_run": {
+        "performa_cpu_persen": 74,
+        "baterai_persen": 100,
+        "status_baterai": 2,
+        "suhu_zona_termal_c": [
+          74.9
+        ],
+        "charger": "tersambung"
+      },
+      "sha256_skrip": "b5d2d0c090b1fcee616c90eab30dd88558101596667a180bbfd247bb875e879f",
+      "catatan": "waktu inferensi tidak diukur, protokol identik skrip 73",
+      "mask_berkas": "checkpoints/cv_seragam/fold5/mask_seragam_40pct_fold5.pt",
+      "mask_sha256": "be38996e5b04ac2b6bd3cba01df1acfdeb421c8e4038e16e6ac35238b35dfaaa",
+      "bobot": {
+        "w_l1": 0.3333333333333333,
+        "w_gm": 0.3333333333333333,
+        "w_entropi": 0.3333333333333333
+      },
+      "sha256_skrip_73": "01501a4fb5d0d7276bcfa3b57dceb161f514a2a6baeb5b5e837d2d88ed357d5c"
+    },
+    "fold5/seragam/50": {
+      "status": "selesai",
+      "fold": 5,
+      "metode": "seragam",
+      "rasio_persen": 50,
+      "seed": 42,
+      "epochs": 30,
+      "lr": 0.0001,
+      "checkpoint": "checkpoints/cv_seragam/fold5/seragam_50pct_fold5.pth",
+      "sha256": "28c88b344eab27059400824e0742c99d12a13aa9d32052fcc20d96abdd3bbabc",
+      "num_params": 1331945,
+      "val": {
+        "accuracy": 0.9597701149425287,
+        "benar": 167,
+        "total": 174,
+        "f1_weighted": 0.9597028434917418
+      },
+      "test": {
+        "accuracy": 0.9030837004405287,
+        "benar": 205,
+        "total": 227,
+        "f1_weighted": 0.9025046177976039,
+        "confusion_matrix": [
+          [
+            23,
+            0,
+            0,
+            0,
+            0,
+            0,
+            2,
+            0,
+            0
+          ],
+          [
+            0,
+            26,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            2,
+            21,
+            2,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            25,
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            2,
+            0,
+            0,
+            0,
+            23,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            1,
+            0,
+            24,
+            0,
+            0,
+            0
+          ],
+          [
+            5,
+            0,
+            0,
+            0,
+            1,
+            0,
+            19,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            23,
+            0
+          ],
+          [
+            0,
+            1,
+            1,
+            0,
+            0,
+            2,
+            0,
+            1,
+            21
+          ]
+        ]
+      },
+      "durasi_training_detik": 2400.233416080475,
+      "selesai_pada": "2026-11-24T18:20:12",
+      "diagnostik_awal_run": {
+        "performa_cpu_persen": 74,
+        "baterai_persen": 100,
+        "status_baterai": 2,
+        "suhu_zona_termal_c": [
+          73.9
+        ],
+        "charger": "tersambung"
+      },
+      "sha256_skrip": "b5d2d0c090b1fcee616c90eab30dd88558101596667a180bbfd247bb875e879f",
+      "catatan": "waktu inferensi tidak diukur, protokol identik skrip 73",
+      "mask_berkas": "checkpoints/cv_seragam/fold5/mask_seragam_50pct_fold5.pt",
+      "mask_sha256": "cbdf417c380c029ae61145adbf4fdab528235af2ccb0b030196723c36e5eda09",
+      "bobot": {
+        "w_l1": 0.3333333333333333,
+        "w_gm": 0.3333333333333333,
+        "w_entropi": 0.3333333333333333
+      },
+      "sha256_skrip_73": "01501a4fb5d0d7276bcfa3b57dceb161f514a2a6baeb5b5e837d2d88ed357d5c"
+    },
+    "fold5/seragam/60": {
+      "status": "selesai",
+      "fold": 5,
+      "metode": "seragam",
+      "rasio_persen": 60,
+      "seed": 42,
+      "epochs": 30,
+      "lr": 0.0001,
+      "checkpoint": "checkpoints/cv_seragam/fold5/seragam_60pct_fold5.pth",
+      "sha256": "feb647db1d75b7ab866c3cb1b4c31638fde323b3a258dfe561966ad6af38700d",
+      "num_params": 1152036,
+      "val": {
+        "accuracy": 0.9367816091954023,
+        "benar": 163,
+        "total": 174,
+        "f1_weighted": 0.937519382932436
+      },
+      "test": {
+        "accuracy": 0.8722466960352423,
+        "benar": 198,
+        "total": 227,
+        "f1_weighted": 0.8711125291096344,
+        "confusion_matrix": [
+          [
+            23,
+            0,
+            0,
+            0,
+            0,
+            0,
+            2,
+            0,
+            0
+          ],
+          [
+            0,
+            26,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            21,
+            2,
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            25,
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            3,
+            0,
+            0,
+            0,
+            22,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            1,
+            0,
+            24,
+            0,
+            0,
+            0
+          ],
+          [
+            8,
+            0,
+            0,
+            0,
+            1,
+            0,
+            16,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            21,
+            2
+          ],
+          [
+            0,
+            1,
+            2,
+            0,
+            0,
+            2,
+            0,
+            1,
+            20
+          ]
+        ]
+      },
+      "durasi_training_detik": 2241.9574761390686,
+      "selesai_pada": "2026-11-24T18:58:26",
+      "diagnostik_awal_run": {
+        "performa_cpu_persen": 74,
+        "baterai_persen": 100,
+        "status_baterai": 2,
+        "suhu_zona_termal_c": [
+          72.9
+        ],
+        "charger": "tersambung"
+      },
+      "sha256_skrip": "b5d2d0c090b1fcee616c90eab30dd88558101596667a180bbfd247bb875e879f",
+      "catatan": "waktu inferensi tidak diukur, protokol identik skrip 73",
+      "mask_berkas": "checkpoints/cv_seragam/fold5/mask_seragam_60pct_fold5.pt",
+      "mask_sha256": "04e2b9df9b751884c3596e1cbfd9a24a848e426b9684a72261c071675325f1e4",
+      "bobot": {
+        "w_l1": 0.3333333333333333,
+        "w_gm": 0.3333333333333333,
+        "w_entropi": 0.3333333333333333
+      },
+      "sha256_skrip_73": "01501a4fb5d0d7276bcfa3b57dceb161f514a2a6baeb5b5e837d2d88ed357d5c"
+    },
+    "fold5/seragam/70": {
+      "status": "selesai",
+      "fold": 5,
+      "metode": "seragam",
+      "rasio_persen": 70,
+      "seed": 42,
+      "epochs": 30,
+      "lr": 0.0001,
+      "checkpoint": "checkpoints/cv_seragam/fold5/seragam_70pct_fold5.pth",
+      "sha256": "61fb8df279c1c13579da612ea4845ae80c9e374b849cb150c6683547b82dbf8d",
+      "num_params": 971395,
+      "val": {
+        "accuracy": 0.9195402298850575,
+        "benar": 160,
+        "total": 174,
+        "f1_weighted": 0.9182139753838662
+      },
+      "test": {
+        "accuracy": 0.8414096916299559,
+        "benar": 191,
+        "total": 227,
+        "f1_weighted": 0.8419595404553663,
+        "confusion_matrix": [
+          [
+            19,
+            0,
+            0,
+            0,
+            0,
+            0,
+            6,
+            0,
+            0
+          ],
+          [
+            0,
+            25,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            1,
+            21,
+            1,
+            0,
+            0,
+            0,
+            1,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            24,
+            0,
+            1,
+            0,
+            1,
+            0
+          ],
+          [
+            1,
+            0,
+            1,
+            0,
+            23,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            22,
+            0,
+            3,
+            0
+          ],
+          [
+            8,
+            0,
+            0,
+            1,
+            0,
+            0,
+            16,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            3,
+            0,
+            20,
+            1
+          ],
+          [
+            0,
+            1,
+            1,
+            0,
+            0,
+            1,
+            0,
+            2,
+            21
+          ]
+        ]
+      },
+      "durasi_training_detik": 2113.096715927124,
+      "selesai_pada": "2026-11-24T19:34:28",
+      "diagnostik_awal_run": {
+        "performa_cpu_persen": 65,
+        "baterai_persen": 100,
+        "status_baterai": 2,
+        "suhu_zona_termal_c": [
+          73.9
+        ],
+        "charger": "tersambung"
+      },
+      "sha256_skrip": "b5d2d0c090b1fcee616c90eab30dd88558101596667a180bbfd247bb875e879f",
+      "catatan": "waktu inferensi tidak diukur, protokol identik skrip 73",
+      "mask_berkas": "checkpoints/cv_seragam/fold5/mask_seragam_70pct_fold5.pt",
+      "mask_sha256": "274fe371add6dc0fac845d3c765087239c141535cc743a95c9ae237578ed1cf4",
+      "bobot": {
+        "w_l1": 0.3333333333333333,
+        "w_gm": 0.3333333333333333,
+        "w_entropi": 0.3333333333333333
+      },
+      "sha256_skrip_73": "01501a4fb5d0d7276bcfa3b57dceb161f514a2a6baeb5b5e837d2d88ed357d5c"
+    }
+  },
+  "sesi": [
+    {
+      "mulai": "2026-11-23T13:15:22",
+      "unit_dikerjakan": [
+        "fold1/seragam/10",
+        "fold1/seragam/20",
+        "fold1/seragam/30",
+        "fold1/seragam/40",
+        "fold1/seragam/50",
+        "fold1/seragam/60",
+        "fold1/seragam/70",
+        "fold2/seragam/10",
+        "fold2/seragam/20",
+        "fold2/seragam/30",
+        "fold2/seragam/40",
+        "fold2/seragam/50",
+        "fold2/seragam/60",
+        "fold2/seragam/70",
+        "fold3/seragam/10",
+        "fold3/seragam/20",
+        "fold3/seragam/30",
+        "fold3/seragam/40",
+        "fold3/seragam/50",
+        "fold3/seragam/60",
+        "fold3/seragam/70",
+        "fold4/seragam/10",
+        "fold4/seragam/20",
+        "fold4/seragam/30",
+        "fold4/seragam/40",
+        "fold4/seragam/50",
+        "fold4/seragam/60",
+        "fold4/seragam/70",
+        "fold5/seragam/10",
+        "fold5/seragam/20",
+        "fold5/seragam/30",
+        "fold5/seragam/40",
+        "fold5/seragam/50",
+        "fold5/seragam/60",
+        "fold5/seragam/70"
+      ],
+      "selesai": "2026-11-24T19:34:28"
+    }
+  ]
+}

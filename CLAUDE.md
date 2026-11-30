@@ -111,7 +111,7 @@ Sembilan kelas dari tiga tanaman famili Poaceae, digabung dalam satu model.
 
 **Komposisi:** 129 gambar per kelas, total 1.161 gambar
 **Split:** 70 / 15 / 15 stratified, seed = 42
-**Jumlah gambar uji:** sekitar 174, sehingga satu gambar setara 0,57 persen akurasi
+**Jumlah gambar uji:** 175 (hold-out, validasi 174), sehingga satu gambar setara 0,57 persen akurasi. Di CV 227 citra uji per fold, satu gambar setara 0,44 persen.
 
 **Sumber dataset:**
 - Padi: Hasan (2023), DOI 10.17632/hx6f852hw4.2
@@ -128,7 +128,7 @@ Aturan berikut bersifat mengikat. Jika menemukan kode yang melanggar salah satun
 
 2. **Gambar kalibrasi entropi harus berasal dari data latih.** Tidak boleh dari data validasi maupun data uji.
 
-3. **Jumlah gambar kalibrasi harus proporsional per kelas.** Untuk konfigurasi sembilan kelas, gunakan sekitar 25 gambar per kelas.
+3. **Jumlah gambar kalibrasi harus proporsional per kelas.** Untuk konfigurasi sembilan kelas, gunakan 20 gambar per kelas (180 total), sesuai `compute_entropy_scores(samples_per_class=20)` yang dipakai di seluruh eksperimen hold-out dan CV. (Teks aturan semula "sekitar 25", diselaraskan dengan kode 2026-11-22 atas keputusan penulis.)
 
 4. **Total epoch baseline dan model hasil pruning harus setara** agar perbandingan adil.
 
@@ -175,6 +175,8 @@ Catatan penting soal lokasi file:
 - Hasil eksperimen disimpan di `outputs/`, bukan `results/`.
 
 **Lingkungan:** Python dengan virtual environment di `venv/` (PyTorch 2.13.0+cpu), laptop Windows tanpa GPU. **Seluruh training dan evaluasi di proyek ini, termasuk skrip 03, 11, 43, 44, 45, 46, 48, dan kontrol rasio 0% (skrip 67), dijalankan di CPU AMD Ryzen 3 5300U yang sama.** Tidak pernah ada training di Google Colab atau GPU (dikonfirmasi penulis 2026-10-02). Skrip baru yang melatih model wajib memakai `torch.device("cpu")` supaya setara dengan hasil yang sudah ada.
+**Lingkungan dokumen:** `venv_dok/` (Python 3.13, python-docx dan PyMuPDF, gitignored) dipakai khusus untuk membuat dokumen tesis (skrip 78) dan merender PDF untuk pengecekan, supaya `venv/` penelitian tidak berubah. Cara membuat: `py -3.13 -m venv venv_dok` lalu `venv_dok/Scripts/python.exe -m pip install python-docx pymupdf`.
+**Dokumen tesis (2026-11-22):** Bab III Metodologi (tanpa hasil) dibuat oleh `scripts/78_dokumen_bab3_metodologi.py` -> `outputs/tesis/Bab_III_Metodologi_Penelitian.docx`, memakai file proposal final sebagai templat gaya. Bahan bab hasil: `scripts/77_gambar_cv_dan_tabel_duplikat.py` -> `outputs/figures_tesis/` (gambar CV dengan sebaran antar fold, tabel duplikat 175 vs 169). Keluaran di `outputs/` tidak di-commit (konvensi .gitignore), skripnya di-commit. Bab IV Hasil dan Pembahasan serta Bab V Penutup dibuat oleh `scripts/80_dokumen_bab4_bab5.py` (modul pembantu `scripts/tesis_docx_util.py`) -> `outputs/tesis/Bab_IV_Hasil_dan_Pembahasan.docx` dan `Bab_V_Penutup.docx`. Semua angka dibaca dari JSON (skrip 70, 72, 74, 75, 76, 79), klaim kualitatif dicek dengan assert. Angka tambahan Bab IV (efisiensi dengan MACs konvolusi + linear yang dicocokkan dengan Tabel III paper, precision/recall/F1 dan analisis kesalahan CV dari confusion matrix, titik operasi) dari `scripts/79_angka_bab4.py` -> `outputs/tesis/angka_bab4.json`. Titik operasi: rasio terbesar dengan |mean bobot per rasio - mean kontrol 0%| < 2 pp berturut-turut dari 10%, hasilnya 40% di CV dan hold-out.
 **Deployment:** Flask untuk antarmuka web.
 **Repositori:** lihat Bagian 11 untuk konvensi remote Git yang berlaku saat ini.
 
@@ -193,7 +195,7 @@ Catatan penting soal lokasi file:
   - SELALU edit dari versi terbaru, yaitu `outputs/figures_paper/icghit2027_pruning.tex`. Sebelum mengganti file itu dengan salinan dari luar (Downloads, Claude chat, Overleaf), bandingkan dulu dengan `diff`. Bila salinan luar lebih lama atau kehilangan revisi, JANGAN timpa, terapkan saja perubahan yang dimaksud ke versi terbaru. (2026-10-02: `Downloads/icghit2027_pruning.tex` ternyata versi 28 September, sehingga tidak dipakai.)
   - Sebelum perubahan besar, simpan cadangan `icghit2027_pruning_sebelum_<alasan>.tex` di folder yang sama.
 - **Gaya bahasa naskah paper DAN tesis (aturan sejak 2026-10-04, atas permintaan pembimbing):** jangan pakai kata "aware" (termasuk "ratio-aware") dan jangan pakai gaya bahasa khas AI. Gunakan "per-ratio weights" di paper dan "bobot per rasio" di tesis. Tulis dengan kalimat pendek dan kata kerja biasa ("combine", bukan "fuse"/"fusion"). Hindari kata seperti hedge, leverage, robust, seamless, crucial, notably, furthermore, moreover, delve, pivotal, comprehensive, highlight, underscore, showcase, landscape, realm, harness, novel, remarkable, essentially. Tanpa em-dash dan titik koma. Label metode usulan di Tabel II dan legenda Fig. accuracy: "Per-ratio weights (ours)", pembandingnya "Uniform weights".
-- Format dokumen tesis: B5 ukuran 17,60 x 25,00 cm, Arial 10pt, spasi 1,15, margin 2,25 cm.
+- Format dokumen tesis: 18,20 x 25,70 cm (mengikuti file proposal final, keputusan 2026-11-22, semula 17,60 x 25,00 cm), Arial 10pt, spasi 1,15, margin 2,25 cm.
 - **Skala fraksi vs persen -- hindari penskalaan ganda.** Rasio pemangkasan dan batas cap di seluruh skrip eksplorasi rasio adaptif (`scripts/57` sampai `60`) disimpan sebagai FRAKSI (0-1, mis. `RASIO_LOKAL_DIUJI = [0.10, ..., 0.70]`), BUKAN persen (0-100). Bug penskalaan ganda (membagi ulang dengan 100 nilai yang SUDAH berupa fraksi, sehingga batas 60% terbaca jadi 0,6%) terjadi DUA KALI berturut-turut -- `scripts/59_validasi_dan_pengaman_rasio_adaptif.py` dan `scripts/60_perbandingan_seragam_vs_adaptif.py` (keduanya ditemukan lewat hasil yang jelas tidak masuk akal -- rasio tercapai <1% padahal target 20-50%, atau total channel dipangkas 29 padahal seharusnya ratusan -- dan diperbaiki di tempat, 2026-09-29). Akar penyebab kedua kejadian sama: nama variabel yang mengandung kata "persen" padahal isinya sudah fraksi (mis. `batas_per_layer_persen`, `batas_c[b] / 100`), sehingga pembagian dengan 100 terlihat benar secara sintaks tapi salah secara semantik. Untuk skrip adaptif berikutnya: (1) beri nama variabel eksplisit sesuai skala sebenarnya (`_fraksi` untuk 0-1, `_persen` HANYA kalau memang 0-100, jangan dicampur), (2) cetak nilai ANTARA (mis. `maks_pangkas_per_layer`) secara manual dan periksa masuk akal SEBELUM dipakai di loop simulasi/training besar, jangan menunggu hasil akhir untuk ketahuan salah.
 
 ---
@@ -425,14 +427,240 @@ Catatan penting soal lokasi file:
       ```
       **SUDAH DIKEMBALIKAN ke 100% (AC dan DC) pada 2026-10-05 sekitar 19.05, atas permintaan penulis**, saat training masih berjalan (run 3-4 tahap A). Run 1-2 dan sebagian run 3/4 berjalan tanpa boost, sisanya dengan boost. Akurasi tidak terpengaruh, hanya durasi run. Suhu zona termal naik lagi ke sekitar 84 °C.
 
-17. **CROSS VALIDATION (keputusan penulis dan pembimbing, 2026-10-13). STATUS: rancangan, BELUM ada skrip dan BELUM ada training.** Pembimbing meminta hold-out multi-seed DAN cross validation. Hold-out 5 seed (butir 16) sudah lengkap dan tetap menjadi dasar paper ICGHIT. **Hasil CV TIDAK masuk paper ICGHIT** (selesai sekitar 6 minggu lagi, melewati 6 November), tapi masuk tesis dan versi jurnal. Paper cukup ditambah satu kalimat di Limitations bahwa evaluasi memakai hold-out stratified tunggal dengan 5 seed tanpa cross validation.
+17. **CROSS VALIDATION (keputusan penulis dan pembimbing, 2026-10-13). STATUS: SELESAI (training 150/150 pada 2026-10-20 00.27, agregasi final skrip 74 pada 2026-11-22). Hasil di bagian "Hasil final CV" di bawah rencana pelaporan.** Pembimbing meminta hold-out multi-seed DAN cross validation. Hold-out 5 seed (butir 16) sudah lengkap dan tetap menjadi dasar paper ICGHIT. **Hasil CV TIDAK masuk paper ICGHIT** (selesai sekitar 6 minggu lagi, melewati 6 November), tapi masuk tesis dan versi jurnal. Paper cukup ditambah satu kalimat di Limitations bahwa evaluasi memakai hold-out stratified tunggal dengan 5 seed tanpa cross validation.
     - Desain: stratified 5-fold atas 1.161 citra yang SAMA dengan `dataset_split/` (bukan 4.891 citra di `dataset/`). Tiap fold: 1 fold uji (232-233 citra, 25-26 per kelas), validasi 174 citra stratified dari sisa (19-20 per kelas, sama dengan hold-out supaya bobot sebanding), latih 754-755. Seed 42 saja per fold, di-reset tiap run. Cakupan tanpa bobot seragam: per fold baseline dari ImageNet, kontrol 0%, L1/GM/Entropi x 7 rasio, per-rasio x 7 rasio = 30 run, total 150 run, perkiraan 102 jam (11 sesi x 10 jam, 2 sesi per minggu, sekitar 6 minggu). Urutan: semua metode fold 1 dulu, lalu fold 2, dst.
     - Per fold WAJIB diulang: training baseline dari ImageNet (`baseline_9class.pth` TIDAK boleh dipakai, karena melihat citra yang menjadi data uji fold lain), skor L1/GM-Ekspansi/Entropi dari baseline fold (kalibrasi entropi dari data latih fold), ablasi kriteria tunggal, penurunan bobot per rasio dari validasi fold (`hitung_bobot_per_rasio` skrip 44 dengan akurasi validasi fold, BUKAN membaca `ablation_val_results.json`), pemilihan Val-selected dari validasi fold, kontrol 0%.
     - **TEMUAN 2026-10-13: duplikat isi identik di 1.161 citra.** SHA-256 menunjukkan 25 grup citra identik byte per byte dengan nama berbeda (1.135 isi unik). Tidak ada yang lintas kelas. **6 dari 175 citra uji hold-out punya kembaran identik di latih/val** (Gray_Leaf_Spot_Corn DSC_0576, DSC_1390, image_65; Leaf_Blast_Rice (16), (172); Mosaic_Sugarcane (408)), dan 3 dari 174 citra validasi punya kembaran di latih. Log: `logs/cv_rancangan_duplikat.log`. Dampak ke hasil hold-out dan paper BELUM diputuskan penulis. CV wajib mengelompokkan kembaran identik ke fold yang sama (pembagian per grup SHA-256, per kelas). Kemiripan non-identik (mis. frame berurutan) belum diperiksa.
     - **KEPUTUSAN penulis 2026-10-13 (menggantikan saran pengelompokan):** CV memakai **1.135 citra unik**, duplikat identik DIBUANG (satu citra per grup SHA-256 dipertahankan, 26 dibuang). Alasan: pengelompokan kembaran harus dijaga di dua tingkat (fold, lalu latih-validasi) dan rawan bug, sedangkan membuang duplikat menjamin nol kebocoran. Jumlah per kelas setelah dibuang: Brown_Spot_Rice 128, Common_Rust_Corn 129, Gray_Leaf_Spot_Corn 125, Healthy_Corn 129, Healthy_Rice 127, Healthy_Sugarcane 125, Leaf_Blast_Rice 124, Mosaic_Sugarcane 122, Rust_Sugarcane 126 (konfirmasi ulang dengan skrip saat dataset_cv dibuat). `dataset_cv/` berupa SALINAN PENUH (bukan hardlink). `.gitignore` sudah diperbaiki 2026-10-13: `dataset_cv/` dan `checkpoints/cv/` diabaikan, `outputs/cv/*.json` tetap di-commit. Jadwal: 10 sesi kerja sekitar 10,5 jam (setiap fold tepat 2 sesi) ditambah cadangan 2 sesi, anggaran 32 jam per minggu.
     - **Opsi (b) dampak duplikat pada hold-out (SELESAI 2026-10-13):** `scripts/72_dampak_duplikat_holdout.py` -> `outputs/dampak_duplikat_holdout.json` (evaluasi saja, 175 vs 169 citra uji, 175 checkpoint, akurasi 175 cocok persis dengan agregat). Hasil: **peringkat 5 metode Tabel II TIDAK berubah di rasio mana pun**, H1 tetap (per-rasio tidak pernah terburuk, baik di antara 4 kriteria maupun 5 metode), H2 tetap (slope per-rasio −0,1399 tetap paling landai, Entropi −0,1433). Selisih mean terbesar −0,58 pp (GM 70%), per seed terbesar −0,67 pp (GM 70% seed 42). Kontrol 95,77 -> 95,62. Hampir semua metode turun 0,13-0,58 pp, kecuali L1 60% (+0,14) dan 70% (+0,49). Naskah dan Limitations BELUM diubah, menunggu keputusan penulis.
-    - **Skrip CV `scripts/73_cv_lima_fold.py` (ditulis 2026-10-13, BELUM ada training sesi nyata).** Uji kering lolos semua: snapshot hold-out 1.468 berkas (`outputs/cv/snapshot_holdout.json`), `dataset_cv/` 3,8 GB salinan penuh (734 latih / 174 val / 227 uji per fold, tidak ada citra di >1 bagian, nol kembaran SHA-256 lintas bagian, setiap citra jadi uji tepat sekali), pembagian di `outputs/cv/pembagian_fold.json`. Uji alur di folder scratch (sudah dihapus, manifest asli belum ada): baseline 2 epoch, lewati unit selesai, run dimatikan paksa lalu diulang dari awal, sisa .tmp dihapus, checkpoint yatim dipindah ke `_yatim/` lalu diulang (hasil identik), SHA berubah -> berhenti, jalur kriteria tunggal (kalibrasi entropi dari `dataset_cv/fold1/train`) dan per-rasio (bobot dari validasi fold, cocok rumus manual). Hold-out UTUH sebelum dan sesudah semua uji. Log `logs/73_cv_*`. Konfirmasi salinan penuh (bukan hardlink): seluruh 5.675 file `dataset_cv/` punya st_nlink=1 dan file-id berbeda dari sumber di `dataset_split/` (`logs/73_cv_cek_hardlink.log`). Nomor skrip 73 (bukan 72) karena 72 dipakai skrip dampak duplikat.
+    - **Skrip CV `scripts/73_cv_lima_fold.py` (ditulis 2026-10-13, training nyata 8 sesi 2026-10-13 sampai 2026-10-20, log `logs/73_cv_sesi_*.log`).** Uji kering lolos semua: snapshot hold-out 1.468 berkas (`outputs/cv/snapshot_holdout.json`), `dataset_cv/` 3,8 GB salinan penuh (734 latih / 174 val / 227 uji per fold, tidak ada citra di >1 bagian, nol kembaran SHA-256 lintas bagian, setiap citra jadi uji tepat sekali), pembagian di `outputs/cv/pembagian_fold.json`. Uji alur di folder scratch (sudah dihapus, manifest asli belum ada): baseline 2 epoch, lewati unit selesai, run dimatikan paksa lalu diulang dari awal, sisa .tmp dihapus, checkpoint yatim dipindah ke `_yatim/` lalu diulang (hasil identik), SHA berubah -> berhenti, jalur kriteria tunggal (kalibrasi entropi dari `dataset_cv/fold1/train`) dan per-rasio (bobot dari validasi fold, cocok rumus manual). Hold-out UTUH sebelum dan sesudah semua uji. Log `logs/73_cv_*`. Konfirmasi salinan penuh (bukan hardlink): seluruh 5.675 file `dataset_cv/` punya st_nlink=1 dan file-id berbeda dari sumber di `dataset_split/` (`logs/73_cv_cek_hardlink.log`). Nomor skrip 73 (bukan 72) karena 72 dipakai skrip dampak duplikat.
     - Larangan: CV tidak boleh memanggil `create_split_folders()`, `balance_dataset()`, atau `quick_load()` (default-nya `dataset_split/`), dan tidak boleh menulis ke `dataset_split/`, `checkpoints/*.pth` hold-out, atau JSON hold-out. Folder CV terpisah.
+
+18. **ARSITEKTUR KEDUA UNTUK VERSI JURNAL: MnasNet 1.0 (keputusan penulis 2026-11-23). STATUS: belum ada kode, belum ada training. JANGAN dijalankan sebelum penulis meminta. DITUNDA (2026-11-23): bobot seragam pada CV MobileNetV2 dikerjakan lebih dulu (butir 19).** Tujuannya menguji generalisasi metode ke arsitektur lain dengan dataset yang sama. TIDAK masuk tesis (judul dan Batasan Masalah proposal membatasi pada MobileNetV2, dan Bab V sudah menulisnya sebagai saran).
+    - Alasan memilih MnasNet 1.0: blok inverted residual sama dengan MobileNetV2 (ekspansi 1x1, depthwise, proyeksi 1x1, tanpa squeeze-excitation), 4,38 M parameter, 314 M MACs (MobileNetV2 3,50 M dan 301 M), sehingga ketiga kriteria berlaku tanpa definisi ulang dan waktu per run diperkirakan setara (sekitar 43 menit). MobileNetV3 dan EfficientNet-B0 punya SE pada channel intermediate, ResNet tidak punya depthwise.
+    - Perbedaan struktur torchvision: blok `_InvertedResidual` berisi satu `nn.Sequential` datar (`layers`: conv, BN, ReLU, depthwise, BN, ReLU, conv, BN), bukan `Conv2dNormActivation` bersarang seperti MobileNetV2, sehingga pencari lapisan dan `apply_pruning` perlu adaptor. Rencana: modul adaptor BARU, fungsi MobileNetV2 di `src/pruning.py` TIDAK diubah. Uji regresi wajib sebelum training: adaptor menghasilkan mask dan jumlah parameter IDENTIK dengan kode lama untuk MobileNetV2, model MnasNet hasil pangkas bisa forward, tensor benar-benar mengecil.
+    - Hal yang BELUM diputuskan (tanyakan ke penulis sebelum menulis skrip training): desain evaluasi (CV 5 fold sekitar 107 jam, hold-out 1 seed sekitar 22 jam, atau hold-out 5 seed sekitar 105 jam), apakah pembagian CV memakai `dataset_cv/` dan `pembagian_fold.json` yang sama dengan MobileNetV2 (disarankan sama supaya berpasangan per fold), dan momentum BatchNorm (MnasNet torchvision memakai momentum 0,0003 sehingga running statistics hampir tidak berubah selama fine-tuning, berbeda dari MobileNetV2 yang 0,1; perlu diputuskan apakah dibiarkan bawaan arsitektur atau disamakan). Protokol lain disamakan dengan MobileNetV2: ImageNet IMAGENET1K_V1, kepala Dropout 0,2 + Linear 1280 ke 9, 30 epoch baseline LR 1e-3 lalu 30 epoch fine-tune LR 1e-4, Adam wd 1e-4, StepLR(10, 0,1), batch 32, seed di-reset per run, CPU, kalibrasi entropi 20 citra per kelas dari data latih, rumus bobot per rasio tidak diubah.
+
+19. **BOBOT SERAGAM PADA CV 5 FOLD MobileNetV2, UNTUK VERSI JURNAL (keputusan penulis 2026-11-23). Branch `jurnal-cv-seragam`.** Pembanding Per-rasio vs bobot seragam (w_L1 = w_GM = w_Ent = 1/3) pada fold yang sama. Hasil tesis, Bab III sampai V, dan definisi Tabel 11 TIDAK berubah. Persiapan MnasNet (butir 18) ditunda.
+
+    **Rencana analisis (DIKUNCI Senin, 23 November 2026, SEBELUM skrip ditulis dan sebelum training apa pun):**
+    1. Data: akurasi uji Per-rasio dari CV lama (`outputs/cv/manifest_cv.json`, TIDAK dilatih ulang) dan akurasi uji bobot seragam dari run baru, rasio 10-70%, fold 1-5. Std ddof=1.
+    2. Per rasio r: Selisih(r) = mean Per-rasio(r) dikurangi mean seragam(r) lintas 5 fold.
+       Batas UTAMA = sqrt(std_PerRasio(r)^2 + std_seragam(r)^2). Batas PELENGKAP = std selisih
+       berpasangan per fold (Per-rasio dikurangi seragam, fold yang sama). Aturan sama dengan H1
+       Tabel 11 (poin 13): di dalam batas bila |Selisih| <= batas.
+    3. Klasifikasi per rasio, terpisah untuk batas utama dan batas pelengkap:
+       "Per-rasio unggul" bila Selisih > batas, "seragam unggul" bila Selisih < -batas, selain itu
+       "setara" (termasuk |Selisih| tepat sama dengan batas).
+    4. Dilaporkan juga per rasio: jumlah fold positif / nol / negatif dari selisih berpasangan,
+       apakah |Selisih| mencapai 2 pp (Aturan 5), dan apakah seragam menjadi terburuk dibanding
+       L1, GM-Ekspansi, Entropi pada mean 5 fold (seri dengan terburuk dihitung terburuk, seperti poin 3).
+    5. Sel (fold, rasio) yang mask seragamnya identik dengan mask Per-rasio tidak dilatih. Akurasinya
+       disalin dari Per-rasio dengan catatan, dan daftar selnya dilaporkan.
+    6. Tidak ada metrik tambahan setelah melihat hasil. Analisis lain diberi label eksploratori.
+       Waktu inferensi dari run ini tidak dipakai.
+    - Protokol identik skrip 73 (pembagian fold, baseline per fold, skor dan kalibrasi entropi per fold,
+      30 epoch, LR 1e-4, seed 42 di-reset per run, CPU). Mask seragam dari skor yang sama
+      (`checkpoints/cv/fold{f}/skor_fold{f}.pt`) dengan w1=w2=w3=1/3. Checkpoint dan JSON baru di folder
+      terpisah, hasil CV lama tidak ditimpa. Uji wajib sebelum training: regresi mask Per-rasio identik
+      dengan CV lama untuk setiap fold dan rasio, dan uji 1 epoch dua kali identik bit per bit.
+    - **Uji regresi dan perubahan syarat pengaman (2026-11-23, SEBELUM training apa pun).** Skrip:
+      `scripts/81_cv_bobot_seragam.py`. Mask CV lama tidak pernah disimpan, sehingga untuk membandingkan
+      dipulihkan dari checkpoint Per-rasio lama: setiap channel checkpoint dicocokkan ke channel baseline
+      fold terdekat (bobot konvolusi ekspansi dan depthwise, jarak Euclidean).
+      - Sebelum uji pertama, dipasang syarat tambahan buatan sendiri: jarak ke kandidat terdekat kedua
+        minimal 5 kali jarak ke kandidat terdekat (margin >= 5). Pada uji pertama
+        (`logs/81_cv_seragam_siapkan_uji1_gagal_margin5.log`), mask Per-rasio identik dengan CV lama di
+        35 dari 35 sel, tetapi syarat margin GAGAL di 4 sel:
+
+        | Sel | Channel margin < 5 | Margin terendah | Blok | Penyebab |
+        |---|---|---|---|---|
+        | fold 2, 20% | 1 dari 5.690 | 2,61 | 15 | dua channel baseline yang mirip (norma 0,667 dan 0,464) |
+        | fold 3, 10% | 1 dari 6.399 | 4,83 | 17 | kandidat kedua channel mati (norma 0) |
+        | fold 4, 10% | 1 dari 6.399 | 4,15 | 17 | kandidat kedua channel mati (norma 0) |
+        | fold 5, 10% | 2 dari 6.399 | 4,75 | 17 | kandidat kedua channel mati (norma 0) |
+
+      - Atas keputusan penulis, syarat margin DIGANTI SETELAH uji pertama dan SEBELUM training apa pun
+        dengan tiga syarat: kandidat terdekat unik, indeks hasil pencocokan urut naik di setiap lapisan
+        (sesuai cara apply_pruning menyusun channel), dan mask identik. Margin tetap dicetak sebagai
+        informasi. Uji ulang (`logs/81_cv_seragam_siapkan.log`): ketiga syarat terpenuhi di 35 dari 35 sel.
+      - **Bukti UTAMA keidentikan mask** adalah SHA-256 baseline fold dan skor fold yang cocok dengan manifest
+        lama, skor yang dihitung ulang dari baseline identik dengan skor tersimpan, dan bobot yang dihitung
+        ulang dari validasi manifest identik dengan bobot tersimpan. Karena mask adalah fungsi deterministik
+        dari skor dan bobot, ketiganya menjamin mask yang sama. Pencocokan channel dari checkpoint lama hanya
+        bukti PENDUKUNG, karena mask lama tidak disimpan.
+      - Mulai run ini, mask setiap run bobot seragam disimpan sebagai berkas tersendiri
+        (`checkpoints/cv_seragam/fold{f}/mask_seragam_{r}pct_fold{f}.pt`, SHA-256 di manifest), supaya
+        verifikasi berikutnya tidak perlu pemulihan dari checkpoint.
+      - Tidak ada sel yang dilewati: mask seragam berbeda dari mask Per-rasio di 35 dari 35 sel (69 sampai 781
+        channel ditukar). Seluruh 35 run dilatih, estimasi 24,1 jam dari durasi Per-rasio CV lama.
+    - **HASIL (selesai 2026-11-24 19.34, 35/35, tanpa error, hold-out dan CV lama utuh, commit `ab32df5`).**
+      Skrip 82 -> `outputs/cv_seragam/agregat_cv_seragam.json`, log `logs/82_agregat_cv_seragam.log`.
+      Selisih mean Per-rasio dikurangi seragam 10-70%: +0,18 / −0,09 / +0,53 / +1,06 / −0,62 / −1,85 / −0,09 pp.
+      Batas utama: setara di 7 dari 7 rasio. Batas pelengkap: Per-rasio unggul di 40% (fold 4/1/0), setara di
+      6 rasio lain. Tidak ada |selisih| >= 2 pp. Seragam tidak pernah terburuk dibanding L1/GM/Entropi.
+      Deskriptif (di luar rencana, skrip 83): slope seragam −0,1432 (paling landai dari 5 metode), mean 10-70%
+      91,32 (Per-rasio 91,19), worst drop 8,37 (Per-rasio 8,46).
+
+20. **PAPER CONFERENCE ICERA 2027 (keputusan penulis 2026-11-26).** Paper ICGHIT TIDAK jadi dikirim (tenggat
+    lewat). Syarat maju seminar hasil: paper conference terindeks Scopus sudah dipresentasikan DAN terbit.
+    Sasaran: ICERA 2027 (STMIK El Rahma, Malang, 24 Juli 2027, tenggat 30 April 2027, format IEEE, target 6
+    halaman karena >6 halaman kena biaya). Prosiding ICERA 2021, 2025, 2026 terverifikasi ber-DOI IEEE lewat
+    Crossref. ICCybIS/IConCIS (Nusa Putra) TIDAK ditemukan di IEEE dan situsnya berisi placeholder, jangan dipakai.
+    - Keputusan isi: (1) CV 5 fold evaluasi utama, hold-out 5 seed pelengkap. (2) Judul menonjolkan
+      multi-kriteria, tanpa "Per-Ratio Weights". (3) Dua kondisi seperti ICGHIT (tidak pernah terburuk, penurunan
+      paling landai), dilaporkan apa adanya untuk CV dan hold-out. Tabel 11 tetap hanya di tesis.
+      (4) Usulan = skor multi-kriteria. Bobot per rasio dan bobot seragam dibandingkan sebagai dua cara
+      pembobotan, temuan ditulis jujur (di CV setara, di hold-out Per-rasio lebih baik di 4 dari 6 rasio).
+    - Naskah: `outputs/figures_paper/icera2027_pruning.tex` (salinan baru, naskah ICGHIT tidak ditimpa).
+      Angka dari `scripts/83_angka_paper_icera.py` -> `outputs/figures_paper/angka_icera.json` dan
+      `fig_icera_cv_accuracy.{png,pdf}`. Aturan gaya bahasa Bagian 7 tetap berlaku.
+    - Draf Word/PDF: skrip 84 (gambar, persamaan) dan 85 (dokumen), keduanya punya mode `--id` untuk versi
+      bahasa Indonesia bimbingan dari `icera2027_pruning_id.tex` (angka wajib identik dengan versi Inggris).
+    - **Panduan penulisan Prof Amil (2026-11-27, wajib diikuti):** abstrak satu paragraf 6-7 kalimat, 150-250
+      kata, urutan general background, specific background, knowledge gap, "Here we show", hasil, implikasi.
+      Pendahuluan diakhiri ringkasan metode dan temuan. Metode memakai kalimat pasif (tanpa "we") dan
+      menyebut alasan setiap pilihan. Subbab Hasil berupa kesimpulan, tanpa spekulasi, urutannya sejajar
+      dengan subbab Metode. Pembahasan (Discussion) jadi bab terpisah: kesimpulan utama, perbandingan dengan
+      penelitian sebelumnya, implikasi, keterbatasan. Kesimpulan singkat: capaian tujuan dengan angka dan
+      future work. Cadangan sebelum revisi: `icera2027_pruning_sebelum_panduan_amil.tex` (dan `_id_`).
+
+### Rencana pelaporan CV (dikunci sebelum fold 4 dan 5 selesai)
+
+**Dikunci: Sabtu, 17 Oktober 2026, pukul 13.36.** Saat penulisan, 89 dari 150 run CV sudah selesai (fold 1 dan 2 lengkap, fold 3 tinggal per-rasio 70% yang sedang berjalan di sesi 7, fold 4 dan 5 belum dimulai).
+
+1. Hasil CV 5 fold dilaporkan apa adanya, apa pun hasilnya, termasuk
+   kalau H1 atau H2 ditolak.
+
+2. Level penilaian hipotesis: H1 dan H2 dinilai dari RATA-RATA 5 fold,
+   sama seperti hold-out dinilai dari rata-rata seed. Hasil per fold tetap
+   dilaporkan lengkap di samping rata-ratanya.
+
+3. Definisi hipotesis (empat metode yang diperingkat: L1, GM-Ekspansi,
+   Entropi, Per-rasio):
+   - H1: Per-rasio tidak pernah menjadi peringkat terburuk di ketujuh rasio
+     10 sampai 70%. Kalau Per-rasio seri dengan yang terburuk, dihitung
+     sebagai terburuk (aturan konservatif).
+   - H2: slope Per-rasio paling landai di antara empat metode. Slope adalah
+     koefisien regresi linear akurasi test terhadap rasio 10 sampai 70%.
+   Val-selected dan kontrol rasio 0% dilaporkan sebagai pembanding, tidak
+   ikut diperingkat untuk H1 dan H2.
+
+4. Metrik yang dilaporkan, ditetapkan sekarang:
+   - akurasi test per fold per rasio per metode
+   - mean dan std (ddof=1) lintas 5 fold
+   - peringkat tiap metode per rasio
+   - slope dan worst drop per metode
+   - rata-rata 10 sampai 70% per metode
+   - selisih berpasangan per fold antara Per-rasio dan setiap metode lain,
+     dengan GM-Ekspansi sebagai pembanding utama
+   - tabel bobot per rasio per fold sebagai hasil tersendiri
+   Analisis apa pun di luar daftar ini wajib diberi label "eksploratori"
+   dan tidak dipakai untuk menilai H1 atau H2.
+
+5. Ambang bermakna tetap 2 pp (Aturan 5). Selisih di bawah 2 pp tidak
+   diklaim sebagai keunggulan atau kekalahan.
+
+6. Rumus bobot d_k(r) = Acc_k(r) - min(Acc_all(r)) + 0,01 dan
+   w_k(r) = d_k(r) / sum d(r) TIDAK diubah. Tidak ada pemulusan bobot,
+   rata-rata bobot antar fold, atau perubahan epsilon. Perbaikan cara
+   menurunkan bobot hanya boleh ditulis sebagai saran penelitian lanjutan.
+
+7. Kesimpulan apa pun baru ditarik setelah kelima fold selesai.
+
+**Tambahan definisi agregasi (dikunci Senin, 19 Oktober 2026, sekitar pukul 16.22, saat 138 dari 150 run selesai: fold 1-4 lengkap, fold 5 di Entropi 30%, Per-rasio fold 5 BELUM dimulai).** Menjawab tiga pertanyaan definisi skrip 74:
+
+8. Selisih berpasangan per fold dihitung antara Per-rasio dan:
+   L1, GM-Ekspansi, Entropi, Val-selected, dan kontrol 0%.
+   Untuk kontrol: Per-rasio(r) dikurangi kontrol 0% pada fold yang sama.
+   GM-Ekspansi tetap pembanding utama. Selisih terhadap Val-selected dan
+   kontrol bersifat deskriptif, tidak memengaruhi H1 maupun H2.
+
+9. Worst drop UTAMA dihitung dari kurva rata-rata 5 fold.
+   Worst drop per fold dilaporkan sebagai angka SEKUNDER (mean dan std
+   ddof=1). Pakai definisi worst drop yang sama dengan skrip sebelumnya
+   (kontrol 0% dikurangi akurasi test terendah di rasio 10-70%, seperti
+   skrip 66 dan 70) dan tulis definisinya eksplisit di output.
+
+10. Aturan seri H2: kalau slope Per-rasio sama dengan slope paling landai
+    setelah dibulatkan ke 4 desimal, H2 dinyatakan TIDAK terpenuhi
+    (konservatif, konsisten dengan aturan seri H1).
+
+11. Analisis eksploratori (diberi label jelas, tidak mengubah keputusan H2):
+    selisih slope dikonversi ke pp dengan mengalikan 60 (rentang 10-70%),
+    lalu dibandingkan dengan ambang 2 pp (Aturan 5). Hitung untuk CV
+    DAN untuk hold-out 5 seed.
+
+Skrip 74 dijalankan sebagai hasil final hanya setelah 150/150 selesai.
+
+**Keputusan uji hipotesis Bab III tesis (dikunci Minggu, 22 November 2026, SEBELUM hasil versi Tabel 11 dihitung).** Hasil skrip 74 versi rencana CV 17 Oktober sudah diketahui saat keputusan ini dibuat. Hasil versi Tabel 11 proposal BELUM dihitung.
+
+12. Uji hipotesis UTAMA di Bab III tesis memakai **kriteria Tabel 11 proposal**
+    (disetujui komisi, `../BERKAS PROPOSAL/PROPOSAL PRUNING MAYA FINAL FIX.docx`).
+    Definisi rencana CV 17 Oktober (poin 3, hasil skrip 74) dilaporkan sebagai
+    analisis PELENGKAP. Hasil keduanya ditulis apa adanya. Evaluasi utama Bab III
+    adalah CV 5 fold. Empat skenario: L1, GM-Ekspansi, Entropi, Per-rasio.
+
+13. H1 versi Tabel 11, dihitung dari CV 5 fold:
+    - Per rasio r, kriteria tunggal terbaik = mean akurasi test 5 fold tertinggi
+      di antara L1, GM-Ekspansi, Entropi (hanya untuk pelaporan, tidak memilih apa pun).
+    - Selisih(r) = mean Per-rasio(r) dikurangi mean kriteria terbaik(r).
+    - Batas UTAMA: std GABUNGAN sqrt(std_PerRasio(r)^2 + std_terbaik(r)^2),
+      std antar 5 fold ddof=1 (cara yang sama dengan butir 10).
+    - Batas PELENGKAP: std (ddof=1) selisih berpasangan per fold
+      (Per-rasio dikurangi kriteria terbaik, fold yang sama).
+    - "Di dalam batas" = |Selisih(r)| <= batas. Di luar batas ke arah mana pun
+      (lebih tinggi maupun lebih rendah) dihitung TIDAK di dalam batas, sesuai
+      bunyi Tabel 11. Arah selisih tetap dilaporkan.
+    - Bila dua kriteria seri sebagai terbaik, std yang dipakai adalah std kriteria
+      seri yang memberi batas gabungan TERKECIL (konservatif), dan keduanya dilaporkan.
+    - H1 diterima bila di dalam batas pada sekurang-kurangnya 5 dari 7 rasio.
+      Dinilai terpisah untuk batas utama dan batas pelengkap.
+
+14. H2 versi Tabel 11, dihitung dari CV 5 fold:
+    - Kurva per skenario = mean akurasi test 5 fold di ketujuh rasio 10-70%.
+    - (a) std (ddof=1) dari ketujuh titik kurva itu, Per-rasio harus PALING KECIL
+      di antara 4 skenario. Seri setelah pembulatan 4 desimal dengan yang terkecil
+      = TIDAK terpenuhi (konservatif, sama dengan poin 10).
+    - (b) akurasi terburuk Per-rasio (titik terendah kurva) tidak lebih rendah
+      dari akurasi terburuk SETIAP kriteria tunggal (sama dengan dianggap memenuhi).
+    - H2 diterima bila (a) dan (b) keduanya terpenuhi.
+
+15. Tambahan deskriptif (bukan uji hipotesis): jumlah sel dari 35 (5 fold x 7
+    rasio) tempat Per-rasio menjadi peringkat terburuk di antara 4 skenario,
+    seri dengan yang terburuk dihitung terburuk, beserta daftar selnya.
+
+16. Format dokumen tesis: halaman **18,20 x 25,70 cm** (mengikuti file proposal
+    final), menggantikan 17,60 x 25,00 di Bagian 7. Margin tetap 2,25 cm.
+
+### Hasil final CV (skrip 74 mode final, 2026-11-22)
+
+Training: 150/150 run selesai 2026-10-20 00.27, tanpa error, sisa `.tmp` 0, 150 checkpoint di `checkpoints/cv/`. Snapshot hold-out 1.468 berkas UTUH di awal dan akhir setiap sesi. Agregasi: `scripts/74_agregat_cv.py` -> `outputs/cv/agregat_cv.json`, log `logs/74_agregat_cv_final.log`. 227 citra uji per fold (1 citra = 0,44 pp). Data apa adanya, interpretasi diserahkan ke penulis.
+
+Mean ± std (ddof=1) akurasi test lintas 5 fold:
+
+| Rasio | L1 | GM-Ekspansi | Entropi | Per-rasio | Val-selected |
+|---|---|---|---|---|---|
+| 0% kontrol | 93,66 ± 1,69 | | | | |
+| 10% | 93,48 ± 1,47 | 93,57 ± 1,69 | 93,13 ± 1,06 | 94,45 ± 2,15 | 93,30 ± 1,13 |
+| 20% | 93,22 ± 1,01 | 93,92 ± 2,61 | 92,78 ± 1,51 | 94,01 ± 1,83 | 93,74 ± 1,60 |
+| 30% | 92,69 ± 1,72 | 94,36 ± 1,14 | 92,69 ± 1,83 | 94,19 ± 1,98 | 93,13 ± 1,67 |
+| 40% | 92,33 ± 1,06 | 93,66 ± 1,48 | 91,54 ± 2,56 | 92,95 ± 2,27 | 93,22 ± 1,80 |
+| 50% | 91,19 ± 2,66 | 91,54 ± 2,00 | 90,22 ± 1,80 | 90,66 ± 2,44 | 90,79 ± 2,81 |
+| 60% | 87,84 ± 1,98 | 88,37 ± 1,31 | 86,78 ± 3,08 | 86,87 ± 3,03 | 86,87 ± 2,36 |
+| 70% | 81,67 ± 1,94 | 81,23 ± 0,59 | 84,49 ± 2,83 | 85,20 ± 1,88 | 84,63 ± 1,82 |
+| Slope | −0,1702 | −0,1819 | −0,1441 | −0,1627 | −0,1504 |
+| R² | 0,74 | 0,68 | 0,86 | 0,87 | 0,79 |
+| Mean 10-70% | 90,35 | 90,95 | 90,23 | 91,19 | 90,81 |
+| Worst drop utama | 11,98 | 12,42 | 9,16 | 8,46 | 9,03 |
+| Worst drop per fold (sekunder) | 11,98 ± 3,61 | 12,42 ± 1,93 | 9,96 ± 1,96 | 8,90 ± 2,12 | 9,82 ± 2,49 |
+
+- **H1 TERPENUHI** (rata-rata 5 fold): Per-rasio tidak pernah terburuk di 10-70%. Terburuk: Entropi di 10-60% (30% seri L1 dan Entropi), GM-Ekspansi di 70%.
+- **H2 TIDAK TERPENUHI**: slope paling landai Entropi (−0,1441), Per-rasio −0,1627. Berbeda dari hold-out 5 seed (Per-rasio −0,1351 paling landai).
+- Selisih berpasangan Per-rasio dikurangi GM-Ekspansi (pembanding utama), mean per rasio 10-70%: +0,88 / +0,09 / −0,18 / −0,70 / −0,88 / −1,50 / +3,96 pp. Hanya 70% yang ≥ 2 pp (5 dari 5 fold positif). Di 40-60%, 4 dari 5 fold negatif.
+- Eksploratori (poin 11, tidak mengubah H2), selisih slope x 60: CV vs L1 +0,45, vs GM +1,15, vs Entropi −1,11 pp (semua < 2 pp). Hold-out vs L1 +4,70, vs GM +3,36, vs Entropi +0,20 pp.
+- Bobot per rasio sangat bervariasi antar fold (contoh w_GM di 60%: 0,114 / 0,393 / 0,333 / 0,535 / 0,078). Tabel lengkap di bagian 6 log final.
+- Fold 5 paling rendah (kontrol 90,75, baseline 91,63).
 
 ---
 
@@ -497,3 +725,18 @@ git push publish publish:main
 # 4. Kembali ke main untuk melanjutkan kerja
 git checkout main
 ```
+
+**PERBAIKAN ALUR (2026-10-13), pakai cara ini, bukan alur di atas:** alur di atas punya dua masalah. (1) `git checkout main -- .` tidak menghapus file yang sudah tidak ada di main, sehingga file lama di publish ikut terbawa ke snapshot (terbukti: 42 file basi, mis. `scripts/42_ablation_gm.py` dan `src/gm_scores.py`). (2) `git checkout publish` mengganti isi folder kerja termasuk `src/` dan `scripts/`, sehingga bisa merusak training yang sedang berjalan (worker DataLoader di Windows mengimpor ulang skrip tiap epoch, dan melanggar aturan Bagian 7). Cara yang aman, lewat worktree terpisah, folder kerja utama tidak tersentuh:
+
+```bash
+git worktree add <folder-sementara> refs/heads/publish
+cd <folder-sementara>
+git checkout publish
+git read-tree -u --reset <commit-main>      # isi pohon PERSIS sama dengan commit main, termasuk penghapusan
+git diff --cached --stat <commit-main>      # harus kosong
+git commit -m "snapshot: ..."
+git push publish refs/heads/publish:refs/heads/main   # refs eksplisit karena nama 'publish' ambigu (branch dan remote)
+cd -; git worktree remove <folder-sementara>
+```
+
+Riwayat publish: 2026-10-13 snapshot `7dac55a` (isi identik main `aad5960`, terverifikasi pohon remote == pohon aad5960), di-push saat sesi CV 1 berjalan tanpa mengganggunya.

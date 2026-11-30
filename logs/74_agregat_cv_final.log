@@ -1,0 +1,150 @@
+
+[FINAL] fold dipakai: [1, 2, 3, 4, 5] | citra uji per fold: 227 (1 citra = 0.44 pp)
+
+1) AKURASI TEST PER FOLD (persen)
+  fold 1: kontrol 94.27
+    rasio             L1   GM-Ekspansi       Entropi     Per-rasio  Val-selected
+      10%          93.39         93.39         92.51         93.39         93.39
+      20%          91.63         93.83         91.63         92.07         93.83
+      30%          90.75         94.27         92.51         91.63         93.39
+      40%          92.07         92.07         91.19         90.75         92.07
+      50%          88.99         91.19         90.31         90.75         88.99
+      60%          89.87         88.99         86.34         88.11         88.11
+      70%          81.50         80.62         81.94         84.14         81.94
+  fold 2: kontrol 93.83
+    rasio             L1   GM-Ekspansi       Entropi     Per-rasio  Val-selected
+      10%          93.39         95.15         93.39         95.59         93.39
+      20%          93.39         95.59         93.39         96.04         95.59
+      30%          92.07         95.59         91.19         95.59         91.19
+      40%          92.95         94.71         88.99         93.39         94.71
+      50%          88.55         88.55         90.75         87.67         88.55
+      60%          85.02         86.34         82.82         83.26         82.82
+      70%          81.06         81.94         86.78         82.82         86.78
+  fold 3: kontrol 94.27
+    rasio             L1   GM-Ekspansi       Entropi     Per-rasio  Val-selected
+      10%          94.27         94.27         93.83         95.59         94.05
+      20%          94.27         95.15         93.83         95.15         94.27
+      30%          94.71         94.71         93.83         95.15         94.71
+      40%          91.63         93.39         92.07         92.95         91.85
+      50%          95.15         93.39         90.75         92.07         95.15
+      60%          88.11         89.87         89.87         88.55         88.11
+      70%          80.62         80.62         87.22         87.67         83.92
+  fold 4: kontrol 95.15
+    rasio             L1   GM-Ekspansi       Entropi     Per-rasio  Val-selected
+      10%          95.15         94.27         94.27         96.48         94.27
+      20%          93.83         95.59         94.27         94.71         93.83
+      30%          94.27         94.71         95.15         96.04         94.71
+      40%          93.83         95.59         95.59         96.48         95.59
+      50%          92.07         93.39         92.07         93.83         92.07
+      60%          89.43         88.55         89.87         90.31         88.55
+      70%          80.18         81.50         85.46         85.02         85.46
+  fold 5: kontrol 90.75
+    rasio             L1   GM-Ekspansi       Entropi     Per-rasio  Val-selected
+      10%          91.19         90.75         91.63         91.19         91.41
+      20%          92.95         89.43         90.75         92.07         91.19
+      30%          91.63         92.51         90.75         92.51         91.63
+      40%          91.19         92.51         89.87         91.19         91.85
+      50%          91.19         91.19         87.22         88.99         89.21
+      60%          86.78         88.11         85.02         84.14         86.78
+      70%          85.02         81.50         81.06         86.34         85.02
+
+2) MEAN +/- STD (ddof=1) LINTAS 5 FOLD | kontrol 93.66 +/- 1.69
+    rasio               L1     GM-Ekspansi         Entropi       Per-rasio    Val-selected
+      10%    93.48+/-1.47     93.57+/-1.69     93.13+/-1.06     94.45+/-2.15     93.30+/-1.13  
+      20%    93.22+/-1.01     93.92+/-2.61     92.78+/-1.51     94.01+/-1.83     93.74+/-1.60  
+      30%    92.69+/-1.72     94.36+/-1.14     92.69+/-1.83     94.19+/-1.98     93.13+/-1.67  
+      40%    92.33+/-1.06     93.66+/-1.48     91.54+/-2.56     92.95+/-2.27     93.22+/-1.80  
+      50%    91.19+/-2.66     91.54+/-2.00     90.22+/-1.80     90.66+/-2.44     90.79+/-2.81  
+      60%    87.84+/-1.98     88.37+/-1.31     86.78+/-3.08     86.87+/-3.03     86.87+/-2.36  
+      70%    81.67+/-1.94     81.23+/-0.59     84.49+/-2.83     85.20+/-1.88     84.63+/-1.82  
+
+3) PERINGKAT 4 METODE PER RASIO (1 = terbaik, seri berbagi peringkat terbaik)
+      10% rata-rata: L1 3, GM-Ekspansi 2, Entropi 4, Per-rasio 1   [per fold, urutan L1/GM/Ent/PR: f1: 1141 | f2: 3231 | f3: 2241 | f4: 2331 | f5: 2412]
+      20% rata-rata: L1 3, GM-Ekspansi 2, Entropi 4, Per-rasio 1   [per fold, urutan L1/GM/Ent/PR: f1: 3132 | f2: 3231 | f3: 3141 | f4: 4132 | f5: 1432]
+      30% rata-rata: L1 3, GM-Ekspansi 1, Entropi 3, Per-rasio 2   [per fold, urutan L1/GM/Ent/PR: f1: 4123 | f2: 3141 | f3: 2241 | f4: 4321 | f5: 3141]
+      40% rata-rata: L1 3, GM-Ekspansi 1, Entropi 4, Per-rasio 2   [per fold, urutan L1/GM/Ent/PR: f1: 1134 | f2: 3142 | f3: 4132 | f4: 4221 | f5: 2142]
+      50% rata-rata: L1 2, GM-Ekspansi 1, Entropi 4, Per-rasio 3   [per fold, urutan L1/GM/Ent/PR: f1: 4132 | f2: 2214 | f3: 1243 | f4: 3231 | f5: 1143]
+      60% rata-rata: L1 2, GM-Ekspansi 1, Entropi 4, Per-rasio 3   [per fold, urutan L1/GM/Ent/PR: f1: 1243 | f2: 2143 | f3: 4113 | f4: 3421 | f5: 2134]
+      70% rata-rata: L1 3, GM-Ekspansi 4, Entropi 2, Per-rasio 1   [per fold, urutan L1/GM/Ent/PR: f1: 3421 | f2: 4312 | f3: 3321 | f4: 4312 | f5: 2341]
+
+4) SLOPE, WORST DROP, RATA-RATA 10-70% (kurva rata-rata fold; per fold dalam kurung untuk slope)
+    Definisi: worst drop = akurasi kontrol 0% dikurangi akurasi test terendah di rasio 10-70% (definisi skrip 66 dan 70). UTAMA: dari kurva rata-rata fold. SEKUNDER: mean dan std (ddof=1) dari worst drop per fold (poin 9)
+    L1            slope -0.1702 (-0.1463, -0.2045, -0.1888, -0.1998, -0.1117)  R2 0.74  rata-rata 90.35  worst drop UTAMA 11.98 | sekunder per fold 11.98 +/- 3.61
+    GM-Ekspansi   slope -0.1819 (-0.1825, -0.2329, -0.1888, -0.1919, -0.1133)  R2 0.68  rata-rata 90.95  worst drop UTAMA 12.42 | sekunder per fold 12.42 +/- 1.93
+    Entropi       slope -0.1441 (-0.1589, -0.1479, -0.1101, -0.1369, -0.1668)  R2 0.86  rata-rata 90.23  worst drop UTAMA 9.16 | sekunder per fold 9.96 +/- 1.96
+    Per-rasio     slope -0.1627 (-0.1306, -0.2565, -0.1432, -0.1621, -0.1211)  R2 0.87  rata-rata 91.19  worst drop UTAMA 8.46 | sekunder per fold 8.90 +/- 2.12
+    Val-selected  slope -0.1504 (-0.1794, -0.1715, -0.1510, -0.1416, -0.1086)  R2 0.79  rata-rata 90.81  worst drop UTAMA 9.03 | sekunder per fold 9.82 +/- 2.49
+
+5) SELISIH BERPASANGAN PER FOLD: Per-rasio dikurangi pembanding (pp), GM-Ekspansi pembanding utama
+    Val-selected dan kontrol 0%: DESKRIPTIF, tidak memengaruhi H1/H2 (poin 8). Kontrol = Per-rasio(r) - kontrol 0% fold yang sama.
+    vs GM-Ekspansi (UTAMA):
+        10%: mean +0.88 +/- 0.88 | per fold [+0.00 +0.44 +1.32 +2.20 +0.44] | +4/01/-0
+        20%: mean +0.09 +/- 1.66 | per fold [-1.76 +0.44 +0.00 -0.88 +2.64] | +2/01/-2
+        30%: mean -0.18 +/- 1.48 | per fold [-2.64 +0.00 +0.44 +1.32 +0.00] | +2/02/-1
+        40%: mean -0.70 +/- 0.97 | per fold [-1.32 -1.32 -0.44 +0.88 -1.32] | +1/00/-4
+        50%: mean -0.88 +/- 0.99 | per fold [-0.44 -0.88 -1.32 +0.44 -2.20] | +1/00/-4
+        60%: mean -1.50 +/- 2.22 | per fold [-0.88 -3.08 -1.32 +1.76 -3.96] | +1/00/-4
+        70%: mean +3.96 +/- 2.25 | per fold [+3.52 +0.88 +7.05 +3.52 +4.85] | +5/00/-0 | >=2pp
+    vs L1:
+        10%: mean +0.97 +/- 0.96 | per fold [+0.00 +2.20 +1.32 +1.32 +0.00] | +3/02/-0
+        20%: mean +0.79 +/- 1.26 | per fold [+0.44 +2.64 +0.88 +0.88 -0.88] | +4/00/-1
+        30%: mean +1.50 +/- 1.23 | per fold [+0.88 +3.52 +0.44 +1.76 +0.88] | +5/00/-0
+        40%: mean +0.62 +/- 1.48 | per fold [-1.32 +0.44 +1.32 +2.64 +0.00] | +3/01/-1
+        50%: mean -0.53 +/- 2.23 | per fold [+1.76 -0.88 -3.08 +1.76 -2.20] | +2/00/-3
+        60%: mean -0.97 +/- 1.54 | per fold [-1.76 -1.76 +0.44 +0.88 -2.64] | +2/00/-3
+        70%: mean +3.52 +/- 2.39 | per fold [+2.64 +1.76 +7.05 +4.85 +1.32] | +5/00/-0 | >=2pp
+    vs Entropi:
+        10%: mean +1.32 +/- 1.12 | per fold [+0.88 +2.20 +1.76 +2.20 -0.44] | +4/00/-1
+        20%: mean +1.23 +/- 0.90 | per fold [+0.44 +2.64 +1.32 +0.44 +1.32] | +5/00/-0
+        30%: mean +1.50 +/- 1.91 | per fold [-0.88 +4.41 +1.32 +0.88 +1.76] | +4/00/-1
+        40%: mean +1.41 +/- 1.80 | per fold [-0.44 +4.41 +0.88 +0.88 +1.32] | +4/00/-1
+        50%: mean +0.44 +/- 2.04 | per fold [+0.44 -3.08 +1.32 +1.76 +1.76] | +4/00/-1
+        60%: mean +0.09 +/- 1.22 | per fold [+1.76 +0.44 -1.32 +0.44 -0.88] | +3/00/-2
+        70%: mean +0.70 +/- 3.41 | per fold [+2.20 -3.96 +0.44 -0.44 +5.29] | +3/00/-2
+    vs Val-selected (deskriptif):
+        10%: mean +1.15 +/- 1.18 | per fold [+0.00 +2.20 +1.54 +2.20 -0.22] | +3/01/-1
+        20%: mean +0.26 +/- 1.15 | per fold [-1.76 +0.44 +0.88 +0.88 +0.88] | +4/00/-1
+        30%: mean +1.06 +/- 2.22 | per fold [-1.76 +4.41 +0.44 +1.32 +0.88] | +4/00/-1
+        40%: mean -0.26 +/- 1.18 | per fold [-1.32 -1.32 +1.10 +0.88 -0.66] | +2/00/-3
+        50%: mean -0.13 +/- 2.03 | per fold [+1.76 -0.88 -3.08 +1.76 -0.22] | +2/00/-3
+        60%: mean +0.00 +/- 1.62 | per fold [+0.00 +0.44 +0.44 +1.76 -2.64] | +3/01/-1
+        70%: mean +0.57 +/- 2.95 | per fold [+2.20 -3.96 +3.74 -0.44 +1.32] | +3/00/-2
+    vs Kontrol 0% (deskriptif):
+        10%: mean +0.79 +/- 1.05 | per fold [-0.88 +1.76 +1.32 +1.32 +0.44] | +4/00/-1
+        20%: mean +0.35 +/- 1.72 | per fold [-2.20 +2.20 +0.88 -0.44 +1.32] | +3/00/-2
+        30%: mean +0.53 +/- 1.83 | per fold [-2.64 +1.76 +0.88 +0.88 +1.76] | +4/00/-1
+        40%: mean -0.70 +/- 1.86 | per fold [-3.52 -0.44 -1.32 +1.32 +0.44] | +2/00/-3
+        50%: mean -3.00 +/- 1.96 | per fold [-3.52 -6.17 -2.20 -1.32 -1.76] | +0/00/-5 | >=2pp
+        60%: mean -6.78 +/- 2.22 | per fold [-6.17 -10.57 -5.73 -4.85 -6.61] | +0/00/-5 | >=2pp
+        70%: mean -8.46 +/- 2.83 | per fold [-10.13 -11.01 -6.61 -10.13 -4.41] | +0/00/-5 | >=2pp
+
+6) BOBOT PER RASIO PER FOLD (w_L1/w_GM/w_Ent), hold-out sebagai referensi
+      10% hold-out 0.333/0.333/0.333 | f1 0.441/0.280/0.280 | f2 0.241/0.241/0.518 | f3 0.380/0.241/0.380 | f4 0.333/0.212/0.455 | f5 0.380/0.241/0.380
+      20% hold-out 0.280/0.280/0.441 | f1 0.306/0.552/0.142 | f2 0.297/0.514/0.189 | f3 0.514/0.189/0.297 | f4 0.455/0.333/0.212 | f5 0.406/0.406/0.189
+      30% hold-out 0.455/0.333/0.212 | f1 0.189/0.406/0.406 | f2 0.155/0.333/0.512 | f3 0.464/0.366/0.170 | f4 0.380/0.241/0.380 | f5 0.514/0.189/0.297
+      40% hold-out 0.544/0.333/0.122 | f1 0.212/0.577/0.212 | f2 0.155/0.601/0.244 | f3 0.422/0.155/0.422 | f4 0.280/0.441/0.280 | f5 0.380/0.380/0.241
+      50% hold-out 0.466/0.466/0.069 | f1 0.552/0.306/0.142 | f2 0.189/0.623/0.189 | f3 0.455/0.333/0.212 | f4 0.441/0.280/0.280 | f5 0.380/0.241/0.380
+      60% hold-out 0.170/0.562/0.268 | f1 0.443/0.114/0.443 | f2 0.078/0.393/0.528 | f3 0.455/0.333/0.212 | f4 0.095/0.535/0.370 | f5 0.483/0.078/0.438
+      70% hold-out 0.086/0.383/0.531 | f1 0.142/0.388/0.470 | f2 0.333/0.086/0.581 | f3 0.075/0.463/0.463 | f4 0.263/0.122/0.615 | f5 0.506/0.082/0.412
+
+7) PENILAIAN HIPOTESIS [FINAL] (dari rata-rata 5 fold)
+    H1   10%: Per-rasio terburuk/seri terburuk = False (terburuk: Entropi)
+    H1   20%: Per-rasio terburuk/seri terburuk = False (terburuk: Entropi)
+    H1   30%: Per-rasio terburuk/seri terburuk = False (terburuk: L1, Entropi)
+    H1   40%: Per-rasio terburuk/seri terburuk = False (terburuk: Entropi)
+    H1   50%: Per-rasio terburuk/seri terburuk = False (terburuk: Entropi)
+    H1   60%: Per-rasio terburuk/seri terburuk = False (terburuk: Entropi)
+    H1   70%: Per-rasio terburuk/seri terburuk = False (terburuk: GM-Ekspansi)
+    H1 berlaku di ketujuh rasio: True
+    H2 slope Per-rasio paling landai: False (Per-rasio -0.1627; L1 -0.1702, GM-Ekspansi -0.1819, Entropi -0.1441)
+
+8) EKSPLORATORI (poin 11, TIDAK mengubah keputusan H2): selisih slope Per-rasio dikurangi metode lain, dikali 60 (rentang 10-70%) menjadi pp, dibanding ambang 2 pp
+    CV: slope Per-rasio -0.1627
+      vs L1           selisih slope +0.0076 -> +0.45 pp (< 2 pp)
+      vs GM-Ekspansi  selisih slope +0.0192 -> +1.15 pp (< 2 pp)
+      vs Entropi      selisih slope -0.0186 -> -1.11 pp (< 2 pp)
+    hold-out 5 seed: slope Per-rasio -0.1351
+      vs L1           selisih slope +0.0784 -> +4.70 pp (>= 2 pp)
+      vs GM-Ekspansi  selisih slope +0.0559 -> +3.36 pp (>= 2 pp)
+      vs Entropi      selisih slope +0.0033 -> +0.20 pp (< 2 pp)
+[FINAL] D:\S2 UMAYAH\TESIS\Pra Penelitian 2\outputs\cv\agregat_cv.json

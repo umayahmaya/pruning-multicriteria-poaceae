@@ -1,0 +1,52 @@
+====================================================================================================
+ANGKA PAPER ICERA 2027, CV 5 fold (227 citra uji per fold), std ddof=1
+====================================================================================================
+Kontrol 0%: 93.66 +/- 1.69
+rasio             L1             GM        Entropy        Uniform      Per-ratio   Val-selected   terbaik(5)  terburuk(5)
+  10%  93.48+/-1.47   93.57+/-1.69   93.13+/-1.06   94.27+/-1.56   94.45+/-2.15   93.30+/-1.13   Per-ratio  Entropy
+  20%  93.22+/-1.01   93.92+/-2.61   92.78+/-1.51   94.10+/-1.11   94.01+/-1.83   93.74+/-1.60   Uniform  Entropy
+  30%  92.69+/-1.72   94.36+/-1.14   92.69+/-1.83   93.66+/-1.41   94.19+/-1.98   93.13+/-1.67   GM  L1,Entropy
+  40%  92.33+/-1.06   93.66+/-1.48   91.54+/-2.56   91.89+/-2.65   92.95+/-2.27   93.22+/-1.80   GM  Entropy
+  50%  91.19+/-2.66   91.54+/-2.00   90.22+/-1.80   91.28+/-2.05   90.66+/-2.44   90.79+/-2.81   GM  Entropy
+  60%  87.84+/-1.98   88.37+/-1.31   86.78+/-3.08   88.72+/-2.80   86.87+/-3.03   86.87+/-2.36   Uniform  Entropy
+  70%  81.67+/-1.94   81.23+/-0.59   84.49+/-2.83   85.29+/-2.52   85.20+/-1.88   84.63+/-1.82   Uniform  GM
+                 slope: L1=-0.1702 GM=-0.1819 Entropy=-0.1441 Uniform=-0.1432 Per-ratio=-0.1627 Val-selected=-0.1504
+                    r2: L1=0.7398 GM=0.6807 Entropy=0.8626 Uniform=0.8779 Per-ratio=0.8670 Val-selected=0.7943
+            mean_10_70: L1=90.3461 GM=90.9503 Entropy=90.2329 Uniform=91.3153 Per-ratio=91.1894 Val-selected=90.8118
+ worst_drop_vs_kontrol: L1=11.9824 GM=12.4229 Entropy=9.1630 Uniform=8.3700 Per-ratio=8.4581 Val-selected=9.0308
+
+Per-rasio terburuk di antara 4 metode pada rasio: tidak ada
+Per-rasio terburuk di antara 5 metode pada rasio: tidak ada
+Seragam terburuk di antara 5 metode pada rasio: tidak ada
+Slope paling landai (5 metode): Uniform
+
+Bobot per rasio lintas fold (mean [min-maks]):
+  10%: w_l1=0.355 [0.241-0.441]  w_gm=0.243 [0.212-0.280]  w_entropi=0.402 [0.280-0.518]
+  20%: w_l1=0.396 [0.297-0.514]  w_gm=0.399 [0.189-0.552]  w_entropi=0.206 [0.142-0.297]
+  30%: w_l1=0.340 [0.155-0.514]  w_gm=0.307 [0.189-0.406]  w_entropi=0.353 [0.170-0.512]
+  40%: w_l1=0.290 [0.155-0.422]  w_gm=0.430 [0.155-0.601]  w_entropi=0.280 [0.212-0.422]
+  50%: w_l1=0.403 [0.189-0.552]  w_gm=0.357 [0.241-0.623]  w_entropi=0.240 [0.142-0.380]
+  60%: w_l1=0.311 [0.078-0.483]  w_gm=0.291 [0.078-0.535]  w_entropi=0.398 [0.212-0.528]
+  70%: w_l1=0.264 [0.075-0.506]  w_gm=0.228 [0.082-0.463]  w_entropi=0.508 [0.412-0.615]
+
+Kesalahan uji CV (mean per fold):
+  kontrol/0      total 14.40 | lintas tanaman 0.80 | tersering Leaf_Blast_Rice->Brown_Spot_Rice (4.20)
+  gm/30          total 12.80 | lintas tanaman 1.20 | tersering Leaf_Blast_Rice->Brown_Spot_Rice (4.20)
+  seragam/30     total 14.40 | lintas tanaman 1.60 | tersering Leaf_Blast_Rice->Brown_Spot_Rice (3.40)
+  per_rasio/30   total 13.20 | lintas tanaman 1.40 | tersering Leaf_Blast_Rice->Brown_Spot_Rice (3.80)
+  gm/40          total 14.40 | lintas tanaman 2.00 | tersering Leaf_Blast_Rice->Brown_Spot_Rice (4.60)
+  seragam/40     total 18.40 | lintas tanaman 2.20 | tersering Leaf_Blast_Rice->Brown_Spot_Rice (5.00)
+  per_rasio/40   total 16.00 | lintas tanaman 1.80 | tersering Leaf_Blast_Rice->Brown_Spot_Rice (4.40)
+  entropy/70     total 35.20 | lintas tanaman 8.60 | tersering Brown_Spot_Rice->Leaf_Blast_Rice (6.20)
+  seragam/70     total 33.40 | lintas tanaman 6.20 | tersering Brown_Spot_Rice->Leaf_Blast_Rice (6.40)
+  per_rasio/70   total 33.60 | lintas tanaman 6.80 | tersering Brown_Spot_Rice->Leaf_Blast_Rice (4.80)
+
+Hold-out 5 seed (175 citra):
+  l1             mean 91.51 | worst drop 15.31 | slope -0.2135
+  gm             mean 91.33 | worst drop 12.11 | slope -0.1910
+  entropy        mean 91.76 | worst drop 10.51 | slope -0.1384
+  seragam        mean 92.64 | worst drop 9.94 | slope -0.1473
+  per_rasio      mean 93.29 | worst drop 7.54 | slope -0.1351
+  val_selected   mean 92.12 | worst drop 10.51 | slope -0.1794
+
+[SELESAI] D:\S2 UMAYAH\TESIS\Pra Penelitian 2\outputs\figures_paper\angka_icera.json
