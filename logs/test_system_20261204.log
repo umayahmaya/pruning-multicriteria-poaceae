@@ -1,0 +1,208 @@
+
+[1m============================================================
+  PENGUJIAN OTOMATIS SISTEM KLASIFIKASI POACEAE
+  Model: MobileNetV2 + Pruning Multi-Kriteria
+============================================================[0m
+
+[94m[1m============================================================
+  TAHAP 1: Pengecekan Dependensi
+============================================================[0m
+  [92mPASS[0m  PyTorch (framework utama)
+  [92mPASS[0m  TorchVision (model pretrained)
+  [92mPASS[0m  NumPy (komputasi numerik)
+  [92mPASS[0m  scikit-learn (metrik evaluasi)
+  [92mPASS[0m  Matplotlib (visualisasi)
+  [92mPASS[0m  Seaborn (heatmap confusion matrix)
+  [92mPASS[0m  Pillow (pemrosesan gambar)
+  [92mPASS[0m  thop (perhitungan FLOPs)
+  [92mPASS[0m  Flask (web deployment)
+  [92mPASS[0m  PyTorch versi >= 2.0 (terdeteksi: 2.13.0+cpu)
+  [93mWARN[0m  CUDA tidak tersedia -> Training akan berjalan di CPU (lebih lambat)
+
+[94m[1m============================================================
+  TAHAP 2: Pengecekan Struktur Proyek
+============================================================[0m
+  [92mPASS[0m  File src/__init__.py ada
+  [92mPASS[0m  File src/config.py ada
+  [92mPASS[0m  File src/dataset.py ada
+  [92mPASS[0m  File src/model.py ada
+  [92mPASS[0m  File src/pruning.py ada
+  [92mPASS[0m  File src/visualize.py ada
+  [92mPASS[0m  File scripts/01_prepare_dataset.py ada
+  [92mPASS[0m  File scripts/02_train_baseline.py ada
+  [92mPASS[0m  File scripts/03_ablation_study.py ada
+  [92mPASS[0m  File scripts/04_pruning_multicriteria.py ada
+  [92mPASS[0m  File scripts/05_generate_report.py ada
+  [92mPASS[0m  File scripts/06_deploy_flask.py ada
+  [92mPASS[0m  Direktori OUTPUT_DIR ada
+  [92mPASS[0m  Direktori CHECKPOINT_DIR ada
+  [92mPASS[0m  Direktori LOG_DIR ada
+
+[94m[1m============================================================
+  TAHAP 3: Pengecekan Dataset
+============================================================[0m
+  [92mPASS[0m  Folder dataset ada: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\dataset
+============================================================
+Kelas                     Tanaman    Jumlah    
+============================================================
+Brown_Spot_Rice           Padi       267        OK
+Common_Rust_Corn          Jagung     129        OK
+Gray_Leaf_Spot_Corn       Jagung     1497       OK
+Healthy_Corn              Jagung     1038       OK
+Healthy_Rice              Padi       157        OK
+Healthy_Sugarcane         Tebu       522        OK
+Leaf_Blast_Rice           Padi       305        OK
+Mosaic_Sugarcane          Tebu       462        OK
+Rust_Sugarcane            Tebu       514        OK
+------------------------------------------------------------
+TOTAL                               4891
+============================================================
+  [92mPASS[0m  Kelas Brown_Spot_Rice: 267 gambar
+  [92mPASS[0m  Kelas Common_Rust_Corn: 129 gambar
+  [92mPASS[0m  Kelas Gray_Leaf_Spot_Corn: 1497 gambar
+  [92mPASS[0m  Kelas Healthy_Corn: 1038 gambar
+  [92mPASS[0m  Kelas Healthy_Rice: 157 gambar
+  [92mPASS[0m  Kelas Healthy_Sugarcane: 522 gambar
+  [92mPASS[0m  Kelas Leaf_Blast_Rice: 305 gambar
+  [92mPASS[0m  Kelas Mosaic_Sugarcane: 462 gambar
+  [92mPASS[0m  Kelas Rust_Sugarcane: 514 gambar
+  [92mPASS[0m  Total gambar: 4891
+  [93mWARN[0m  Ketidakseimbangan kelas tinggi di dataset/ MENTAH (rasio 11.6x) -> Ini wajar -- dataset/ belum diseimbangkan. dataset_split/ yang dipakai seluruh eksperimen sudah diseimbangkan ke 129 citra/kelas oleh 01_prepare_dataset.py, diperiksa terpisah di bawah.
+  [92mPASS[0m  dataset_split/ seimbang: semua 9 kelas tepat 129 citra (train+val+test)
+  [92mPASS[0m  Semua file berformat gambar valid
+
+[94m[1m============================================================
+  TAHAP 4: Uji Modul Python
+============================================================[0m
+  [92mPASS[0m  config.py: CFG.NUM_CLASSES = 9
+  [92mPASS[0m  config.py: CLASS_NAMES punya 9 elemen
+  [92mPASS[0m  config.py: PRUNING_RATIOS lengkap
+  [92mPASS[0m  ablation_val_results.json: Bobot optimal (val) total = 1.0
+  [92mPASS[0m  config.py: PLANT_MAP mencakup semua kelas
+  [92mPASS[0m  dataset.py: get_transforms('train') berhasil
+  [92mPASS[0m  dataset.py: get_transforms('test') berhasil
+[INFO] MobileNetV2 tanpa pretrained dimuat.
+[INFO] Classifier head diganti: 1280 -> 9 kelas
+  [92mPASS[0m  model.py: MobileNetV2(9 kelas) berhasil dibuat
+  [92mPASS[0m  model.py: Parameter = 2,235,401
+  [92mPASS[0m  model.py: Forward pass OK, output shape = torch.Size([1, 9])
+  [92mPASS[0m  pruning.py: Import berhasil
+
+============================================================
+PERHITUNGAN BOBOT OPTIMAL
+============================================================
+  Akurasi L1      : 0.8900
+  Akurasi BN      : 0.8600
+  Akurasi Entropi : 0.7500
+  Total           : 2.5000
+  ─────────────────────────
+  w1 (L1)         : 0.3560
+  w2 (BN)         : 0.3440
+  w3 (Entropi)    : 0.3000
+  w1 + w2 + w3    : 1.0000
+============================================================
+  [92mPASS[0m  pruning.py: compute_optimal_weights() OK
+  [92mPASS[0m  visualize.py: Import berhasil
+
+[94m[1m============================================================
+  TAHAP 5: Simulasi Pipeline Mini (Data Dummy)
+============================================================[0m
+
+  [5.1] Membuat model dummy...
+[INFO] MobileNetV2 tanpa pretrained dimuat.
+[INFO] Classifier head diganti: 1280 -> 9 kelas
+  [92mPASS[0m  Model baseline: 2,235,401 param, 8.66 MB
+  [5.2] Menghitung skor L1 dan BN...
+[L1-Norm] Dihitung untuk 16 lapisan depthwise (skip t=1)
+[BN Gamma] Dihitung untuk 16 lapisan BN (skip t=1)
+  [92mPASS[0m  L1 scores: 16 lapisan
+  [92mPASS[0m  BN scores: 16 lapisan
+  [92mPASS[0m  Jumlah lapisan L1 == BN
+  [5.3] Simulasi skor entropi (data dummy)...
+  [92mPASS[0m  Entropi dummy: 16 lapisan
+  [5.4] Normalisasi min-maks...
+  [92mPASS[0m  Normalisasi L1 layer 0: min=0.0000 max=1.0000
+  [92mPASS[0m  Semua skor ternormalisasi di [0, 1]
+  [5.5] Menghitung skor gabungan I(c)...
+
+============================================================
+PERHITUNGAN BOBOT OPTIMAL
+============================================================
+  Akurasi L1      : 0.8900
+  Akurasi BN      : 0.8600
+  Akurasi Entropi : 0.7500
+  Total           : 2.5000
+  ─────────────────────────
+  w1 (L1)         : 0.3560
+  w2 (BN)         : 0.3440
+  w3 (Entropi)    : 0.3000
+  w1 + w2 + w3    : 1.0000
+============================================================
+[WSM] Bobot: w1(L1)=0.3560, w2(kriteria 2: GM-Ekspansi, atau BN di formula lama)=0.3440, w3(H)=0.3000
+[WSM] Verifikasi: w1+w2+w3 = 1.0000
+[WSM] Skor gabungan dihitung untuk 16 lapisan
+  [92mPASS[0m  I(c) layer 0: min=0.2229, max=0.7808
+  [92mPASS[0m  Skor gabungan I(c) selalu di [0, 1] (kombinasi konveks)
+  [5.6] Menerapkan pruning 30%...
+[Pruning] Rasio: 30%
+  Channel total  : 7104
+  Channel dipangkas: 2125
+  Channel tersisa  : 4979
+  [92mPASS[0m  Mask dibuat untuk 16 lapisan
+  [92mPASS[0m  Model terpangkas: 1,694,216 param (24.2% kompresi)
+  [5.7] Forward pass model terpangkas...
+  [92mPASS[0m  Forward pass OK, output shape = torch.Size([1, 9])
+  [92mPASS[0m  Pipeline mini BERHASIL end-to-end
+
+[94m[1m============================================================
+  TAHAP 6: Uji Konsistensi Matematis
+============================================================[0m
+
+  [6.1] Uji normalisasi min-maks...
+  [92mPASS[0m  Normalisasi [normal]: min=0.0000, max=1.0000
+  [92mPASS[0m  Normalisasi [semua_sama]: min=0.5000, max=0.5000
+  [92mPASS[0m  Normalisasi [dua_nilai]: min=0.0000, max=1.0000
+  [92mPASS[0m  Normalisasi [negatif]: min=0.0000, max=1.0000
+  [92mPASS[0m  Normalisasi [sangat_kecil]: min=0.5000, max=0.5000
+
+  [6.2] Uji kombinasi konveks (WSM)...
+  [92mPASS[0m  I(c) saat semua skor = 1: 1.0000
+  [92mPASS[0m  I(c) saat semua skor = 0: 0.0000
+  [92mPASS[0m  Kombinasi konveks: 100 tes acak semuanya di [0, 1]
+
+  [6.3] Uji perhitungan bobot optimal...
+
+============================================================
+PERHITUNGAN BOBOT OPTIMAL
+============================================================
+  Akurasi L1      : 0.9368
+  Akurasi BN      : 0.9253
+  Akurasi Entropi : 0.9253
+  Total           : 2.7874
+  ─────────────────────────
+  w1 (L1)         : 0.3361
+  w2 (BN)         : 0.3320
+  w3 (Entropi)    : 0.3320
+  w1 + w2 + w3    : 1.0000
+============================================================
+  [92mPASS[0m  Bobot w1=0.3361, w2=0.3320, w3=0.3320
+  [92mPASS[0m  w1 >= w2 >= w3 (sesuai urutan akurasi val nyata; w2/w3 boleh seri)
+
+[94m[1m============================================================
+  TAHAP 7: Uji Endpoint Flask
+============================================================[0m
+  [92mPASS[0m  Script Flask ada: 06_deploy_flask.py
+  [93mNOTE[0m  Uji endpoint Flask secara penuh memerlukan model checkpoint.
+       Jalankan 06_deploy_flask.py secara manual untuk tes penuh.
+
+[1m============================================================
+  RINGKASAN PENGUJIAN
+============================================================[0m
+  [92mPASS    : 75/75[0m
+  [93mWARNING : 2[0m
+  Waktu   : 10.7 detik
+
+  [92m[1mSISTEM SIAP DIGUNAKAN[0m
+  Seluruh komponen tervalidasi. Lanjutkan ke eksperimen.
+============================================================
+

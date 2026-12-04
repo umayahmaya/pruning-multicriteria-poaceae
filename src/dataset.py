@@ -10,8 +10,8 @@ Modul ini menangani:
 
 Struktur folder dataset yang diharapkan:
     dataset/
-    ├── Leaf_Blast/
-    ├── Brown_Spot/
+    ├── Brown_Spot_Rice/
+    ├── Leaf_Blast_Rice/
     ├── Healthy_Rice/
     ├── Rust_Sugarcane/
     ├── Mosaic_Sugarcane/
@@ -280,8 +280,8 @@ def get_dataloaders(split_dir):
             batch_size=CFG.BATCH_SIZE,
             shuffle=shuffle,
             num_workers=CFG.NUM_WORKERS,
-            pin_memory=True,
-            drop_last=(phase == "train"),
+            pin_memory=False,  # tidak berguna di CPU (2026-12-04, sebelumnya True, tidak mengubah hasil)
+            drop_last=(phase == "train"),  # batch latih terakhir yang tidak genap 32 dibuang
         )
         dataset_sizes[phase] = len(dataset)
         print(f"[{phase.upper()}] {len(dataset)} gambar, "

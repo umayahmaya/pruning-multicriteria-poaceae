@@ -43,15 +43,16 @@ except ImportError:
 MODEL_CHOICES = [
     ("baseline", "Baseline (tanpa pemangkasan)", "baseline_9class.pth"),
     ("10", "Rasio 10% (zona kompresi rendah)", "multicriteria_per_rasio_10pct_30ep.pth"),
-    ("20", "Rasio 20% (titik operasi direkomendasikan)", "multicriteria_per_rasio_20pct_30ep.pth"),
+    ("20", "Rasio 20% (zona kompresi rendah)", "multicriteria_per_rasio_20pct_30ep.pth"),
     ("30", "Rasio 30% (zona kompresi rendah)", "multicriteria_per_rasio_30pct_30ep.pth"),
-    ("40", "Rasio 40% (zona kompresi menengah)", "multicriteria_per_rasio_40pct_30ep.pth"),
+    # 2026-12-04: titik operasi resmi tesis dan paper adalah 40% (angka_bab4.json, skrip 79), sebelumnya 20%.
+    ("40", "Rasio 40% (titik operasi direkomendasikan)", "multicriteria_per_rasio_40pct_30ep.pth"),
     ("50", "Rasio 50% (zona kompresi menengah)", "multicriteria_per_rasio_50pct_30ep.pth"),
     ("60", "Rasio 60% (zona kompresi tinggi)", "multicriteria_per_rasio_60pct_30ep.pth"),
     ("70", "Rasio 70% (zona kompresi tinggi)", "multicriteria_per_rasio_70pct_30ep.pth"),
 ]
 MODEL_LABELS = {key: label for key, label, _ in MODEL_CHOICES}
-DEFAULT_RATIO_KEY = "20"
+DEFAULT_RATIO_KEY = "40"
 
 
 # ==================== TEMPLATE HTML ====================
@@ -300,15 +301,18 @@ HTML_TEMPLATE = r"""
                 eff.num_params + ' <span style="color:#666">(' + eff.num_params_change + ')</span></span></div>';
             html += '<div class="result-item"><span>Ukuran Model</span><span>' +
                 eff.model_size_mb + ' <span style="color:#666">(' + eff.model_size_mb_change + ')</span></span></div>';
-            html += '<div class="result-item"><span>MACs (thop)</span><span>' +
-                eff.flops + ' <span style="color:#666">(' + eff.flops_change + ')</span></span></div>';
-            html += '<div class="result-item"><span>Akurasi Uji Tercatat</span><span>' +
+            html += '<div class="result-item"><span>MACs (konvolusi + linear)</span><span>' +
+                eff.macs + ' <span style="color:#666">(' + eff.macs_change + ')</span></span></div>';
+            html += '<div class="result-item"><span>Waktu Inferensi Acuan (median)</span><span>' +
+                eff.inference_ms + ' <span style="color:#666">(' + eff.inference_ms_change + ')</span></span></div>';
+            html += '<div class="result-item"><span>Akurasi Uji (rata-rata 5 seed)</span><span>' +
                 eff.accuracy + ' <span style="color:#666">(' + eff.accuracy_change + ')</span></span></div>';
             html += '<div class="result-item"><span>Waktu Inferensi (barusan)</span><span>' +
                 inferenceMs + ' ms</span></div>';
-            html += '<p class="disease-note">Akurasi uji yang ditampilkan merupakan hasil satu ' +
-                'kali pelatihan dengan seed 42. Validasi multi-seed menunjukkan variasi akurasi ' +
-                'antar seed sebesar 0,81 sampai 1,40 poin persentase.</p>';
+            html += '<p class="disease-note">Akurasi uji adalah rata-rata lima seed pada 175 citra uji ' +
+                'hold-out. Pembanding baseline adalah kontrol 0%, yaitu model tanpa pemangkasan dengan total ' +
+                'epoch yang sama (60). Selisih di bawah 2 poin tidak menunjukkan peningkatan atau penurunan ' +
+                'yang berarti. Waktu acuan adalah median 900 run satu thread pada CPU penelitian.</p>';
             html += '</div>';
             return html;
         }
@@ -476,7 +480,46 @@ def load_per_rasio_table():
         return json.load(f)
 
 
+def load_official_tables():
+    """2026-12-04: sumber Panel Efisiensi yang SAMA dengan tesis dan paper.
+    - outputs/tesis/angka_bab4.json (skrip 79): parameter, ukuran, MACs konvolusi + linear, median
+      waktu inferensi satu sesi (skrip 65).
+    - outputs/agregat_lima_seed.json (skrip 70): akurasi uji rata-rata 5 seed hold-out, baseline
+      dibandingkan dengan kontrol 0% (total epoch setara), bukan baseline 30 epoch.
+    Sebelumnya panel memakai tabel_hasil_lengkap.json (baseline 30 epoch) dan multicriteria_per_rasio.json
+    (run berurutan seed 42), sehingga rasio 20% tampak +1,71 poin di atas baseline, klaim yang sudah
+    dicabut. Mengembalikan (efisiensi, holdout) atau (None, None) bila berkas tidak ada."""
+    p_ef = CFG.OUTPUT_DIR / "tesis" / "angka_bab4.json"
+    p_ho = CFG.OUTPUT_DIR / "agregat_lima_seed.json"
+    if not (p_ef.exists() and p_ho.exists()):
+        print(f"[PERINGATAN] {p_ef} atau {p_ho} tidak ditemukan -- Panel Efisiensi Model akan "
+              "menampilkan 'Tidak tercatat'. Jalankan skrip 70 dan 79.")
+        return None, None
+    with open(p_ef, encoding="utf-8") as f:
+        ef = json.load(f)["efisiensi"]
+    with open(p_ho, encoding="utf-8") as f:
+        ho = json.load(f)
+    return ef, ho
+
+
+def load_official_metrics(ratio_key, efisiensi, holdout):
+    """Nilai MENTAH untuk satu model dari sumber resmi (lihat load_official_tables)."""
+    if efisiensi is None or holdout is None:
+        return None
+    kunci = "0" if ratio_key == "baseline" else ratio_key
+    e = efisiensi.get(kunci)
+    if e is None:
+        return None
+    if ratio_key == "baseline":
+        acc = holdout["kontrol_rasio0"]["mean"]
+    else:
+        acc = holdout["per_metode"]["per_rasio"][f"{ratio_key}%"]["mean"]
+    return {"num_params": e["params"], "model_size_mb": e["ukuran_mb"], "macs": e["macs_M"] * 1e6,
+            "inference_ms": e["inferensi_median_ms"], "accuracy": acc / 100}
+
+
 def load_efficiency_metrics(ratio_key, hasil_table, per_rasio_table):
+    """[TIDAK DIPAKAI LAGI sejak 2026-12-04, diganti load_official_metrics]"""
     """Kembalikan nilai MENTAH (num_params, model_size_mb, flops, accuracy)
     -- bukan string tampilan -- supaya persentase perubahan terhadap
     baseline bisa dihitung ulang setiap request. None kalau tidak ditemukan.
@@ -547,7 +590,8 @@ def build_efficiency_panel(ratio_key, efficiency_by_ratio):
     metrics = (
         ("num_params", lambda v: f"{v:,}", "percent"),
         ("model_size_mb", lambda v: f"{v:.2f} MB", "percent"),
-        ("flops", lambda v: f"{v:,.0f}", "percent"),
+        ("macs", lambda v: f"{v / 1e6:.2f} M", "percent"),
+        ("inference_ms", lambda v: f"{v:.2f} ms", "percent"),
         ("accuracy", lambda v: f"{v * 100:.2f}%", "points"),
     )
     for name, fmt, change_type in metrics:
@@ -625,8 +669,7 @@ def main():
     parser.add_argument("--debug", action="store_true")
     args = parser.parse_args()
 
-    hasil_table = load_hasil_table()
-    per_rasio_table = load_per_rasio_table()
+    efisiensi_resmi, holdout_resmi = load_official_tables()
     penanganan_data = load_penanganan_data()
 
     # Muat kedelapan model sekali saat startup. Checkpoint hilang atau gagal
@@ -643,7 +686,7 @@ def main():
             print(f"[ERROR] Gagal memuat model '{label}' ({ckpt_filename}): {e}")
             sys.exit(1)
         models[ratio_key] = model
-        efficiency_by_ratio[ratio_key] = load_efficiency_metrics(ratio_key, hasil_table, per_rasio_table)
+        efficiency_by_ratio[ratio_key] = load_official_metrics(ratio_key, efisiensi_resmi, holdout_resmi)
         if efficiency_by_ratio[ratio_key] is None:
             print(f"[PERINGATAN] Metrik acuan untuk '{label}' ({ckpt_filename}) tidak ditemukan "
                   "-- Panel Efisiensi Model akan menampilkan 'Tidak tercatat' untuk rasio ini.")

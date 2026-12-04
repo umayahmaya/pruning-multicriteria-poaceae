@@ -1,0 +1,46 @@
+Skipping import of cpp extensions due to incompatible torch version 2.9.1+cpu for torchao version 0.14.0         Please see GitHub issue #2919 for more info
+W1204 18:29:54.396000 8572 venv_mobile\Lib\site-packages\torch\distributed\elastic\multiprocessing\redirects.py:29] NOTE: Redirects are currently not supported in Windows or MacOs.
+======================================================================
+EKSPOR + VERIFIKASI EXECUTORCH -- FORMULA AKTIF, RASIO 20%, 40% & 60%
+Python     : D:\S2 UMAYAH\TESIS\Pra Penelitian 2\venv_mobile\Scripts\python.exe
+torch      : 2.9.1+cpu
+FLATC_EXECUTABLE : D:\S2 UMAYAH\TESIS\Pra Penelitian 2\venv_mobile\Lib\site-packages\executorch\data\bin\flatc.exe
+Sampel     : 20 citra (seed=42) dari dataset_split/test
+======================================================================
+
+[INFO] Menguji multicriteria_per_rasio_20pct_30ep.pth...
+[INFO] MobileNetV2 tanpa pretrained dimuat.
+[INFO] Classifier head diganti: 1280 -> 9 kelas
+[INFO] Checkpoint dimuat: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\multicriteria_per_rasio_20pct_30ep.pth
+  Best Acc: 0.9540229885057471
+[C:\actions-runner\_work\executorch\executorch\et\executorch\runtime\executor\program.cpp:154] InternalConsistency verification requested but not available
+  [OK] Ekspor  : D:\S2 UMAYAH\TESIS\Pra Penelitian 2\outputs\multicriteria_per_rasio_20pct_30ep.pte
+  [OK] Ukuran  : 7.336 MB
+  [OK] Prediksi: IDENTIK (20/20 cocok)
+  [INFO] Selisih logit maksimum: 9.537e-06
+
+[INFO] Menguji multicriteria_per_rasio_40pct_30ep.pth...
+[INFO] MobileNetV2 tanpa pretrained dimuat.
+[INFO] Classifier head diganti: 1280 -> 9 kelas
+[INFO] Checkpoint dimuat: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\multicriteria_per_rasio_40pct_30ep.pth
+  Best Acc: 0.9425287356321839
+[C:\actions-runner\_work\executorch\executorch\et\executorch\runtime\executor\program.cpp:154] InternalConsistency verification requested but not available
+  [OK] Ekspor  : D:\S2 UMAYAH\TESIS\Pra Penelitian 2\outputs\multicriteria_per_rasio_40pct_30ep.pte
+  [OK] Ukuran  : 5.936 MB
+  [OK] Prediksi: IDENTIK (20/20 cocok)
+  [INFO] Selisih logit maksimum: 1.431e-05
+
+[INFO] Menguji multicriteria_per_rasio_60pct_30ep.pth...
+[INFO] MobileNetV2 tanpa pretrained dimuat.
+[INFO] Classifier head diganti: 1280 -> 9 kelas
+[INFO] Checkpoint dimuat: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\multicriteria_per_rasio_60pct_30ep.pth
+  Best Acc: 0.8793103448275862
+[C:\actions-runner\_work\executorch\executorch\et\executorch\runtime\executor\program.cpp:154] InternalConsistency verification requested but not available
+  [OK] Ekspor  : D:\S2 UMAYAH\TESIS\Pra Penelitian 2\outputs\multicriteria_per_rasio_60pct_30ep.pte
+  [OK] Ukuran  : 4.536 MB
+  [OK] Prediksi: IDENTIK (20/20 cocok)
+  [INFO] Selisih logit maksimum: 1.001e-05
+
+======================================================================
+[INFO] Hasil disimpan: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\outputs\executorch_runtime_test_per_rasio.json
+[INFO] 3/3 model lolos seluruh 4 poin pengujian.

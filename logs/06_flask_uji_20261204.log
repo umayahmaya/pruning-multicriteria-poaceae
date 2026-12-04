@@ -1,0 +1,81 @@
+[INFO] MobileNetV2 tanpa pretrained dimuat.
+[INFO] Classifier head diganti: 1280 -> 9 kelas
+[INFO] Checkpoint dimuat: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\baseline_9class.pth
+  Best Acc: 0.9367816091954023
+[INFO] Verifikasi parameter OK: 2,235,401 parameter
+[INFO] Verifikasi kelas OK: 9 kelas, urutan cocok dengan dataset_split/test.
+[INFO] Model dimuat: Baseline (tanpa pemangkasan) (baseline_9class.pth)
+[INFO] MobileNetV2 tanpa pretrained dimuat.
+[INFO] Classifier head diganti: 1280 -> 9 kelas
+[INFO] Checkpoint dimuat: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\multicriteria_per_rasio_10pct_30ep.pth
+  Best Acc: 0.9482758620689655
+[INFO] Verifikasi parameter OK: 2,055,492 parameter
+[INFO] Verifikasi kelas OK: 9 kelas, urutan cocok dengan dataset_split/test.
+[INFO] Model dimuat: Rasio 10% (zona kompresi rendah) (multicriteria_per_rasio_10pct_30ep.pth)
+[INFO] MobileNetV2 tanpa pretrained dimuat.
+[INFO] Classifier head diganti: 1280 -> 9 kelas
+[INFO] Checkpoint dimuat: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\multicriteria_per_rasio_20pct_30ep.pth
+  Best Acc: 0.9540229885057471
+[INFO] Verifikasi parameter OK: 1,874,851 parameter
+[INFO] Verifikasi kelas OK: 9 kelas, urutan cocok dengan dataset_split/test.
+[INFO] Model dimuat: Rasio 20% (zona kompresi rendah) (multicriteria_per_rasio_20pct_30ep.pth)
+[INFO] MobileNetV2 tanpa pretrained dimuat.
+[INFO] Classifier head diganti: 1280 -> 9 kelas
+[INFO] Checkpoint dimuat: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\multicriteria_per_rasio_30pct_30ep.pth
+  Best Acc: 0.9425287356321839
+[INFO] Verifikasi parameter OK: 1,694,216 parameter
+[INFO] Verifikasi kelas OK: 9 kelas, urutan cocok dengan dataset_split/test.
+[INFO] Model dimuat: Rasio 30% (zona kompresi rendah) (multicriteria_per_rasio_30pct_30ep.pth)
+[INFO] MobileNetV2 tanpa pretrained dimuat.
+[INFO] Classifier head diganti: 1280 -> 9 kelas
+[INFO] Checkpoint dimuat: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\multicriteria_per_rasio_40pct_30ep.pth
+  Best Acc: 0.9425287356321839
+[INFO] Verifikasi parameter OK: 1,513,575 parameter
+[INFO] Verifikasi kelas OK: 9 kelas, urutan cocok dengan dataset_split/test.
+[INFO] Model dimuat: Rasio 40% (titik operasi direkomendasikan) (multicriteria_per_rasio_40pct_30ep.pth)
+[INFO] MobileNetV2 tanpa pretrained dimuat.
+[INFO] Classifier head diganti: 1280 -> 9 kelas
+[INFO] Checkpoint dimuat: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\multicriteria_per_rasio_50pct_30ep.pth
+  Best Acc: 0.9367816091954023
+[INFO] Verifikasi parameter OK: 1,331,945 parameter
+[INFO] Verifikasi kelas OK: 9 kelas, urutan cocok dengan dataset_split/test.
+[INFO] Model dimuat: Rasio 50% (zona kompresi menengah) (multicriteria_per_rasio_50pct_30ep.pth)
+[INFO] MobileNetV2 tanpa pretrained dimuat.
+[INFO] Classifier head diganti: 1280 -> 9 kelas
+[INFO] Checkpoint dimuat: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\multicriteria_per_rasio_60pct_30ep.pth
+  Best Acc: 0.8793103448275862
+[INFO] Verifikasi parameter OK: 1,152,036 parameter
+[INFO] Verifikasi kelas OK: 9 kelas, urutan cocok dengan dataset_split/test.
+[INFO] Model dimuat: Rasio 60% (zona kompresi tinggi) (multicriteria_per_rasio_60pct_30ep.pth)
+[INFO] MobileNetV2 tanpa pretrained dimuat.
+[INFO] Classifier head diganti: 1280 -> 9 kelas
+[INFO] Checkpoint dimuat: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\multicriteria_per_rasio_70pct_30ep.pth
+  Best Acc: 0.8390804597701149
+[INFO] Verifikasi parameter OK: 971,395 parameter
+[INFO] Verifikasi kelas OK: 9 kelas, urutan cocok dengan dataset_split/test.
+[INFO] Model dimuat: Rasio 70% (zona kompresi tinggi) (multicriteria_per_rasio_70pct_30ep.pth)
+
+============================================================
+WEB SERVER KLASIFIKASI PENYAKIT DAUN POACEAE
+============================================================
+  URL     : http://localhost:5077
+  Model   : 8 rasio dimuat (Baseline (tanpa pemangkasan), Rasio 10% (zona kompresi rendah), Rasio 20% (zona kompresi rendah), Rasio 30% (zona kompresi rendah), Rasio 40% (titik operasi direkomendasikan), Rasio 50% (zona kompresi menengah), Rasio 60% (zona kompresi tinggi), Rasio 70% (zona kompresi tinggi))
+  Kelas   : 9
+============================================================
+
+Buka browser dan akses http://localhost:5077
+Tekan Ctrl+C untuk menghentikan server.
+
+ * Serving Flask app '06_deploy_flask'
+ * Debug mode: off
+WARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.
+ * Running on http://127.0.0.1:5077
+Press CTRL+C to quit
+127.0.0.1 - - [04/Dec/2026 18:29:01] "POST /predict HTTP/1.1" 400 -
+127.0.0.1 - - [04/Dec/2026 18:29:01] "POST /predict HTTP/1.1" 400 -
+127.0.0.1 - - [04/Dec/2026 18:29:01] "POST /predict HTTP/1.1" 400 -
+127.0.0.1 - - [04/Dec/2026 18:29:04] "POST /predict HTTP/1.1" 400 -
+127.0.0.1 - - [04/Dec/2026 18:29:09] "POST /predict HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 18:29:09] "POST /predict HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 18:29:09] "POST /predict HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 18:29:16] "GET / HTTP/1.1" 200 -

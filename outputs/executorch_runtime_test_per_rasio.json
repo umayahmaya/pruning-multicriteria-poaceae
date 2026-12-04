@@ -25,6 +25,17 @@
       "max_logit_diff": 9.5367431640625e-06
     },
     {
+      "checkpoint": "multicriteria_per_rasio_40pct_30ep.pth",
+      "status": "OK",
+      "pte_path": "D:\\S2 UMAYAH\\TESIS\\Pra Penelitian 2\\outputs\\multicriteria_per_rasio_40pct_30ep.pte",
+      "size_mb": 5.936,
+      "n_images_tested": 20,
+      "n_prediction_mismatches": 0,
+      "predictions_identical": true,
+      "mismatches": [],
+      "max_logit_diff": 1.430511474609375e-05
+    },
+    {
       "checkpoint": "multicriteria_per_rasio_60pct_30ep.pth",
       "status": "OK",
       "pte_path": "D:\\S2 UMAYAH\\TESIS\\Pra Penelitian 2\\outputs\\multicriteria_per_rasio_60pct_30ep.pte",

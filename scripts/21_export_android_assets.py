@@ -21,8 +21,8 @@ Isi yang dihasilkan:
   5. Lima berkas referensi (reference_01.txt .. reference_05.txt): tensor
      input hasil praproses (150.528 angka -- 3x224x224, flatten C-order:
      seluruh piksel channel R, lalu G, lalu B) diikuti 9 logit keluaran
-     (urutan CFG.CLASS_NAMES), satu angka per baris, dari model rasio 20%
-     FORMULA AKTIF (multicriteria_per_rasio_20pct_30ep.pth). Dipakai
+     (urutan CFG.CLASS_NAMES), satu angka per baris, dari model rasio 40%
+     FORMULA AKTIF (multicriteria_per_rasio_40pct_30ep.pth), titik operasi resmi. Dipakai
      memverifikasi praproses Android menghasilkan angka yang sama dengan
      Python. Metadata (nama citra asli, kelas benar, jumlah baris) ada di
      reference_manifest.json terpisah -- berkas .txt sendiri murni angka.
@@ -52,9 +52,11 @@ from src.model import load_checkpoint
 ANDROID_ASSETS_DIR = CFG.ROOT_DIR / "android_assets"
 PTE_FILENAMES = [
     "multicriteria_per_rasio_20pct_30ep.pte",
+    "multicriteria_per_rasio_40pct_30ep.pte",
     "multicriteria_per_rasio_60pct_30ep.pte",
 ]
-REFERENCE_CHECKPOINT = "multicriteria_per_rasio_20pct_30ep.pth"
+# 2026-12-04: referensi dari model rasio 40% (titik operasi resmi tesis dan paper), sebelumnya 20%.
+REFERENCE_CHECKPOINT = "multicriteria_per_rasio_40pct_30ep.pth"
 N_REFERENCE_IMAGES = 5
 
 

@@ -1,8 +1,8 @@
 """
 55_export_verify_pte_per_rasio.py
 Ekspor + verifikasi ExecuTorch untuk checkpoint FORMULA AKTIF (L1 +
-GM-Ekspansi + Entropi, bobot per rasio -- CLAUDE.md Bagian 2), rasio 20%
-dan 60% -- dua rasio yang sama yang dipakai aplikasi Android.
+GM-Ekspansi + Entropi, bobot per rasio -- CLAUDE.md Bagian 2), rasio 20%,
+40% (titik operasi resmi sejak 2026-12-04), dan 60%.
 
 Menjawab CLAUDE.md Bagian 8 butir 11 (bagian ExecuTorch/Android): checkpoint
 .pte yang selama ini disalin scripts/21_export_android_assets.py berasal
@@ -62,6 +62,7 @@ from src.model import load_checkpoint
 
 MODELS_TO_TEST = [
     "multicriteria_per_rasio_20pct_30ep.pth",
+    "multicriteria_per_rasio_40pct_30ep.pth",  # 2026-12-04: titik operasi resmi
     "multicriteria_per_rasio_60pct_30ep.pth",
 ]
 N_SAMPLES = 20
@@ -152,7 +153,7 @@ def main():
     dataset, indices = sample_test_images()
 
     print("=" * 70)
-    print("EKSPOR + VERIFIKASI EXECUTORCH -- FORMULA AKTIF, RASIO 20% & 60%")
+    print("EKSPOR + VERIFIKASI EXECUTORCH -- FORMULA AKTIF, RASIO 20%, 40% & 60%")
     print(f"Python     : {sys.executable}")
     print(f"torch      : {torch.__version__}")
     print(f"FLATC_EXECUTABLE : {os.environ.get('FLATC_EXECUTABLE', '(tidak diset)')}")

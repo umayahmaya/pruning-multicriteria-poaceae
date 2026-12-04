@@ -32,8 +32,10 @@ from matplotlib.patches import FancyBboxPatch, Rectangle
 ROOT = Path(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 DIR = ROOT / "outputs" / "figures_paper"
 ID = "--id" in sys.argv
-TEX = DIR / ("icera2027_pruning_id.tex" if ID else "icera2027_pruning.tex")
-EQ_DIR = DIR / ("docx_eq_id" if ID else "docx_eq")
+SNCS = "--sncs" in sys.argv  # 2026-11-30: persamaan naskah SN Computer Science (11 pt, satu kolom)
+TEX = DIR / ("sncs_pruning.tex" if SNCS else "icera2027_pruning_id.tex" if ID else "icera2027_pruning.tex")
+EQ_DIR = DIR / ("docx_eq_sncs" if SNCS else "docx_eq_id" if ID else "docx_eq")
+FS = 11 if SNCS else 10
 DPI = 600
 L = {"exp": "ekspansi", "dw": "depthwise", "proj": "proyeksi", "gm": "jarak GM", "l1": "norma L1",
      "h": "entropi aktivasi", "fw": "bobot filter", "kw": "bobot kernel", "act": "aktivasi"} if ID else \
@@ -59,7 +61,7 @@ def render_persamaan():
         f.unlink()
     for i, e in enumerate(eqs, 1):
         fig = plt.figure(figsize=(0.01, 0.01))
-        fig.text(0, 0, ke_mathtext(e), fontsize=10)
+        fig.text(0, 0, ke_mathtext(e), fontsize=FS)
         fig.savefig(EQ_DIR / f"eq{i}.png", dpi=DPI, bbox_inches="tight", pad_inches=0.02, transparent=False,
                     facecolor="white")
         plt.close(fig)
@@ -155,6 +157,9 @@ def gambar_akurasi_id():
 
 if __name__ == "__main__":
     n = render_persamaan()
+    if SNCS:  # diagram metode memakai fig_icera_method.png yang sudah ada
+        print(f"[SELESAI] {n} persamaan (SNCS)")
+        sys.exit(0)
     gambar_metode()
     if ID:
         gambar_akurasi_id()

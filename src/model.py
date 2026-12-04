@@ -202,6 +202,7 @@ def train_model(model, dataloaders, dataset_sizes, num_epochs, lr,
 
             running_loss = 0.0
             running_corrects = 0
+            n_samples = 0  # jumlah sampel yang benar-benar diproses (drop_last membuang batch latih terakhir)
 
             for inputs, labels in dataloaders[phase]:
                 inputs = inputs.to(device)
@@ -220,12 +221,17 @@ def train_model(model, dataloaders, dataset_sizes, num_epochs, lr,
 
                 running_loss += loss.item() * inputs.size(0)
                 running_corrects += torch.sum(preds == labels.data)
+                n_samples += inputs.size(0)
 
             if phase == "train":
                 scheduler.step()
 
-            epoch_loss = running_loss / dataset_sizes[phase]
-            epoch_acc = running_corrects.double() / dataset_sizes[phase]
+            # Perbaikan 2026-12-04: pembagi = sampel yang diproses, bukan dataset_sizes[phase].
+            # Sebelumnya loss dan akurasi LATIH tercatat terlalu rendah 1,48% (hold-out, 800 dari 812)
+            # dan 4,09% (CV, 704 dari 734) karena drop_last. Validasi tidak terdampak (drop_last=False),
+            # sehingga pemilihan model terbaik, bobot, dan semua angka uji yang dilaporkan tidak berubah.
+            epoch_loss = running_loss / n_samples
+            epoch_acc = running_corrects.double() / n_samples
 
             history[f"{phase}_loss"].append(epoch_loss)
             history[f"{phase}_acc"].append(epoch_acc.item())
@@ -401,7 +407,9 @@ def load_checkpoint(checkpoint_path, device=None):
     if device is None:
         device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
 
-    checkpoint = torch.load(checkpoint_path, map_location=device)
+    # weights_only ditulis eksplisit (2026-12-04). True sama dengan default PyTorch 2.13 yang selama ini
+    # dipakai, jadi perilakunya tidak berubah, dan tetap aman bila default PyTorch berubah lagi.
+    checkpoint = torch.load(checkpoint_path, map_location=device, weights_only=True)
     num_classes = checkpoint.get("num_classes", CFG.NUM_CLASSES)
     state_dict = checkpoint["model_state_dict"]
 

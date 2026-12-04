@@ -54,7 +54,12 @@ DUP = j("outputs/dampak_duplikat_holdout.json")
 BOBOT_HO = j("outputs/multicriteria_per_rasio.json")["bobot_per_rasio"]
 BASE_HO = j("outputs/tabel_hasil_lengkap.json")["results"]["baseline"]["accuracy"] * 100
 N4 = j("outputs/tesis/angka_bab4.json")
+# Pembanding bobot seragam pada CV (CLAUDE.md butir 19, rencana dikunci 2026-11-23, skrip 81-82), ditambahkan
+# ke Bab IV 2026-12-04 atas keputusan penulis supaya tesis selaras dengan naskah jurnal. Tidak ikut uji H1/H2.
+SER = j("outputs/cv_seragam/agregat_cv_seragam.json")
+KURVA_CV = j("outputs/figures_paper/angka_icera.json")["ringkasan_kurva_cv"]
 assert CV["status"] == "FINAL" and CV["unit_selesai"] == 150 and HO["status"] == "LENGKAP"
+assert not SER["mode_uji"] and len(SER["per_rasio"]) == 7 and SER["sel_disalin_dari_per_rasio"] == []
 
 
 def daftar(xs):
@@ -252,6 +257,41 @@ d.tabel("F1-Score Tertimbang Cross Validation (Rata-rata ± Simpangan Baku, Pers
         [[f"{r}%"] + [f"{A(MK[f'{m}/{r}']['f1']['mean'])} ± {A(MK[f'{m}/{r}']['f1']['std'])}" for m in EMPAT] for r in R],
         [1.7, 3.0, 3.0, 3.0, 3.0], tengah_kolom=tuple(range(5)))
 
+d.judul("4.3.4 Pembanding Bobot Seragam pada Cross Validation", 3)
+sp = {r: SER["per_rasio"][f"{r}%"] for r in R}
+ser_setara_utama = [r for r in R if sp[r]["klasifikasi_utama"] == "setara"]
+ser_unggul_pas = [r for r in R if sp[r]["klasifikasi_pelengkap"] == "Per-rasio unggul"]
+ser_kalah_pas = [r for r in R if sp[r]["klasifikasi_pelengkap"] != "Per-rasio unggul"
+                 and sp[r]["klasifikasi_pelengkap"] != "setara"]
+assert not any(sp[r]["abs_selisih_mencapai_2pp"] for r in R)
+assert not any(sp[r]["seragam_terburuk_vs_L1_GM_Ent"] for r in R)
+assert ser_kalah_pas == []
+d.para(f"Skenario F (bobot seragam sepertiga) juga dijalankan pada cross validation dengan pembagian fold, baseline, "
+       f"skor kriteria, dan protokol pelatihan yang sama dengan skenario E. Rencana analisisnya dikunci sebelum "
+       f"pelatihan dimulai, dan skenario ini tidak ikut pengujian H1 dan H2. Hasilnya disajikan pada "
+       f"{d.berikut('Tabel')}. Selisih bobot per rasio terhadap bobot seragam berada di dalam batas simpangan baku "
+       f"gabungan pada {len(ser_setara_utama)} dari 7 rasio, dan tidak ada selisih yang mencapai 2 poin persen. "
+       f"Terhadap simpangan baku selisih berpasangan, bobot per rasio lebih tinggi hanya pada "
+       f"{persen_daftar(ser_unggul_pas)} dan setara pada rasio lainnya. Bobot seragam tidak pernah menjadi yang "
+       f"terburuk dibanding L1, GM-Ekspansi, dan entropi pada rata-rata kelima fold.")
+d.tabel("Bobot per Rasio dan Bobot Seragam pada Cross Validation (Persen dan Poin Persen)",
+        ["Rasio", "Bobot per rasio", "Bobot seragam", "Selisih", "Batas gabungan", "Batas berpasangan",
+         "Fold +/0/-"],
+        [[f"{r}%", f"{A(sp[r]['mean_per_rasio'])} ± {A(sp[r]['std_per_rasio'])}",
+          f"{A(sp[r]['mean_seragam'])} ± {A(sp[r]['std_seragam'])}", A(sp[r]["selisih_pp"], tanda=True),
+          A(sp[r]["batas_utama_pp"]), A(sp[r]["batas_pelengkap_pp"]),
+          f"{sp[r]['fold_positif']}/{sp[r]['fold_nol']}/{sp[r]['fold_negatif']}"] for r in R],
+        [1.3, 2.6, 2.6, 1.6, 1.9, 2.0, 1.7], tengah_kolom=tuple(range(7)))
+ks, kp = KURVA_CV["seragam"], KURVA_CV["per_rasio"]
+assert ks["slope"] > kp["slope"] and ks["slope"] > KURVA_CV["entropy"]["slope"]
+assert abs(ks["mean_10_70"] - kp["mean_10_70"]) < 2 and abs(ks["worst_drop_vs_kontrol"] - kp["worst_drop_vs_kontrol"]) < 2
+d.para(f"Sebagai gambaran deskriptif di luar rencana analisis, kemiringan kurva bobot seragam adalah "
+       f"{A(ks['slope'], 4)}, lebih landai dari bobot per rasio ({A(kp['slope'], 4)}) dan dari entropi. Rata-rata "
+       f"10 sampai 70 persen bobot seragam {A(ks['mean_10_70'])} persen dan penurunan terburuknya "
+       f"{A(ks['worst_drop_vs_kontrol'])} poin persen, dibanding {A(kp['mean_10_70'])} persen dan "
+       f"{A(kp['worst_drop_vs_kontrol'])} poin persen untuk bobot per rasio. Perbedaan ini berada di bawah 2 poin "
+       f"persen sehingga tidak diklaim sebagai keunggulan salah satu skema.")
+
 # ---------------- 4.4 ----------------
 d.judul("4.4 Pengujian Hipotesis", 2)
 d.judul("4.4.1 Uji Utama pada Cross Validation", 3)
@@ -404,7 +444,7 @@ d.para("H1 diterima pada kedua desain evaluasi. H2 diterima pada hold-out tetapi
 d.judul("4.5 Hasil Hold-out Lima Seed", 2)
 d.judul("4.5.1 Akurasi Uji", 3)
 d.para(f"Hasil hold-out disajikan pada {d.berikut('Tabel')} dan {d.berikut('Gambar')}. Tabel ini juga memuat "
-       f"skenario F (bobot seragam) yang hanya dijalankan pada hold-out.")
+       f"skenario F (bobot seragam), yang hasil cross validation-nya telah disajikan pada Subbab 4.3.4.")
 M6 = ["l1", "gm", "entropy", "seragam", "per_rasio", "val_selected"]
 d.tabel("Akurasi Uji Hold-out Lima Seed (Rata-rata ± Simpangan Baku, Persen)",
         ["Rasio", "L1", "GM-Ekspansi", "Entropi", "Seragam", "Per rasio", "Val-selected"],
@@ -576,11 +616,14 @@ d.para("Dengan demikian, sebagian dari perbedaan bobot antar rasio dan antar fol
 d.judul("4.9.4 Perbandingan dengan Bobot Seragam dan Val-selected", 3)
 d.para(f"Bobot seragam menggabungkan ketiga kriteria tanpa memakai informasi validasi. Pada hold-out, bobot per rasio "
        f"lebih tinggi dari bobot seragam pada {len(ser_lebih)} dari 6 rasio, tetapi hanya rasio 70 persen yang "
-       f"selisihnya mencapai 2 poin persen. Val-selected memakai informasi validasi yang sama dengan bobot per rasio, "
-       f"tetapi memilih satu kriteria saja. Pada cross validation, selisih bobot per rasio terhadap Val-selected tidak "
-       f"mencapai 2 poin persen pada rasio mana pun. Hasil ini menunjukkan bahwa sebagian manfaat bobot per rasio "
-       f"berasal dari penggabungan kriteria itu sendiri, dan keunggulan yang jelas hanya terlihat pada rasio "
-       f"pemangkasan tinggi.")
+       f"selisihnya mencapai 2 poin persen. Pada cross validation (Subbab 4.3.4), keunggulan itu tidak terlihat. "
+       f"Kedua skema setara pada {len(ser_setara_utama)} dari 7 rasio terhadap batas simpangan baku gabungan, dan "
+       f"bobot seragam justru memiliki kemiringan paling landai. Val-selected memakai informasi validasi yang sama "
+       f"dengan bobot per rasio, tetapi memilih satu kriteria saja. Pada cross validation, selisih bobot per rasio "
+       f"terhadap Val-selected tidak mencapai 2 poin persen pada rasio mana pun. Hasil ini menunjukkan bahwa manfaat "
+       f"utama berasal dari penggabungan ketiga kriteria itu sendiri, bukan dari cara bobot diturunkan. Sejalan "
+       f"dengan Subbab 4.9.3, bobot per rasio yang bergantung pada selisih validasi beberapa citra tidak memberi "
+       f"keunggulan yang konsisten atas bobot seragam, yang tidak memerlukan 21 run ablasi tambahan.")
 assert ho_pm["per_rasio"]["70%"]["mean"] - ho_pm["seragam"]["70%"]["mean"] >= 2.0
 assert all(abs(ser_banding[r]) < 2.0 for r in R[1:] if r != 70)
 
@@ -592,7 +635,9 @@ d.para("Penelitian ini memiliki beberapa keterbatasan. Pertama, data terdiri ata
        "mengandung enam citra uji yang memiliki kembaran identik di data latih atau validasi. Dampaknya telah diukur "
        "dan tidak mengubah kesimpulan, dan cross validation bebas dari masalah ini. Kemiripan yang tidak identik, "
        "misalnya foto berurutan dari daun yang sama, belum diperiksa.")
-d.para("Keempat, bobot seragam hanya diuji pada hold-out. Kelima, waktu inferensi hanya diukur pada satu jenis CPU "
+d.para("Keempat, pembanding bobot seragam pada cross validation ditambahkan setelah pengujian hipotesis selesai, "
+       "sehingga hasilnya dilaporkan sebagai pembanding dan tidak ikut menentukan penerimaan H1 dan H2. Kelima, waktu "
+       "inferensi hanya diukur pada satu jenis CPU "
        "laptop, belum pada perangkat bergerak. Keenam, penelitian ini hanya memakai MobileNetV2 dan satu kumpulan data, "
        "sehingga hasilnya belum dapat digeneralisasi ke arsitektur atau domain lain.")
 d.simpan(OUT4)
@@ -628,6 +673,10 @@ d5.para(f"Keempat, rasio pemangkasan {TITIK} persen menjadi titik operasi yang l
         f"rasio masih berada dalam 2 poin persen dari model tanpa pemangkasan pada kedua evaluasi, dengan pengurangan "
         f"parameter {A(et['hemat_params_persen'])} persen, pengurangan MACs {A(et['hemat_macs_persen'])} persen, dan "
         f"waktu inferensi {A(et['inferensi_median_ms'])} milidetik.")
+d5.para(f"Kelima, sebagai pembanding tambahan di luar uji hipotesis, bobot seragam sepertiga memberi hasil setara "
+        f"dengan bobot per rasio pada cross validation di {len(ser_setara_utama)} dari 7 rasio. Manfaat utama sistem "
+        f"penskoran berasal dari penggabungan ketiga kriteria, sehingga bobot seragam dapat dipakai bila 21 run "
+        f"ablasi kriteria tunggal untuk menurunkan bobot per rasio tidak memungkinkan.")
 d5.judul("5.2 Saran", 2)
 d5.para("Berdasarkan keterbatasan penelitian, beberapa saran untuk penelitian lanjutan adalah sebagai berikut.")
 d5.para("Pertama, bobot per rasio sebaiknya diturunkan dari informasi validasi yang lebih stabil, misalnya rata-rata "
@@ -637,8 +686,7 @@ d5.para("Pertama, bobot per rasio sebaiknya diturunkan dari informasi validasi y
         "yang mirip tetapi tidak identik.")
 d5.para("Keempat, metode ini perlu diuji pada arsitektur lain dan kumpulan data lain untuk melihat apakah hasilnya "
         "berlaku umum. Kelima, waktu inferensi dan konsumsi memori perlu diukur langsung pada perangkat bergerak yang "
-        "menjadi sasaran penerapan. Keenam, bobot seragam perlu ikut diuji pada cross validation agar perbandingan "
-        "dengan bobot per rasio lengkap pada kedua desain evaluasi.")
+        "menjadi sasaran penerapan.")
 d5.simpan(OUT5)
 print(f"[SELESAI] {OUT4} | tabel {n4['Tabel']} gambar {n4['Gambar']}")
 print(f"[SELESAI] {OUT5}")

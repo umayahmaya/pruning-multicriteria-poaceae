@@ -1,0 +1,8 @@
+eq1: $s_{L1}(c)=\Vert \mathbf{K}_c \Vert_1\ .$
+eq2: $s_{GM}(c)=\sum_{j=1}^{C}\Vert \mathbf{F}_c-\mathbf{F}_j \Vert_2$
+eq3: $s_{H}(c)=-\sum_{b=1}^{256} p_b \log_2 p_b\ .$
+eq4: $\tilde{s}_k(c)=\dfrac{s_k(c)-\min_{j} s_k(j)}{\max_{j} s_k(j)-\min_{j} s_k(j)}\ ,$
+eq5: $I_r(c)=\sum_{k} w_k(r)\,\tilde{s}_k(c),\quad\quad \sum_{k} w_k(r)=1\ .$
+eq6: $d_k(r)=A_k(r)-\min_{j} A_j(r)+\varepsilon\ ,$
+eq7: $w_k(r)=\dfrac{d_k(r)}{\sum_{j} d_j(r)}\ .$
+[SELESAI] 7 persamaan (SNCS)

@@ -1,16 +1,24 @@
 """
 pruning.py - Sistem Penskoran Multi-Kriteria dan Structured Pruning
 
-Modul ini mengimplementasikan kontribusi metodologis utama tesis:
-1. Perhitungan tiga skor kepentingan channel:
-   - S_L1: Norma L1 bobot filter (sisi hulu / penyebab)
-   - S_BN: Faktor skala BN gamma (sisi tengah / gerbang)
-   - S_H:  Entropi Shannon peta fitur (sisi hilir / akibat)
-2. Normalisasi min-maks per lapisan
-3. Fungsi penskoran gabungan I(c) = w1*S_L1 + w2*S_BN + w3*S_H
-   (adaptasi Weighted Sum Model, Fishburn 1967)
-4. Structured pruning pada channel intermediate inverted residual block
-5. Rekonstruksi arsitektur MobileNetV2 pasca-pruning
+FORMULA AKTIF (sejak 26 Agustus 2026, dipakai di tesis dan paper):
+    I_r(c) = w_L1(r) * s~_L1(c) + w_GM(r) * s~_GM(c) + w_H(r) * s~_H(c)
+1. Tiga skor kepentingan channel intermediate:
+   - s_L1: norma L1 kernel depthwise 3x3            -> compute_l1_scores()
+   - s_GM: jumlah jarak Euclidean filter ekspansi 1x1
+           ke semua filter lain di blok (GM-Ekspansi) -> compute_gm_expansion_scores()
+   - s_H:  entropi Shannon aktivasi (256 bin, 20 citra latih per kelas) -> compute_entropy_scores()
+2. Normalisasi min-maks per lapisan                   -> normalize_min_max()
+3. Penggabungan Weighted Sum Model (Fishburn 1967)    -> compute_importance_scores()
+   Argumen kedua fungsi itu bernama bn_scores karena alasan historis, isinya skor GM-Ekspansi.
+4. Bobot per rasio dari akurasi VALIDASI ablasi kriteria tunggal -> compute_per_ratio_weights(),
+   atau bobot seragam 1/3.
+5. Structured pruning channel intermediate inverted residual block dan rekonstruksi
+   arsitektur MobileNetV2 pasca-pruning                -> get_pruning_mask(), apply_pruning()
+
+FORMULA ARSIP (sampai awal Agustus 2026, CLAUDE.md Bagian 2a): kriteria kedua S_BN (gamma BN)
+dengan bobot konstan, lihat compute_bn_scores() dan compute_optimal_weights(). Fungsi arsip
+tetap dipertahankan agar skrip lama tetap reproducible.
 
 Referensi utama:
     - Fishburn, P.C. (1967). Additive Utilities. Operations Research, 15(3).
@@ -228,7 +236,9 @@ def compute_entropy_scores(model, dataloader, device=None,
             # Ambil feature map channel c dari semua sampel
             fmap = all_fmaps[:, c, :, :].flatten().numpy()
 
-            # Buat histogram (256 bin)
+            # Buat histogram (256 bin). Catatan 2026-12-04: density=True lalu +1e-10 dan dinormalisasi
+            # ulang. Hasilnya praktis sama dengan histogram cacah (p = cacah / total), selisihnya hanya
+            # dari epsilon pada bin kosong. Sengaja TIDAK diubah agar seluruh eksperimen tetap reproducible.
             hist, _ = np.histogram(fmap, bins=256, density=True)
 
             # Hitung entropi Shannon: H = -sum(p * log2(p + epsilon))
@@ -475,11 +485,16 @@ def apply_pruning(model, masks):
 
                     elif isinstance(sub, nn.BatchNorm2d):
                         if sub.num_features != n_keep:
-                            new_bn = nn.BatchNorm2d(n_keep).to(device)
+                            # eps dan momentum disalin dari lapisan asal (2026-12-04). Untuk MobileNetV2
+                            # nilainya sama dengan bawaan (1e-5, 0,1), jadi hasil lama tidak berubah, tetapi
+                            # arsitektur lain (mis. MnasNet, momentum 0,0003) tidak lagi diam-diam berubah.
+                            new_bn = nn.BatchNorm2d(n_keep, eps=sub.eps, momentum=sub.momentum).to(device)
                             new_bn.weight.data = sub.weight.data[keep_idx]
                             new_bn.bias.data = sub.bias.data[keep_idx]
                             new_bn.running_mean = sub.running_mean[keep_idx]
                             new_bn.running_var = sub.running_var[keep_idx]
+                            if sub.num_batches_tracked is not None:
+                                new_bn.num_batches_tracked = sub.num_batches_tracked.clone()
                             layer[j] = new_bn
 
             # === Standalone Conv2d (projection 1x1) ===
@@ -548,6 +563,9 @@ def run_ablation_single_criterion(model, dataloader, pruning_ratio,
 
 def compute_optimal_weights(acc_l1, acc_bn, acc_entropy):
     """
+    [FORMULA ARSIP, CLAUDE.md Bagian 2a] Bobot konstan dari rasio akurasi kriteria tunggal.
+    Formula aktif memakai compute_per_ratio_weights().
+
     Menghitung bobot optimal berdasarkan rasio akurasi kriteria tunggal.
 
     Rumus: w_k = Akurasi_k / (Akurasi_L1 + Akurasi_BN + Akurasi_Entropy)
@@ -583,3 +601,72 @@ def compute_optimal_weights(acc_l1, acc_bn, acc_entropy):
     print(f"{'='*60}")
 
     return w1, w2, w3
+
+
+# ============================================================
+# BAGIAN FORMULA AKTIF (ditambahkan 2026-12-04, aditif)
+# Salinan identik dari scripts/43_ablation_gm_expansion.py (hitung_skor_gm_ekspansi_semua_layer)
+# dan scripts/44_multicriteria_per_rasio.py (hitung_bobot_per_rasio), supaya persamaan di paper
+# bisa ditemukan langsung di modul inti. Skrip lama tetap memakai fungsinya sendiri. Kesamaan hasil
+# diuji di scripts/88_uji_regresi_src_aktif.py.
+# ============================================================
+
+def find_expansion_conv(block):
+    """Konvolusi ekspansi 1x1 (sebelum depthwise) di sebuah blok inverted residual, atau None."""
+    for layer in block.conv:
+        if hasattr(layer, "__getitem__"):
+            for sub in layer:
+                if isinstance(sub, nn.Conv2d) and sub.kernel_size == (1, 1) and sub.groups == 1 \
+                        and sub.out_channels > sub.in_channels:
+                    return sub
+    return None
+
+
+def compute_gm_expansion_scores(model):
+    """
+    Skor GM-Ekspansi: s_GM(c) = sum_j ||F_c - F_j||_2, dengan F_c baris bobot konvolusi ekspansi 1x1
+    milik channel c (diratakan). Nilai kecil berarti channel mirip banyak channel lain (redundan) dan
+    dipangkas lebih dulu, sejalan dengan get_pruning_mask (skor terendah dipangkas).
+
+    Returns:
+        dict: {layer_idx: tensor skor per channel}, indeks lapisan sama dengan _get_prunable_layers()
+    """
+    gm_scores = {}
+    for layer_idx, (block_idx, _dw) in enumerate(_get_prunable_layers(model)):
+        exp_conv = find_expansion_conv(model.features[block_idx])
+        if exp_conv is None:
+            continue
+        W = exp_conv.weight.data
+        X = W.reshape(W.shape[0], -1).float()
+        gm_scores[layer_idx] = torch.cdist(X, X, p=2).sum(dim=1).cpu()  # diagonal 0, jadi j != c
+    return gm_scores
+
+
+def compute_per_ratio_weights(val_acc, epsilon=0.01):
+    """
+    Bobot per rasio dari akurasi VALIDASI ablasi kriteria tunggal (Aturan 1, CLAUDE.md Bagian 4):
+        d_k(r) = A_k(r) - min_j A_j(r) + epsilon,   w_k(r) = d_k(r) / sum_j d_j(r)
+
+    Args:
+        val_acc: {ratio_key: {"l1": a, "gm": a, "entropi": a}}, akurasi validasi dalam [0, 1]
+        epsilon: margin agar kriteria terlemah tetap berbobot kecil (default 0,01, tidak diubah)
+
+    Returns:
+        dict: {ratio_key: {"acc_*_val", "d_*", "w_l1", "w_gm", "w_entropi"}}, format sama dengan skrip 44
+    """
+    bobot = {}
+    for ratio_key, acc in val_acc.items():
+        if not all(k in acc for k in ("l1", "gm", "entropi")):
+            continue
+        acc_l1, acc_gm, acc_ent = acc["l1"], acc["gm"], acc["entropi"]
+        acc_min = min(acc_l1, acc_gm, acc_ent)
+        d_l1 = acc_l1 - acc_min + epsilon
+        d_gm = acc_gm - acc_min + epsilon
+        d_ent = acc_ent - acc_min + epsilon
+        total = d_l1 + d_gm + d_ent
+        bobot[ratio_key] = {
+            "acc_l1_val": acc_l1, "acc_gm_val": acc_gm, "acc_entropi_val": acc_ent,
+            "d_l1": d_l1, "d_gm": d_gm, "d_entropi": d_ent,
+            "w_l1": d_l1 / total, "w_gm": d_gm / total, "w_entropi": d_ent / total,
+        }
+    return bobot

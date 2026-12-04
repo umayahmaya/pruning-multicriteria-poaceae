@@ -1,0 +1,27 @@
+[INFO] MobileNetV2 tanpa pretrained dimuat.
+[INFO] Classifier head diganti: 1280 -> 9 kelas
+[INFO] Checkpoint dimuat: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\baseline_9class.pth
+  Best Acc: 0.9367816091954023
+[GM-Ekspansi] Dihitung untuk 16 lapisan (skip t=1)
+[OK] 1a GM src == skrip 43 pada baseline hold-out (16 lapisan, 7104 channel)
+[INFO] MobileNetV2 tanpa pretrained dimuat.
+[INFO] Classifier head diganti: 1280 -> 9 kelas
+[INFO] Checkpoint dimuat: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\cv\fold1\baseline_fold1.pth
+  Best Acc: 0.9655172413793104
+[OK] 1b GM src == skor tersimpan CV fold 1
+[OK] 2  bobot per rasio src == multicriteria_per_rasio.json (7 rasio, sama persis)
+[INFO] MobileNetV2 tanpa pretrained dimuat.
+[INFO] Classifier head diganti: 1280 -> 9 kelas
+[INFO] Checkpoint dimuat: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\multicriteria_per_rasio_40pct_30ep.pth
+  Best Acc: 0.9425287356321839
+[L1-Norm] Dihitung untuk 16 lapisan depthwise (skip t=1)
+[WSM] Bobot: w1(L1)=0.5443, w2(kriteria 2: GM-Ekspansi, atau BN di formula lama)=0.3333, w3(H)=0.1224
+[WSM] Verifikasi: w1+w2+w3 = 1.0000
+[WSM] Skor gabungan dihitung untuk 16 lapisan
+[Pruning] Rasio: 40%
+  Channel total  : 7104
+  Channel dipangkas: 2834
+  Channel tersisa  : 4270
+[OK] 3  apply_pruning 40%: 314 tensor bentuknya identik dengan checkpoint resmi, 1513575 parameter, 52 BN dengan eps 1e-5 dan momentum 0,1
+[OK] 4  load_checkpoint weights_only=True memuat 1513575 parameter checkpoint resmi
+[SELESAI] semua uji regresi lolos

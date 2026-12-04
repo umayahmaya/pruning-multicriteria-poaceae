@@ -8,7 +8,7 @@ Dokumen ini dibaca otomatis oleh Claude Code pada setiap sesi baru. Isinya adala
 
 **Peneliti:** Nurul Umayah Hafilda (Maya)
 **Program:** S2 Teknik Informatika, Universitas Hasanuddin
-**Pembimbing:** Prof. Zahir
+**Pembimbing:** Prof. Amil Ahmad Ilham (satu-satunya pembimbing, dikoreksi penulis 2026-12-04, catatan "Prof. Zahir" sebelumnya keliru). Penulis kedua paper.
 
 **Judul tesis:**
 Model Klasifikasi Penyakit Daun Tanaman Famili Poaceae Menggunakan Pruning Terstruktur Berbasis Skoring Multi-Kriteria pada MobileNetV2
@@ -525,6 +525,49 @@ Catatan penting soal lokasi file:
       penelitian sebelumnya, implikasi, keterbatasan. Kesimpulan singkat: capaian tujuan dengan angka dan
       future work. Cadangan sebelum revisi: `icera2027_pruning_sebelum_panduan_amil.tex` (dan `_id_`).
 
+21. **JURNAL SN COMPUTER SCIENCE (keputusan penulis 2026-11-30). Conference (ICERA) DITUNDA.** Syarat
+    yang dikoreksi penulis: KELULUSAN = jurnal minimal Q3 Scopus/WoS, UJIAN HASIL = jurnal minimal berstatus
+    under review. Budget APC Rp1-6 juta. SN Computer Science (Springer): Scopus Q2, gratis lewat jalur
+    non-open-access. Cadangan bila ditolak: Journal of ICT Research and Applications (ITB, USD 150, menerima
+    perluasan paper conference dengan >= 30% materi baru). Hindari jurnal penerbit IAES (IJEECS, IJECE, IJRES
+    discontinued Scopus 2025). Naskah yang sama TIDAK boleh dikirim ke dua tempat sekaligus.
+    - Penulis: Nurul Umayah Hafilda (korespondensi), Amil Ahmad Ilham.
+    - Naskah: `outputs/figures_paper/sncs_pruning.tex` (template Springer Nature `sn-jnl`, opsi
+      `sn-mathphys-num`, cek ulang opsi gaya referensi di template Overleaf). Isi tambahan dibanding ICERA
+      (pilihan penulis): hasil per fold CV, tabel hold-out 5 seed lengkap, analisis bobot per rasio vs
+      seragam di kedua protokol, tabel dataset per kelas, 9 referensi terverifikasi DOI dari Bagian 10.
+      Angka tambahan dari `scripts/86_angka_paper_sncs.py` -> `angka_sncs.json` dan `fig_sncs_cv_per_fold.*`.
+      Draf Word/PDF dari `scripts/87_dokumen_paper_sncs.py` (memakai fungsi skrip 85), persamaan dari
+      skrip 84 `--sncs`.
+    - Temuan baru yang wajib dilaporkan: "tidak pernah terburuk" berlaku pada RATA-RATA fold/seed. Per sel
+      (5 fold x 7 rasio), Per-rasio terburuk di antara 4 kriteria pada 3 dari 35 sel (fold1 40%, fold2 50%,
+      fold5 60%), seragam 5 dari 35 sel.
+    - Penggunaan AI dijelaskan di bagian Methods (aturan Springer Nature), bukan hanya di Acknowledgements.
+    - Declarations DIKONFIRMASI penulis 2026-12-04: tanpa dana, tanpa konflik kepentingan, kontribusi
+      N.U.H. konsep, metode, kode, eksperimen, analisis, draf; A.A.I. supervisi.
+
+22. **PERAPIAN SETELAH ULASAN EKSTERNAL (2026-12-04, keputusan penulis).** Tidak ada training dan tidak ada
+    angka eksperimen yang berubah.
+    - `src/`: `compute_gm_expansion_scores` dan `compute_per_ratio_weights` ditambahkan ke `src/pruning.py`
+      (salinan identik skrip 43/44, fungsi lama tetap), docstring formula aktif vs arsip, BN hasil pangkas
+      menyalin eps/momentum/num_batches_tracked, loss/akurasi LATIH dibagi sampel yang diproses (bug
+      drop_last, hanya catatan latih), `torch.load(weights_only=True)` eksplisit, `DEVICE = "cpu"`,
+      `pin_memory=False`. Histogram entropi SENGAJA tidak diubah (reproduktibilitas). Uji: skrip 88 dan
+      test_system 75/75. `requirements-core.txt` ringkas ditambahkan.
+    - Tesis: hasil CV bobot seragam masuk Bab IV subbab 4.3.4 (di luar uji H1/H2), Bab III skenario F
+      "Hold-out dan CV", saran keenam dihapus, kesimpulan kelima ditambah.
+    - Titik operasi demo diselaraskan ke 40%: Flask default 40% dan Panel Efisiensi membaca
+      `angka_bab4.json` (MACs konvolusi + linear, waktu skrip 65) dan `agregat_lima_seed.json` (akurasi
+      rata-rata 5 seed vs kontrol 0%). `.pte` 40% diekspor (skrip 55, 20/20 identik, selisih logit 1,4e-05),
+      `android_assets/` referensi dari model 40%. Project Android Studio: `NAMA_MODEL` di `Klasifikasi.kt`
+      dan `PreprocessTest.kt` ke 40%, aset disalin, `compileDebugKotlin` BUILD SUCCESSFUL. Cadangan versi
+      lama di `D:\Tesis_Android\DeteksiDaunPoaceae\_cadangan_sebelum_40pct_20261204\`. Prediksi di device
+      sungguhan belum diverifikasi dari sesi ini. README "Hasil Utama" diganti angka CV dan titik operasi 40%.
+    - Naskah SNCS: referensi Peyal, Cheng 2024, Fang 2025 dilengkapi dari Crossref, kalimat 0,79 pp
+      diperjelas, alasan tanpa uji signifikansi ditambah, gambar memakai PDF vektor `fig_sncs_*`.
+    - DITAHAN, tanyakan ulang ke penulis: eksperimen random pruning di CV, tabel tumpang tindih channel,
+      pembanding WHC di CV.
+
 ### Rencana pelaporan CV (dikunci sebelum fold 4 dan 5 selesai)
 
 **Dikunci: Sabtu, 17 Oktober 2026, pukul 13.36.** Saat penulisan, 89 dari 150 run CV sudah selesai (fold 1 dan 2 lengkap, fold 3 tinggal per-rasio 70% yang sedang berjalan di sesi 7, fold 4 dan 5 belum dimulai).
@@ -739,4 +782,4 @@ git push publish refs/heads/publish:refs/heads/main   # refs eksplisit karena na
 cd -; git worktree remove <folder-sementara>
 ```
 
-Riwayat publish: 2026-10-13 snapshot `7dac55a` (isi identik main `aad5960`, terverifikasi pohon remote == pohon aad5960), di-push saat sesi CV 1 berjalan tanpa mengganggunya.
+Riwayat publish: 2026-10-13 snapshot `7dac55a` (isi identik main `aad5960`, terverifikasi pohon remote == pohon aad5960), di-push saat sesi CV 1 berjalan tanpa mengganggunya. 2026-11-30 snapshot `5894072` (isi identik main `69ffc9a`, setelah branch `jurnal-cv-seragam` digabung fast-forward ke main): hasil CV, bobot seragam CV, skrip dokumen tesis, dan skrip draf paper ICERA.

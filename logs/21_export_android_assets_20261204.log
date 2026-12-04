@@ -1,0 +1,33 @@
+======================================================================
+EKSPOR ASET ANDROID
+======================================================================
+
+[1/5] Menyalin checkpoint .pte...
+  [OK] multicriteria_per_rasio_20pct_30ep.pte -> android_assets/ (7.336 MB)
+  [OK] multicriteria_per_rasio_40pct_30ep.pte -> android_assets/ (5.936 MB)
+  [OK] multicriteria_per_rasio_60pct_30ep.pte -> android_assets/ (4.536 MB)
+
+[2/5] Menyalin data penanganan penyakit...
+  [OK] penanganan_penyakit.json -> android_assets/
+
+[3/5] Menulis labels.txt...
+  [OK] labels.txt (9 kelas)
+
+[4/5] Menulis preprocessing_config.json...
+  [OK] preprocessing_config.json
+
+[5/5] Membuat berkas referensi praproses + logit...
+[INFO] MobileNetV2 tanpa pretrained dimuat.
+[INFO] Classifier head diganti: 1280 -> 9 kelas
+[INFO] Checkpoint dimuat: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\checkpoints\multicriteria_per_rasio_40pct_30ep.pth
+  Best Acc: 0.9425287356321839
+  [OK] reference_01.txt <- rust (389).jpeg (benar=Rust_Sugarcane, prediksi=Rust_Sugarcane)
+  [OK] reference_02.txt <- IMG_20230429_181400.png (benar=Common_Rust_Corn, prediksi=Common_Rust_Corn)
+  [OK] reference_03.txt <- Brown_spot  (215).jpg (benar=Brown_Spot_Rice, prediksi=Brown_Spot_Rice)
+  [OK] reference_04.txt <- IMG_20240210_161831.png (benar=Healthy_Corn, prediksi=Healthy_Corn)
+  [OK] reference_05.txt <- IMG_20240210_160634.png (benar=Healthy_Corn, prediksi=Healthy_Corn)
+  [OK] reference_manifest.json
+
+======================================================================
+[SELESAI] Seluruh aset ada di: D:\S2 UMAYAH\TESIS\Pra Penelitian 2\android_assets
+======================================================================

@@ -507,7 +507,7 @@ tabel("Skenario Percobaan", ["Skenario", "Konfigurasi", "Peran", "Desain Evaluas
     ["D", "Pruning dengan entropi saja", "Pembanding kriteria tunggal (H1, H2)", "Hold-out dan CV"],
     ["E (usulan)", "Pruning dengan bobot per rasio", "Metode yang diuji (H1, H2)", "Hold-out dan CV"],
     ["F", "Pruning dengan bobot seragam 1/3, 1/3, 1/3", "Pembanding tambahan, tidak ikut uji hipotesis",
-     "Hold-out"],
+     "Hold-out dan CV"],
     ["G", "Val-selected, kriteria tunggal dengan akurasi validasi tertinggi pada setiap rasio",
      "Pembanding tambahan, tidak ikut uji hipotesis", "Hold-out dan CV"],
 ], [1.8, 5.0, 4.3, 2.6], tengah_kolom=(0,))
@@ -517,7 +517,10 @@ para("Skenario F dan G ditambahkan setelah proposal untuk memisahkan dua kemungk
      "validasi. Skenario G memakai informasi validasi yang sama dengan skenario E. Bila beberapa kriteria seri "
      "di validasi, akurasi uji skenario G adalah rata-rata akurasi uji kriteria yang seri. Pada rasio 10 persen "
      "hold-out, bobot per rasio bernilai sepertiga untuk ketiga kriteria, sehingga skenario F identik dengan "
-     "skenario E. Skenario F tidak dijalankan pada cross validation.")
+     "skenario E. Pada cross validation, skenario F dijalankan setelah pengujian hipotesis selesai, dengan "
+     "pembagian fold, baseline, skor kriteria, dan protokol pelatihan yang sama dengan skenario E. Rencana "
+     "analisisnya dikunci sebelum pelatihan dimulai. Karena bobot per rasio pada cross validation diturunkan "
+     "ulang di setiap fold, skenario F berbeda dari skenario E pada seluruh 35 kombinasi fold dan rasio.")
 
 # ---------------- 3.9 ----------------
 judul("3.9 Desain Evaluasi", 2)

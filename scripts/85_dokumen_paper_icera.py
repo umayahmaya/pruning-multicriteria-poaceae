@@ -298,16 +298,23 @@ def pisah_sel(row):
 
 
 # ---------------------------------------------------------------- blok float
-def tabel(doc, blok, ctx, nomor, lebar_penuh):
+def tabel(doc, blok, ctx, nomor, lebar_penuh, lebar_mm=None, springer=False):
+    """springer=True (skrip 87): judul 'Table n' tebal + caption biasa rata kiri, huruf 9/8 pt"""
     cap = re.search(r"\\caption\{", blok)
     caption, _ = ambil(blok, cap.end() - 1)
-    ukuran = 8 if "\\footnotesize" in blok else 7
-    p = paragraf(doc, WD_ALIGN_PARAGRAPH.CENTER, False, before=6)
-    p.paragraph_format.keep_with_next = True
-    tulis(p, [(f"{TEKS['tabel']} {nomor}", frozenset())], 8)
-    p = paragraf(doc, WD_ALIGN_PARAGRAPH.CENTER, False, after=3)
-    p.paragraph_format.keep_with_next = True
-    tulis(p, text_runs(caption, ctx), 8, sc=True)
+    if springer:
+        ukuran = 8 if "\\footnotesize" in blok else 9
+        p = paragraf(doc, WD_ALIGN_PARAGRAPH.LEFT, False, before=8, after=3)
+        p.paragraph_format.keep_with_next = True
+        tulis(p, [(f"Table {nomor} ", frozenset({"b"}))] + text_runs(caption, ctx), 9)
+    else:
+        ukuran = 8 if "\\footnotesize" in blok else 7
+        p = paragraf(doc, WD_ALIGN_PARAGRAPH.CENTER, False, before=6)
+        p.paragraph_format.keep_with_next = True
+        tulis(p, [(f"{TEKS['tabel']} {nomor}", frozenset())], 8)
+        p = paragraf(doc, WD_ALIGN_PARAGRAPH.CENTER, False, after=3)
+        p.paragraph_format.keep_with_next = True
+        tulis(p, text_runs(caption, ctx), 8, sc=True)
 
     m = re.search(r"\\begin\{tabular\}\{", blok)
     spec, i = ambil(blok, m.end() - 1)
@@ -353,7 +360,7 @@ def tabel(doc, blok, ctx, nomor, lebar_penuh):
             if span == 1:
                 panjang[ci] = max(panjang[ci], len(polos(text_runs(konten, Ctx(ctx.cite, ctx.ref)))))
             ci += span
-    total_mm = 181 if lebar_penuh else KOLOM_MM
+    total_mm = lebar_mm or (181 if lebar_penuh else KOLOM_MM)
     lebar = [Mm(total_mm * (p + 2) / sum(q + 2 for q in panjang)) for p in panjang]
 
     t = doc.add_table(rows=len(baris), cols=ncol)
@@ -394,26 +401,29 @@ def tabel(doc, blok, ctx, nomor, lebar_penuh):
     paragraf(doc, indent=False, after=2)
 
 
-def gambar(doc, blok, ctx, nomor):
+def gambar(doc, blok, ctx, nomor, lebar_mm=None, springer=False):
     if "tikzpicture" in blok:
         berkas = DIR / "fig_icera_method.png"
     else:
         berkas = DIR / re.search(r"\\includegraphics(?:\[[^\]]*\])?\{([^}]*)\}", blok).group(1)
     p = paragraf(doc, WD_ALIGN_PARAGRAPH.CENTER, False, before=6)
     p.paragraph_format.keep_with_next = True
-    p.add_run().add_picture(str(berkas), width=Mm(KOLOM_MM))
+    p.add_run().add_picture(str(berkas), width=Mm(lebar_mm or KOLOM_MM))
     cap = re.search(r"\\caption\{", blok)
     caption, _ = ambil(blok, cap.end() - 1)
     p = paragraf(doc, WD_ALIGN_PARAGRAPH.JUSTIFY, False, before=2, after=6)
-    tulis(p, [(f"{TEKS['gambar']} {nomor}. ", frozenset())] + text_runs(caption, ctx), 8)
+    if springer:
+        tulis(p, [(f"Fig. {nomor} ", frozenset({"b"}))] + text_runs(caption, ctx), 9)
+    else:
+        tulis(p, [(f"{TEKS['gambar']} {nomor}. ", frozenset())] + text_runs(caption, ctx), 8)
 
 
-def persamaan(doc, nomor):
-    berkas = EQ_DIR / f"eq{nomor}.png"
+def persamaan(doc, nomor, lebar_mm=None, eq_dir=None, ukuran=10):
+    berkas = (eq_dir or EQ_DIR) / f"eq{nomor}.png"
     w_px = int.from_bytes(berkas.read_bytes()[16:20], "big")  # lebar dari header IHDR PNG
     t = doc.add_table(rows=1, cols=2)
     t.autofit = False
-    lebar = [Mm(KOLOM_MM - 9), Mm(9)]
+    lebar = [Mm((lebar_mm or KOLOM_MM) - 9), Mm(9)]
     for c, w in zip(t.rows[0].cells, lebar):
         c.width = w
     p0 = t.cell(0, 0).paragraphs[0]
@@ -422,7 +432,7 @@ def persamaan(doc, nomor):
     p0.add_run().add_picture(str(berkas), width=Mm(w_px / EQ_DPI * 25.4))
     p1 = t.cell(0, 1).paragraphs[0]
     p1.paragraph_format.alignment = WD_ALIGN_PARAGRAPH.RIGHT
-    tulis(p1, [(f"({nomor})", frozenset())], 10)
+    tulis(p1, [(f"({nomor})", frozenset())], ukuran)
     from docx.enum.table import WD_CELL_VERTICAL_ALIGNMENT
     for c in t.rows[0].cells:
         c.vertical_alignment = WD_CELL_VERTICAL_ALIGNMENT.CENTER

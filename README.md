@@ -14,7 +14,7 @@ Pra Penelitian 2/
 │   ├── config.py                                   # Konfigurasi terpusat
 │   ├── dataset.py                                  # Loading, praproses, split, DataLoader
 │   ├── model.py                                    # MobileNetV2, training, evaluasi, load/save checkpoint
-│   ├── pruning.py                                  # Skoring multi-kriteria I(c) + pruning terstruktur
+│   ├── pruning.py                                  # Skor L1, GM-Ekspansi, entropi, bobot per rasio, I(c), pruning terstruktur
 │   └── visualize.py                                # Confusion matrix, grafik, tabel
 ├── scripts/                                        # Skrip eksekusi (jalankan dari root proyek)
 │   ├── 01_prepare_dataset.py                       # Persiapan dan split dataset 70/15/15 stratified
@@ -40,7 +40,8 @@ Pra Penelitian 2/
 ├── checkpoints/                                     # TIDAK disertakan di repositori -- lihat "Sumber Dataset"
 ├── logs/                                            # Catatan proses training per epoch
 ├── outputs/                                         # Tabel, grafik, hasil JSON -- lihat outputs/README_OUTPUTS.md
-├── requirements.txt
+├── requirements-core.txt                            # Paket inti (versi eksperimen)
+├── requirements.txt                                 # pip freeze lengkap venv/
 ├── CLAUDE.md
 └── README.md
 ```
@@ -57,16 +58,29 @@ Total 1.161 citra (129 x 9 kelas), dibagi 70/15/15 stratified dengan seed 42 (li
 
 ## Hasil Utama
 
-**Formula I(c) aktif sejak 26 Agustus 2026:** L1-norm + GM-Ekspansi (bukan lagi BN gamma) + Entropi, bobot `w_k(r)` diturunkan PER RASIO dari akurasi validasi (bukan bobot konstan) -- lihat CLAUDE.md Bagian 2. Formula lama (S_BN, bobot konstan) diarsipkan di CLAUDE.md Bagian 2a.
+**Formula I(c) aktif sejak 26 Agustus 2026:** L1-norm kernel depthwise + GM-Ekspansi (jarak filter ekspansi 1x1) + entropi aktivasi, digabung dengan Weighted Sum Model. Bobot `w_k(r)` diturunkan per rasio dari akurasi VALIDASI ablasi kriteria tunggal, atau bobot seragam 1/3 sebagai pembanding. Implementasinya ada di `src/pruning.py` (`compute_l1_scores`, `compute_gm_expansion_scores`, `compute_entropy_scores`, `compute_per_ratio_weights`, `compute_importance_scores`). Formula lama (S_BN, bobot konstan) diarsipkan di CLAUDE.md Bagian 2a.
 
-| | Baseline | Multi-Kriteria 20% (formula per-rasio) |
+**Evaluasi utama: cross validation 5 fold** pada 1.135 citra unik (26 duplikat SHA-256 dibuang), 227 citra uji per fold. Pembanding: kontrol rasio 0% (fine-tune tanpa pemangkasan, total epoch setara 60). Rata-rata ± simpangan baku sampel (ddof=1) lintas fold:
+
+| | L1 | GM-Ekspansi | Entropi | Bobot seragam | Bobot per rasio |
+|---|---|---|---|---|---|
+| Rata-rata akurasi 10-70% | 90,35 | 90,95 | 90,23 | 91,32 | 91,19 |
+| Kemiringan (pp per persen) | −0,1702 | −0,1819 | −0,1441 | −0,1432 | −0,1627 |
+| Penurunan terburuk dari kontrol (pp) | 11,98 | 12,42 | 9,16 | 8,37 | 8,46 |
+
+Skor gabungan (kedua skema bobot) tidak pernah menjadi yang terburuk pada rata-rata fold di rasio 10-70%. Per sel fold x rasio, bobot per rasio terburuk di 3 dari 35 sel. Bobot per rasio dan bobot seragam setara di ketujuh rasio (selisih di dalam simpangan baku gabungan, tidak ada yang mencapai 2 pp). Hold-out 5 seed (175 citra uji) dipakai sebagai protokol kedua (`outputs/agregat_lima_seed.json`).
+
+**Titik operasi: rasio 40%** (rasio terbesar yang berturut-turut masih dalam 2 pp dari kontrol, skrip 79):
+
+| | Kontrol 0% | Bobot per rasio 40% |
 |---|---|---|
-| Akurasi test (rerata 3 seed) | 95,43% (std 0,81 pp) | 96,19% (std 0,97 pp) |
-| Jumlah parameter | 2.235.401 | 1.874.851 (turun 16,13%) |
-| MACs (thop) | 326.218.240 | 270.836.921 (turun 16,98%) |
-| FLOPs sebenarnya (2 x MACs) | 652.436.480 | 541.673.842 (turun 16,98%) |
+| Akurasi uji CV 5 fold | 93,66 ± 1,69 | 92,95 ± 2,27 |
+| Akurasi uji hold-out 5 seed | 95,77 ± 0,65 | 95,54 ± 1,10 |
+| Jumlah parameter | 2.235.401 | 1.513.575 (turun 32,29%) |
+| MACs konvolusi + linear | 299,51 M | 196,61 M (turun 34,35%) |
+| Waktu inferensi CPU, median 900 run satu thread | 31,03 ms | 21,21 ms (turun 31,6%) |
 
-Rasio 20% adalah titik operasi terpilih. Selisih akurasi test rerata 3 seed terhadap baseline (0,76 poin persentase) berada **di bawah** ambang 2 poin persentase pada Aturan 5 (CLAUDE.md Bagian 4) -- diinterpretasikan sebagai **kesetaraan** dengan baseline, BUKAN peningkatan. Klaim "melampaui baseline" yang sebelumnya memakai angka seed tunggal (97,14%) sudah **dicabut** setelah validasi 3 seed (42/123/2024): lihat CLAUDE.md Bagian 8 butir 9 untuk rincian dan per-seed. Baris "MACs" pada tabel di atas adalah nilai mentah `thop.profile()` -- proyek ini sebelumnya melabeli nilai ini sebagai "FLOPs" di banyak tempat (`outputs/*.json` lama, tabel di atas versi sebelumnya), padahal thop tidak mengalikan faktor 2 per MAC; baris "FLOPs sebenarnya" adalah koreksinya (lihat CLAUDE.md Bagian 8 butir 12 dan `outputs/tabel_flops_per_rasio.csv` untuk ketujuh rasio). Parameter dan MACs/FLOPs pada rasio ini identik dengan ablation L1 tunggal (konsekuensi rasio target, bukan pilihan channel). Rincian lengkap per rasio (bobot, akurasi val/test, params, ukuran, MACs, waktu inferensi) ada di `outputs/multicriteria_per_rasio.json`. Tabel 4 skenario x 7 rasio untuk formula LAMA (arsip, masih berguna sebagai pembanding kriteria tunggal L1/BN/Entropi) ada di `outputs/tabel_hasil_lengkap.json`. Berkas mana yang sah dikutip untuk bab hasil, dan mana yang arsip metodologi lama, dijelaskan di `outputs/README_OUTPUTS.md`.
+Selisih akurasi di bawah 2 pp tidak diklaim sebagai peningkatan atau penurunan (Aturan 5, CLAUDE.md Bagian 4). MACs dihitung untuk konvolusi dan linear saja, tanpa suku batch normalization yang ditambahkan thop (26,71 M untuk baseline), karena BN dilebur ke konvolusi saat inferensi. Satu MAC kira-kira dua FLOP. Waktu inferensi dari `scripts/65_ukur_ulang_inferensi.py` (satu sesi terkendali). Sumber angka: `outputs/cv/agregat_cv.json`, `outputs/cv_seragam/agregat_cv_seragam.json`, `outputs/tesis/angka_bab4.json`. Berkas mana yang sah dikutip dan mana yang arsip dijelaskan di `outputs/README_OUTPUTS.md`.
 
 ## Cara Memulai
 
@@ -75,8 +89,9 @@ Rasio 20% adalah titik operasi terpilih. Selisih akurasi test rerata 3 seed terh
 cd "D:\S2 UMAYAH\TESIS\Pra Penelitian 2"
 python -m venv venv
 venv\Scripts\activate
-pip install -r requirements.txt
+pip install -r requirements-core.txt --extra-index-url https://download.pytorch.org/whl/cpu
 ```
+`requirements-core.txt` berisi paket inti dengan versi yang dipakai di seluruh eksperimen. `requirements.txt` adalah `pip freeze` lengkap `venv/` (termasuk paket pengembangan dan executorch).
 
 ### 2. Edit Config
 Buka `src/config.py`, ubah `ROOT_DIR` sesuai path di laptop kamu.
@@ -149,8 +164,15 @@ Kolom "Final" menandai skrip yang angkanya dipakai di paper atau tesis.
 | Eksplorasi rasio adaptif (tidak diadopsi) | 57-61 | Rasio pemangkasan per layer, tanpa training | |
 | | 62, 63 | Inventarisasi akurasi test dan confusion matrix 3 seed | |
 | Paper | 64 | Gambar dan tabel LaTeX paper (`--lima-seed` untuk Fig. accuracy) | ya |
-| Deployment | 06 | Flask demo | |
-| | 18-27, 55 | Ekspor ExecuTorch, aset Android, citra demo sidang | |
+| Cross validation 5 fold (lanjutan) | 75, 76 | Uji H1/H2 versi Tabel 11 proposal (CV dan hold-out) | ya |
+| | 81, 82 | Bobot seragam di CV (35 run) dan agregasinya | ya |
+| Dokumen tesis | 77, 79 | Gambar CV, tabel duplikat, angka Bab IV (efisiensi, titik operasi) | ya |
+| | 78, 80, tesis_docx_util | Bab III, Bab IV, dan Bab V (.docx) dari JSON | ya |
+| Paper | 83-85 | Angka, gambar, dan draf Word/PDF paper ICERA (ditunda) | |
+| | 86, 87 | Angka tambahan dan draf naskah jurnal SN Computer Science | ya |
+| Uji | 88 | Uji regresi fungsi formula aktif di `src/pruning.py` | |
+| Deployment | 06 | Flask demo (default rasio 40%, panel efisiensi dari angka resmi) | |
+| | 18-27, 55 | Ekspor ExecuTorch (20/40/60%), aset Android, citra demo sidang | |
 | Arsip (`scripts/archive/`) | 08, 13-16 | Analisis dan multi-seed formula lama | |
 | | 29-34 | Eksplorasi bobot dan alokasi kalibrasi entropi | |
 | | 36-38, 40-42 | Eksplorasi kriteria redundansi sebelum GM-Ekspansi dipilih | |
@@ -187,5 +209,5 @@ python scripts/04_pruning_multicriteria.py --w1 0.35 --w2 0.34 --w3 0.31  # Bobo
 ### 06_deploy_flask.py
 ```bash
 python scripts/06_deploy_flask.py --port 8080
-python scripts/06_deploy_flask.py --checkpoint checkpoints/baseline_9class.pth
+python scripts/06_deploy_flask.py --host 127.0.0.1 --debug
 ```

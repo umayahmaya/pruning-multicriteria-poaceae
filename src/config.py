@@ -78,7 +78,9 @@ class CFG:
 
     # ==================== SEED ====================
     SEED = 42
-    DEVICE = "cuda"
+    # Seluruh eksperimen resmi dijalankan di CPU (CLAUDE.md Bagian 6). Nilai ini dulu "cuda" tetapi
+    # tidak dibaca skrip mana pun (perangkat dipilih per skrip), diganti 2026-12-04 agar tidak menyesatkan.
+    DEVICE = "cpu"
 
 
 for d in [CFG.OUTPUT_DIR, CFG.CHECKPOINT_DIR, CFG.LOG_DIR]:

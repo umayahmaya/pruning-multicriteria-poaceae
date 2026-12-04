@@ -1,0 +1,37 @@
+=== Per fold: kontrol dan rata-rata 10-70% ===
+fold   kontrol        L1        GM   Entropy   Uniform Per-ratio  Val-sel.
+fold1    94.27     89.74     90.62     89.49     89.55     90.12     90.25
+fold2    93.83     89.49     91.13     89.62     91.13     90.62     90.43
+fold3    94.27     91.25     91.63     91.63     92.20     92.45     91.72
+fold4    95.15     91.25     91.94     92.39     93.90     93.27     92.07
+fold5    90.75     89.99     89.43     88.04     89.80     89.49     89.58
+jumlah rasio terburuk (5 metode) per fold:
+  fold1: {'l1': 3, 'gm': 1, 'entropy': 2, 'seragam': 2, 'per_rasio': 0}
+  fold2: {'l1': 3, 'gm': 0, 'entropy': 5, 'seragam': 0, 'per_rasio': 1}
+  fold3: {'l1': 3, 'gm': 1, 'entropy': 4, 'seragam': 2, 'per_rasio': 0}
+  fold4: {'l1': 5, 'gm': 2, 'entropy': 2, 'seragam': 0, 'per_rasio': 0}
+  fold5: {'l1': 0, 'gm': 2, 'entropy': 3, 'seragam': 1, 'per_rasio': 1}
+sel Per-rasio terburuk di antara 4 (dari 35): 3 ['fold1 40%', 'fold2 50%', 'fold5 60%']
+sel seragam terburuk di antara L1/GM/Ent/seragam (dari 35): 5 ['fold1 40%', 'fold1 60%', 'fold3 30%', 'fold3 40%', 'fold5 40%']
+
+=== Bobot per rasio dikurangi seragam ===
+ 10% CV +0.18 (gab 2.65, pas 0.67, fold [3, 1, 1]) | HO +0.00 (gab 0.92, seed [0, 5, 0])
+ 20% CV -0.09 (gab 2.14, pas 0.90, fold [2, 0, 3]) | HO +1.60 (gab 1.56, seed [5, 0, 0])
+ 30% CV +0.53 (gab 2.43, pas 0.79, fold [3, 1, 1]) | HO +0.80 (gab 2.14, seed [2, 1, 2])
+ 40% CV +1.06 (gab 3.49, pas 0.67, fold [4, 1, 0]) | HO +0.00 (gab 1.33, seed [2, 1, 2])
+ 50% CV -0.62 (gab 3.19, pas 1.01, fold [1, 0, 4]) | HO -0.69 (gab 1.81, seed [1, 0, 4])
+ 60% CV -1.85 (gab 4.12, pas 3.07, fold [1, 0, 4]) | HO +0.46 (gab 1.42, seed [4, 0, 1])
+ 70% CV -0.09 (gab 3.15, pas 2.10, fold [3, 1, 1]) | HO +2.40 (gab 1.67, seed [5, 0, 0])
+
+=== Hold-out peringkat ===
+ 10% terbaik ['l1', 'gm', 'seragam', 'per_rasio'] terburuk ['entropy']
+ 20% terbaik ['per_rasio'] terburuk ['l1']
+ 30% terbaik ['per_rasio'] terburuk ['entropy']
+ 40% terbaik ['seragam', 'per_rasio'] terburuk ['entropy']
+ 50% terbaik ['l1', 'seragam'] terburuk ['entropy']
+ 60% terbaik ['entropy'] terburuk ['gm']
+ 70% terbaik ['per_rasio'] terburuk ['l1']
+
+=== Kasus 60% hold-out === {"val_benar_dari_174": {"l1": 149, "gm": 153, "entropi": 150}, "bobot": {"l1": 0.1702544031311157, "gm": 0.5616438356164387, "entropi": 0.26810176125244556}, "test_mean_5seed": {"l1": 87.2, "gm": 86.51428571428572, "entropy": 91.88571428571429, "per_rasio": 89.14285714285714, "seragam": 88.68571428571428}}
+
+[SELESAI] D:\S2 UMAYAH\TESIS\Pra Penelitian 2\outputs\figures_paper\angka_sncs.json
